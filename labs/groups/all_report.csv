@@ -1204,6 +1204,55 @@ Patient1,11/21/25,Vitamin B12,503,232-1245,,,vitamins
 Patient1,11/21/25,Vitamin D 25-Hydroxy,44.6,32.0-100.0,,,vitamins
 Patient1,11/21/25,Estimated Glomerular Filtration Rate,111,,,,cbc
 ,,,,,,,
+1Patient2,12/01/26,White Blood Cell Count (WBC Count),10.0,4.00-10.10,,,wbc
+1Patient2,12/01/26,Red Blood Cell Count (RBC Count),4.18,3.58-5.19,,,rbc
+1Patient2,12/01/26,Hemoglobin (Hgb),10.7,11.0-15.5,,,gb
+1Patient2,12/01/26,Hematocrit (Hct),33.4,31.5-44.8,,,gb
+1Patient2,12/01/26,MCV,80,78.0-98.0,,,mean volume
+1Patient2,12/01/26,MCH,25.6,25.2-32.6,,,mean volume
+1Patient2,12/01/26,MCHC,32.0,31.0-34.7,,,mean volume
+1Patient2,12/01/26,RDW,13.7,12.2-15.3,,,rbc
+Patient2,12/01/26,Platelet Count,210,140-425,,,platelets
+Patient2,12/01/26,Neutrophils,73,40.0-60.0,,,particles
+Patient2,12/01/26,Lymphocytes,19,14.0-51.8,,,particles
+Patient2,12/01/26,MONOS,6,3.5-13.2,,,particles
+Patient2,12/01/26,Eosinophils,1,0.0-6.2,,,particles
+Patient2,12/01/26,Basophils,1,0.0-1.0,,,particles
+Patient1,12/01/26,Absolute Neutrophils,7.3,1.4-7.0,,,particles
+Patient2,12/01/26,Absolute Lymphocytes,1.9,0.80-3.00,,,particles
+Patient2,12/01/26,Absolute Monocytes,0.60,0.00-1.00,,,particles
+Patient2,12/01/26,Absolute Eosinophils,0.1,0.00-0.40,,,particles
+Patient2,12/01/26,Absolute Basophils,0.1,0.00-0.10,,,particles
+Patient2,12/01/26,Immature Granulocyte Automated,0.0,0.0-1.0,,,others
+Patient2,12/01/26,Glucose (Blood),74,70-99,,,sugar
+Patient2,12/01/26,Sodium,138,135-147,,,vitamins
+Patient2,12/01/26,Potassium,3.9,3.5-5.5,,,vitamins
+Patient2,12/01/26,Creatinine,0.51,0.67-1.31,,,kidney
+Patient2,12/01/26,eGFR,119,>60,,,kidney
+Patient2,12/01/26,BUN/Creatinine Ratio,24,10.0-28.0,,,kidney
+Patient2,12/01/26,Chloride,102,96-108,,,vitamins
+Patient2,12/01/26,Carbon Dioxide,23,19-29,,,urine
+Patient2,12/01/26,Calcium,9.3,8.6-10.4,,,vitamins
+Patient2,12/01/26,Total Protein (Blood),6.9,5.9-8.4,,,cbc
+Patient2,12/01/26,Albumin,4.3,3.5-5.2,,,lipoproteins
+Patient2,12/01/26,Globulin,2.6,1.7-3.7,,,lipoproteins
+Patient2,12/01/26,Bilirubin,0.3,<1,2,,kidney
+Patient2,12/01/26,Bilirubin Direct (Bilirubin Conjugated),0.3,<0.4,,,kidney
+Patient2,12/01/26,Alkaline Phosphatase (ALP),83,40-156,,,liver
+Patient2,12/01/26,AST,22,<40,,,liver
+Patient2,12/01/26,ALT,29,<41,,,liver
+Patient2,12/01/26,Total Cholesterol,122,<200,,,Cholesterol
+Patient2,12/01/26,Triglyceride,143,<150,,,Cholesterol
+Patient2,12/01/26,High Density Lipoprotein (HDL),40,>50,,,Cholesterol
+Patient2,12/01/26,Low Density Lipoprotein (LDL),62,<100,,,Cholesterol
+Patient2,12/01/26,Very Low Density Lipoprotein (VLDL),20,07-32,,,Cholesterol
+Patient2,12/01/26,TIBC,495,228-428,,,others
+Patient2,12/01/26,Iron % Sat,56,27-159,,,iron
+Patient2,12/01/26,Iron Saturation,11,15-55,,,iron
+Patient2,12/01/26,Ferritin,22,30-184,,,iron
+Patient2,12/01/26,TSH,5.080,0.270-4.2,,,thyroid
+Patient2,12/01/26,Vitamin D 25-Hydroxy,25.1,32.0-100.0,,,vitamins
+,,,,,,,
 Patient2,11/21/25,Total Protein (Blood),7.2,5.9-8.4,,,cbc
 Patient2,11/21/25,Albumin,4.5,3.5-5.2,,,lipoproteins
 Patient2,11/21/25,Globulin,2.7,1.7-3.7,,,lipoproteins
