@@ -1,4 +1,5 @@
 person_name,date,test_name,result,reference_range,unit,notes,group
+Patient1,12/01/26,White Blood Cell Count (WBC Count),6.3,3.66-10.60,,,wbc
 Patient1,9/15/25,White Blood Cell Count (WBC Count),5.8,3.66-10.60,,,wbc
 Patient1,5/30/25,White Blood Cell Count (WBC Count),6.53,3.66-10.60,,,wbc
 Patient1,12/31/24,White Blood Cell Count (WBC Count),6.14,3.66-10.60,,,wbc
@@ -14,6 +15,7 @@ Patient1,12/27/17,White Blood Cell Count (WBC Count),5.58,3.66-10.60,,,wbc
 ,,,,,,,
 ,,,,,,,
 ,,,,,,,
+Patient1,12/01/26,Red Blood Cell Count (RBC Count),5.78,3.94-5.76,,,rbc
 Patient1,9/15/25,Red Blood Cell Count (RBC Count),5.61,3.94-5.76,,,rbc
 Patient1,5/30/25,Red Blood Cell Count (RBC Count),5.79,3.94-5.76,,,rbc
 Patient1,12/31/24,Red Blood Cell Count (RBC Count),5.61,3.94-5.76,,,rbc
@@ -29,6 +31,7 @@ Patient1,12/27/17,Red Blood Cell Count (RBC Count),5.83,3.94-5.76,,,rbc
 ,,,,,,,
 ,,,,,,,
 ,,,,,,,
+Patient1,12/01/26,Hemoglobin (Hgb),15.2,12.0-16.9,,,gb
 Patient1,9/15/25,Hemoglobin (Hgb),15,12.0-16.9,,,gb
 Patient1,5/30/25,Hemoglobin (Hgb),15.1,12.0-16.9,,,gb
 Patient1,12/31/24,Hemoglobin (Hgb),14.6,12.0-16.9,,,gb
@@ -41,6 +44,10 @@ Patient1,11/2/20,Hemoglobin (Hgb),15.2,12.0-16.9,,,gb
 Patient1,10/5/19,Hemoglobin (Hgb),15.5,12.0-16.9,,,gb
 Patient1,11/3/18,Hemoglobin (Hgb),16.1,12.0-16.9,,,gb
 Patient1,12/27/17,Hemoglobin (Hgb),15.5,12.0-16.9,,,gb
+,,,,,,,
+,,,,,,,
+,,,,,,,
+Patient1,12/01/26,Hematocrit (Hct),46.3,34.6-49.6,,,gb
 Patient1,9/15/25,Hematocrit (Hct),46.8,34.6-49.6,,,gb
 Patient1,5/30/25,Hematocrit (Hct),46.9,34.6-49.6,,,gb
 Patient1,12/31/24,Hematocrit (Hct),45.5,34.6-49.6,,,gb
@@ -55,6 +62,7 @@ Patient1,11/3/18,Hematocrit (Hct),46.6,34.6-49.6,,,gb
 Patient1,12/27/17,Hematocrit (Hct),46.1,34.6-49.6,,,gb
 ,,,,,,,
 ,,,,,,,
+Patient1,12/01/26,MCV,80,78.0-98.0,,,mean volume
 Patient1,5/30/25,MCV,81,78.0-98.0,,,mean volume
 Patient1,12/31/24,MCV,81.1,78.0-98.0,,,mean volume
 Patient1,9/5/24,MCV,80.2,78.0-98.0,,,mean volume
@@ -66,7 +74,10 @@ Patient1,11/2/20,MCV,79.6,78.0-98.0,,,mean volume
 Patient1,10/5/19,MCV,79.6,78.0-98.0,,,mean volume
 Patient1,11/3/18,MCV,78.8,78.0-98.0,,,mean volume
 Patient1,12/27/17,MCV,79.1,78.0-98.0,,,mean volume
-Patient1, 2025-09-15,MCV,83,78.0-98.0,,,mean volume
+Patient1,09/15/25,MCV,83,78.0-98.0,,,mean volume
+,,,,,,,
+,,,,,,,
+Patient1,12/01/26,MCH,26.3,25.8-33.1,,,mean volume
 Patient1,5/30/25,MCH,26.1,25.8-33.1,,,mean volume
 Patient1,12/31/24,MCH,26,25.8-33.1,,,mean volume
 Patient1,9/5/24,MCH,25.5,25.8-33.1,,,mean volume
@@ -78,7 +89,10 @@ Patient1,11/2/20,MCH,26.5,25.8-33.1,,,mean volume
 Patient1,10/5/19,MCH,25.9,25.8-33.1,,,mean volume
 Patient1,11/3/18,MCH,27.2,25.8-33.1,,,mean volume
 Patient1,12/27/17,MCH,26.6,25.8-33.1,,,mean volume
-Patient1, 2025-09-15,MCH,26.7,25.8-33.1,,,mean volume
+Patient1,09/15/25,MCH,26.7,25.8-33.1,,,mean volume
+,,,,,,,
+,,,,,,,
+Patient1,12/01/26,MCHC,32.8,31.7-35.3,,,mean volume
 Patient1,5/30/25,MCHC,32.2,31.7-35.3,,,mean volume
 Patient1,12/31/24,MCHC,32.1,31.7-35.3,,,mean volume
 Patient1,9/5/24,MCHC,31.8,31.7-35.3,,,mean volume
@@ -90,7 +104,10 @@ Patient1,11/2/20,MCHC,33.3,31.7-35.3,,,mean volume
 Patient1,10/5/19,MCHC,32.5,31.7-35.3,,,mean volume
 Patient1,11/3/18,MCHC,34.5,31.7-35.3,,,mean volume
 Patient1,12/27/17,MCHC,33.6,31.7-35.3,,,mean volume
-Patient1, 2025-09-15,MCHC,32.1,31.7-35.3,,,mean volume
+Patient1,09/15/25,MCHC,32.1,31.7-35.3,,,mean volume
+,,,,,,,
+,,,,,,,
+Patient1,12/01/26,RDW,13.8,12.2-15.3,,,rbc
 Patient1,5/30/25,RDW,13.5,12.2-15.3,,,rbc
 Patient1,12/31/24,RDW,13,12.2-15.3,,,rbc
 Patient1,9/5/24,RDW,13,12.2-15.3,,,rbc
@@ -102,7 +119,7 @@ Patient1,11/2/20,RDW,12.9,12.2-15.3,,,rbc
 Patient1,10/5/19,RDW,13.6,12.2-15.3,,,rbc
 Patient1,11/3/18,RDW,13.8,12.2-15.3,,,rbc
 Patient1,12/27/17,RDW,14.1,12.2-15.3,,,rbc
-Patient1, 2025-09-15,RDW,13.5,12.2-15.3,,,rbc
+Patient1,09/15/25,RDW,13.5,12.2-15.3,,,rbc
 Patient1,5/30/25,POLYS,51.4,34.9-75.3,,,bone marrow
 Patient1,12/31/24,POLYS,52.1,34.9-75.3,,,bone marrow
 Patient1,9/5/24,POLYS,52.4,34.9-75.3,,,bone marrow
@@ -125,6 +142,7 @@ Patient1,11/2/20,POLYS ABS,-,1.30-7.00,,,bone marrow
 Patient1,10/5/19,POLYS ABS,-,1.30-7.00,,,bone marrow
 Patient1,11/3/18,POLYS ABS,-,1.30-7.00,,,bone marrow
 Patient1,12/27/17,POLYS ABS,-,1.30-7.00,,,bone marrow
+Patient1,12/01/26,Lymphocytes,32,14.0-51.8,,,particles
 Patient1,5/30/25,Lymphocytes,34,14.0-51.8,,,particles
 Patient1,12/31/24,Lymphocytes,31.9,14.0-51.8,,,particles
 Patient1,9/5/24,Lymphocytes,32.6,14.0-51.8,,,particles
@@ -136,7 +154,8 @@ Patient1,11/2/20,Lymphocytes,33.2,14.0-51.8,,,particles
 Patient1,10/5/19,Lymphocytes,29.6,14.0-51.8,,,particles
 Patient1,11/3/18,Lymphocytes,36,14.0-51.8,,,particles
 Patient1,12/27/17,Lymphocytes,33.7,14.0-51.8,,,particles
-Patient1, 2025-09-15,Lymphocytes,33,14.0-51.8,,,particles
+Patient1,09/15/25,Lymphocytes,33,14.0-51.8,,,particles
+Patient1,12/01/26,Absolute Lymphocytes,2.0,0.80-3.00,,,particles
 Patient1,5/30/25,Absolute Lymphocytes,2.22,0.80-3.00,,,particles
 Patient1,12/31/24,Absolute Lymphocytes,1.96,0.80-3.00,,,particles
 Patient1,9/5/24,Absolute Lymphocytes,1.78,0.80-3.00,,,particles
@@ -148,7 +167,8 @@ Patient1,11/2/20,Absolute Lymphocytes,-,0.80-3.00,,,particles
 Patient1,10/5/19,Absolute Lymphocytes,-,0.80-3.00,,,particles
 Patient1,11/3/18,Absolute Lymphocytes,-,0.80-3.00,,,particles
 Patient1,12/27/17,Absolute Lymphocytes,-,0.80-3.00,,,particles
-Patient1, 2025-09-15,Absolute Lymphocytes,1.9,0.70-3.10,,,particles
+Patient1,09/15/25,Absolute Lymphocytes,1.9,0.70-3.10,,,particles
+Patient1,12/01/25,MONOS,5,5-13.2,,,particles
 Patient1,5/30/25,MONOS,6,5-13.2,,,particles
 Patient1,5/30/25,MONOS,7,3.5-13.2,,,particles
 Patient1,12/31/24,MONOS,7.5,3.5-13.2,,,particles
@@ -161,7 +181,8 @@ Patient1,11/2/20,MONOS,5.9,3.5-13.2,,,particles
 Patient1,10/5/19,MONOS,7.2,3.5-13.2,,,particles
 Patient1,11/3/18,MONOS,5.4,3.5-13.2,,,particles
 Patient1,12/27/17,MONOS,4.7,3.5-13.2,,,particles
-Patient1, 2025-09-15,Monocytes,6,3.50-13.20,,,particles
+Patient1,09/15/25,Monocytes,6,3.50-13.20,,,particles
+Patient1,12/01/26,Absolute Monocytes,0.3,0.00-1.00,,,particles
 Patient1,5/30/25,Absolute Monocytes,0.46,0.00-1.00,,,particles
 Patient1,12/31/24,Absolute Monocytes,0.46,0.00-1.00,,,particles
 Patient1,9/5/24,Absolute Monocytes,0.34,0.00-1.00,,,particles
@@ -173,9 +194,12 @@ Patient1,11/2/20,Absolute Monocytes,-,0.00-1.00,,,particles
 Patient1,10/5/19,Absolute Monocytes,-,0.00-1.00,,,particles
 Patient1,11/3/18,Absolute Monocytes,-,0.00-1.00,,,particles
 Patient1,12/27/17,Absolute Monocytes,-,0.00-1.00,,,particles
-Patient1, 2025-09-15,Absolute Monocytes,0.4,0.01-0.90,,,particles
+Patient1,09/15/25,Absolute Monocytes,0.4,0.01-0.90,,,particles
+Patient1,12/01/26,Neutrophils,59,40.0-60.0,,,particles
 Patient1,9/15/25,Neutrophils,53,40.0-60.0,,,particles
+Patient1,12/01/26,Absolute Neutrophils,3.6,1.4-7.0,,,particles
 Patient1,9/15/25,Absolute Neutrophils,3.1,1.4-7.0,,,particles
+Patient1,12/01/26,Eosinophils,3,0.0-6.2,,,particles
 Patient1,5/30/25,Eosinophils,6.1,0.0-6.2,,,particles
 Patient1,12/31/24,Eosinophils,6.8,0.0-6.2,,,particles
 Patient1,9/5/24,Eosinophils,6.8,0.0-6.2,,,particles
@@ -187,7 +211,8 @@ Patient1,11/2/20,Eosinophils,3.9,0.0-6.2,,,particles
 Patient1,10/5/19,Eosinophils,4.9,0.0-6.2,,,particles
 Patient1,11/3/18,Eosinophils,3.4,0.0-6.2,,,particles
 Patient1,12/27/17,Eosinophils,5.2,0.0-6.2,,,particles
-Patient1, 2025-09-15,Eosinophils,6,0.0-6.2,,,particles
+Patient1,09/15/25,Eosinophils,6,0.0-6.2,,,particles
+Patient1,12/01/26,Absolute Eosinophils,0.2,0.00-0.40,,,particles
 Patient1,5/30/25,Absolute Eosinophils,0.4,0.00-0.40,,,particles
 Patient1,12/31/24,Absolute Eosinophils,0.42,0.00-0.40,,,particles
 Patient1,9/5/24,Absolute Eosinophils,0.37,0.00-0.40,,,particles
@@ -199,7 +224,8 @@ Patient1,11/2/20,Absolute Eosinophils,-,0.00-0.40,,,particles
 Patient1,10/5/19,Absolute Eosinophils,-,0.00-0.40,,,particles
 Patient1,11/3/18,Absolute Eosinophils,-,0.00-0.40,,,particles
 Patient1,12/27/17,Absolute Eosinophils,-,0.00-0.40,,,particles
-Patient1, 2025-09-15,Absolute Eosinophils,0.3,0.00-0.40,,,particles
+Patient1,09/15/25,Absolute Eosinophils,0.3,0.00-0.40,,,particles
+Patient1,12/01/26,Basophils,1.0,0.0-1.0,,,particles
 Patient1,5/30/25,Basophils,1.2,0.0-1.0,,,particles
 Patient1,12/31/24,Basophils,1.5,0.0-1.0,,,particles
 Patient1,9/5/24,Basophils,1.6,0.0-1.0,,,particles
@@ -211,7 +237,8 @@ Patient1,11/2/20,Basophils,1.5,0.0-1.0,,,particles
 Patient1,10/5/19,Basophils,1.1,0.0-1.0,,,particles
 Patient1,11/3/18,Basophils,1.6,0.0-1.0,,,particles
 Patient1,12/27/17,Basophils,2,0.0-1.0,,,particles
-Patient1, 2025-09-15,Basophils,2,0.0-1.0,,,particles
+Patient1,09/15/25,Basophils,2,0.0-1.0,,,particles
+Patient1,12/01/26,Absolute Basophils,0.1,0.00-0.10,,,particles
 Patient1,5/30/25,Absolute Basophils,0.08,0.00-0.10,,,particles
 Patient1,12/31/24,Absolute Basophils,0.09,0.00-0.10,,,particles
 Patient1,9/5/24,Absolute Basophils,0.09,0.00-0.10,,,particles
@@ -223,7 +250,8 @@ Patient1,11/2/20,Absolute Basophils,-,0.00-0.10,,,particles
 Patient1,10/5/19,Absolute Basophils,-,0.00-0.10,,,particles
 Patient1,11/3/18,Absolute Basophils,-,0.00-0.10,,,particles
 Patient1,12/27/17,Absolute Basophils,-,0.00-0.10,,,particles
-Patient1, 2025-09-15,Absolute Basophils,0.1,0.00-0.20,,,particles
+Patient1,09/15/25,Absolute Basophils,0.1,0.00-0.20,,,particles
+Patient1,12/01/26,Immature Granulocyte Automated,0.0,0.0-1.0,,,others
 Patient1,5/30/25,Immature Granulocyte Automated,0.3,0.0-1.0,,,others
 Patient1,12/31/24,Immature Granulocyte Automated,0.2,0.0-1.0,,,others
 Patient1,9/5/24,Immature Granulocyte Automated,0.4,0.0-1.0,,,others
@@ -235,7 +263,8 @@ Patient1,11/2/20,Immature Granulocyte Automated,0.2,0.0-1.0,,,others
 Patient1,10/5/19,Immature Granulocyte Automated,0.3,0.0-1.0,,,others
 Patient1,11/3/18,Immature Granulocyte Automated,0,0.0-1.0,,,others
 Patient1,12/27/17,Immature Granulocyte Automated,0.4,0.0-1.0,,,others
-Patient1, 2025-09-15,Immature Granulocyte Automated,0,0.0-1.0,,,others
+Patient1,09/15/25,Immature Granulocyte Automated,0,0.0-1.0,,,others
+Patient1,12/01/26,Platelet Count,274,140-425,,,platelets
 Patient1,5/30/25,Platelet Count,314,140-425,,,platelets
 Patient1,12/31/24,Platelet Count,285,140-425,,,platelets
 Patient1,9/5/24,Platelet Count,276,140-425,,,platelets
@@ -247,7 +276,7 @@ Patient1,11/2/20,Platelet Count,322,140-425,,,platelets
 Patient1,10/5/19,Platelet Count,326,140-425,,,platelets
 Patient1,11/3/18,Platelet Count,273,140-425,,,platelets
 Patient1,12/27/17,Platelet Count,284,140-425,,,platelets
-Patient1, 2025-09-15,Platelet Count,278,140-425,,,platelets
+Patient1,09/15/25,Platelet Count,278,140-425,,,platelets
 Patient1,5/30/25,Mean Platelet Volume,9.8,8.6-12.1,,,platelets
 Patient1,12/31/24,Mean Platelet Volume,10.1,8.6-12.1,,,platelets
 Patient1,9/5/24,Mean Platelet Volume,10.2,8.6-12.1,,,platelets
@@ -297,6 +326,7 @@ Patient1,11/2/20,Comprehensive Metabolic Panel (AMA),-,,,,others
 Patient1,10/5/19,Comprehensive Metabolic Panel (AMA),-,,,,others
 Patient1,11/3/18,Comprehensive Metabolic Panel (AMA),-,,,,others
 Patient1,12/27/17,Comprehensive Metabolic Panel (AMA),-,,,,others
+Patient1,12/01/26,Total Protein (Blood),7.7,5.9-8.4,,,cbc
 Patient1,5/30/25,Total Protein (Blood),7.5,5.9-8.4,,,cbc
 Patient1,12/31/24,Total Protein (Blood),7.1,5.9-8.4,,,cbc
 Patient1,9/5/24,Total Protein (Blood),7,5.9-8.4,,,cbc
@@ -308,7 +338,8 @@ Patient1,11/2/20,Total Protein (Blood),7.8,5.9-8.4,,,cbc
 Patient1,10/5/19,Total Protein (Blood),8.3,5.9-8.4,,,cbc
 Patient1,11/3/18,Total Protein (Blood),8.1,5.9-8.4,,,cbc
 Patient1,12/27/17,Total Protein (Blood),7.9,5.9-8.4,,,cbc
-Patient1, 2025-09-15,Total Protein (Blood),7.3,5.9-8.4,,,cbc
+Patient1,09/15/25,Total Protein (Blood),7.3,5.9-8.4,,,cbc
+Patient1,12/01/26,Albumin,4.7,3.5-5.2,,,lipoproteins
 Patient1,5/30/25,Albumin,4.6,3.5-5.2,,,lipoproteins
 Patient1,12/31/24,Albumin,4.5,3.5-5.2,,,lipoproteins
 Patient1,9/5/24,Albumin,4.6,3.5-5.2,,,lipoproteins
@@ -320,7 +351,8 @@ Patient1,11/2/20,Albumin,5,3.5-5.2,,,lipoproteins
 Patient1,10/5/19,Albumin,5.1,3.5-5.2,,,lipoproteins
 Patient1,11/3/18,Albumin,5.1,3.5-5.2,,,lipoproteins
 Patient1,12/27/17,Albumin,4.8,3.5-5.2,,,lipoproteins
-Patient1, 2025-09-15,Albumin,4.6,3.5-5.2,,,lipoproteins
+Patient1,09/15/25,Albumin,4.6,3.5-5.2,,,lipoproteins
+Patient1,12/01/26,Globulin,3.0,1.7-3.7,,,lipoproteins
 Patient1,5/30/25,Globulin,2.9,1.7-3.7,,,lipoproteins
 Patient1,12/31/24,Globulin,2.6,1.7-3.7,,,lipoproteins
 Patient1,9/5/24,Globulin,2.4,1.7-3.7,,,lipoproteins
@@ -332,7 +364,7 @@ Patient1,11/2/20,Globulin,2.8,1.7-3.7,,,lipoproteins
 Patient1,10/5/19,Globulin,3.2,1.7-3.7,,,lipoproteins
 Patient1,11/3/18,Globulin,3,1.7-3.7,,,lipoproteins
 Patient1,12/27/17,Globulin,3.1,1.7-3.7,,,lipoproteins
-Patient1, 2025-09-15,Globulin,2.7,1.7-3.7,,,lipoproteins
+Patient1,09/15/25,Globulin,2.7,1.7-3.7,,,lipoproteins
 Patient1,5/30/25,Albumin/Globulin Ratio,1.6,1.1-2.9,,,lipoproteins
 Patient1,12/31/24,Albumin/Globulin Ratio,1.7,1.1-2.9,,,lipoproteins
 Patient1,9/5/24,Albumin/Globulin Ratio,1.9,1.1-2.9,,,lipoproteins
@@ -355,7 +387,7 @@ Patient1,11/2/20,Sodium,135,135-147,,,vitamins
 Patient1,10/5/19,Sodium,143,135-147,,,vitamins
 Patient1,11/3/18,Sodium,140,135-147,,,vitamins
 Patient1,12/27/17,Sodium,141,135-147,,,vitamins
-Patient1, 2025-09-15,Sodium,143,135-147,,,vitamins
+Patient1,09/15/25,Sodium,143,135-147,,,vitamins
 Patient1,5/30/25,Potassium,4.4,3.5-5.5,,,vitamins
 Patient1,12/31/24,Potassium,4.3,3.5-5.5,,,vitamins
 Patient1,9/5/24,Potassium,3.8,3.5-5.5,,,vitamins
@@ -367,7 +399,7 @@ Patient1,11/2/20,Potassium,4.1,3.5-5.5,,,vitamins
 Patient1,10/5/19,Potassium,4.4,3.5-5.5,,,vitamins
 Patient1,11/3/18,Potassium,4.4,3.5-5.5,,,vitamins
 Patient1,12/27/17,Potassium,4.1,3.5-5.5,,,vitamins
-Patient1, 2025-09-15,Potassium,4.8,3.5-5.5,,,vitamins
+Patient1,09/15/25,Potassium,4.8,3.5-5.5,,,vitamins
 Patient1,5/30/25,Chloride,102,96-108,,,vitamins
 Patient1,12/31/24,Chloride,103,96-108,,,vitamins
 Patient1,9/5/24,Chloride,102,96-108,,,vitamins
@@ -379,7 +411,7 @@ Patient1,11/2/20,Chloride,97,96-108,,,vitamins
 Patient1,10/5/19,Chloride,99,96-108,,,vitamins
 Patient1,11/3/18,Chloride,99,96-108,,,vitamins
 Patient1,12/27/17,Chloride,97,96-108,,,vitamins
-Patient1, 2025-09-15,Chloride,105,96-108,,,vitamins
+Patient1,09/15/25,Chloride,105,96-108,,,vitamins
 Patient1,5/30/25,Carbon Dioxide,23,19-29,,,vitamins
 Patient1,12/31/24,Carbon Dioxide,24,19-29,,,vitamins
 Patient1,9/5/24,Carbon Dioxide,20,19-29,,,vitamins
@@ -391,7 +423,7 @@ Patient1,11/2/20,Carbon Dioxide,23,19-29,,,vitamins
 Patient1,10/5/19,Carbon Dioxide,28,19-29,,,vitamins
 Patient1,11/3/18,Carbon Dioxide,27,19-29,,,vitamins
 Patient1,12/27/17,Carbon Dioxide,28,19-29,,,vitamins
-Patient1, 2025-09-15,Carbon Dioxide,24,19-29,,,vitamins
+Patient1,09/15/25,Carbon Dioxide,24,19-29,,,vitamins
 Patient1,5/30/25,Blood Urea Nitrogen (BUN),13,20-Jun,,,urine
 Patient1,12/31/24,Blood Urea Nitrogen (BUN),15,20-Jun,,,urine
 Patient1,9/5/24,Blood Urea Nitrogen (BUN),12,20-Jun,,,urine
@@ -437,7 +469,7 @@ Patient1,11/2/20,BUN/Creatinine Ratio,11.4,10.0-28.0,,,kidney
 Patient1,10/5/19,BUN/Creatinine Ratio,12.5,10.0-28.0,,,kidney
 Patient1,11/3/18,BUN/Creatinine Ratio,16.3,10.0-28.0,,,kidney
 Patient1,12/27/17,BUN/Creatinine Ratio,11.8,10.0-28.0,,,kidney
-Patient1, 2025-09-15,BUN/Creatinine Ratio,16,10.0-28.0,,,kidney
+Patient1,09/15/25,BUN/Creatinine Ratio,16,10.0-28.0,,,kidney
 Patient1,5/30/25,Calcium,9.7,8.6-10.4,,,vitamins
 Patient1,12/31/24,Calcium,9,8.6-10.4,,,vitamins
 Patient1,9/5/24,Calcium,9.2,8.6-10.4,,,vitamins
@@ -449,7 +481,8 @@ Patient1,11/2/20,Calcium,10,8.6-10.4,,,vitamins
 Patient1,10/5/19,Calcium,10.4,8.6-10.4,,,vitamins
 Patient1,11/3/18,Calcium,10.1,8.6-10.4,,,vitamins
 Patient1,12/27/17,Calcium,9.6,8.6-10.4,,,vitamins
-Patient1, 2025-09-15,Calcium,9.6,8.6-10.4,,,vitamins
+Patient1,09/15/25,Calcium,9.6,8.6-10.4,,,vitamins
+Patient1,12/01/26,Bilirubin,0.4,<1,2,,kidney
 Patient1,5/30/25,Bilirubin,0.4,<1,2,,kidney
 Patient1,12/31/24,Bilirubin,0.4,<1,2,,kidney
 Patient1,9/5/24,Bilirubin,0.3,<1,2,,kidney
@@ -461,7 +494,8 @@ Patient1,11/2/20,Bilirubin,0.3,<1,2,,kidney
 Patient1,10/5/19,Bilirubin,0.4,<1,2,,kidney
 Patient1,11/3/18,Bilirubin,0.4,<1,2,,kidney
 Patient1,12/27/17,Bilirubin,0.3,<1,2,,kidney
-Patient1, 2025-09-15,Bilirubin,0.3,<1,2,,kidney
+Patient1,09/15/25,Bilirubin,0.3,<1,2,,kidney
+Patient1,12/01/26,Alkaline Phosphatase (ALP),124,40-156,,,liver
 Patient1,5/30/25,Alkaline Phosphatase (ALP),139,40-156,,,liver
 Patient1,12/31/24,Alkaline Phosphatase (ALP),146,40-156,,,liver
 Patient1,9/5/24,Alkaline Phosphatase (ALP),130,40-156,,,liver
@@ -473,7 +507,8 @@ Patient1,11/2/20,Alkaline Phosphatase (ALP),132,40-156,,,liver
 Patient1,10/5/19,Alkaline Phosphatase (ALP),124,40-156,,,liver
 Patient1,11/3/18,Alkaline Phosphatase (ALP),114,40-156,,,liver
 Patient1,12/27/17,Alkaline Phosphatase (ALP),131,40-156,,,liver
-Patient1, 2025-09-15,Alkaline Phosphatase (ALP),113,40-156,,,liver
+Patient1,09/15/25,Alkaline Phosphatase (ALP),113,40-156,,,liver
+Patient1,12/01/26,AST,29,<40,,,liver
 Patient1,5/30/25,AST,24,<40,,,liver
 Patient1,12/31/24,AST,48,<40,,,liver
 Patient1,9/5/24,AST,28,<40,,,liver
@@ -485,7 +520,8 @@ Patient1,11/2/20,AST,27,<40,,,liver
 Patient1,10/5/19,AST,26,<40,,,liver
 Patient1,11/3/18,AST,21,<40,,,liver
 Patient1,12/27/17,AST,24,<40,,,liver
-Patient1, 2025-09-15,AST,20,<40,,,liver
+Patient1,09/15/25,AST,20,<40,,,liver
+Patient1,12/01/26,ALT,34,<41,,,liver
 Patient1,5/30/25,ALT,30,<41,,,liver
 Patient1,12/31/24,ALT,72,<41,,,liver
 Patient1,9/5/24,ALT,39,<41,,,liver
@@ -497,7 +533,8 @@ Patient1,11/2/20,ALT,38,<41,,,liver
 Patient1,10/5/19,ALT,26,<41,,,liver
 Patient1,11/3/18,ALT,23,<41,,,liver
 Patient1,12/27/17,ALT,28,<41,,,liver
-Patient1, 2025-09-15,ALT,25,<41,,,liver
+Patient1,09/15/25,ALT,25,<41,,,liver
+Patient1,12/01/26,Glucose (Blood),78,70-99,,,sugar
 Patient1,5/30/25,Glucose (Blood),76,70-99,,,sugar
 Patient1,12/31/24,Glucose (Blood),80,70-99,,,sugar
 Patient1,9/5/24,Glucose (Blood),109,70-99,,,sugar
@@ -578,6 +615,7 @@ Patient1,11/2/20,Hemoglobin A1C,5.6,<5.7,,,sugar
 Patient1,10/5/19,Hemoglobin A1C,5.3,<5.7,,,sugar
 Patient1,11/3/18,Hemoglobin A1C,5.6,<5.7,,,sugar
 Patient1,12/27/17,Hemoglobin A1C,5.4,<5.7,,,sugar
+Patient1,12/01/26,Total Cholesterol,171,<200,,,Cholesterol
 Patient1,9/15/25,Total Cholesterol,127,<200,,,Cholesterol
 Patient1,5/30/25,Total Cholesterol,236,<200,,,Cholesterol
 Patient1,12/31/24,Total Cholesterol,153,<200,,,Cholesterol
@@ -590,6 +628,7 @@ Patient1,11/2/20,Total Cholesterol,238,<200,,,Cholesterol
 Patient1,10/5/19,Total Cholesterol,225,<200,,,Cholesterol
 Patient1,11/3/18,Total Cholesterol,221,<200,,,Cholesterol
 Patient1,12/27/17,Total Cholesterol,221,<200,,,Cholesterol
+Patient1,12/01/26,High Density Lipoprotein (HDL),40,>40,,,Cholesterol
 Patient1,9/15/25,High Density Lipoprotein (HDL),34,>40,,,Cholesterol
 Patient1,5/30/25,High Density Lipoprotein (HDL),32,>40,,,Cholesterol
 Patient1,12/31/24,High Density Lipoprotein (HDL),33,>40,,,Cholesterol
@@ -602,6 +641,7 @@ Patient1,11/2/20,High Density Lipoprotein (HDL),31,>40,,,Cholesterol
 Patient1,10/5/19,High Density Lipoprotein (HDL),37,>40,,,Cholesterol
 Patient1,11/3/18,High Density Lipoprotein (HDL),36,>40,,,Cholesterol
 Patient1,12/27/17,High Density Lipoprotein (HDL),40,>40,,,Cholesterol
+Patient1,12/01/26,Triglyceride,220,<150,,,Cholesterol
 Patient1,9/15/25,Triglyceride,117,<150,,,Cholesterol
 Patient1,5/30/25,Triglyceride,300,<150,,,Cholesterol
 Patient1,12/31/24,Triglyceride,218,<150,,,Cholesterol
@@ -647,6 +687,7 @@ Patient1,11/2/20,LDL/HDL Ratio,4.32,<3.56,,,Cholesterol
 Patient1,10/5/19,LDL/HDL Ratio,3.11,<3.56,,,Cholesterol
 Patient1,11/3/18,LDL/HDL Ratio,3.72,<3.56,,,Cholesterol
 Patient1,12/27/17,LDL/HDL Ratio,3.5,<3.56,,,Cholesterol
+Patient1,12/01/26,Low Density Lipoprotein (LDL),97,<100,,,Cholesterol
 Patient1,9/15/25,Low Density Lipoprotein (LDL),72,<100,,,Cholesterol
 Patient1,5/30/25,Low Density Lipoprotein (LDL),144,<100,,,Cholesterol
 Patient1,12/31/24,Low Density Lipoprotein (LDL),76,<100,,,Cholesterol
@@ -659,6 +700,7 @@ Patient1,11/2/20,Low Density Lipoprotein (LDL),134,<100,,,Cholesterol
 Patient1,10/5/19,Low Density Lipoprotein (LDL),115,<100,,,Cholesterol
 Patient1,11/3/18,Low Density Lipoprotein (LDL),134,<100,,,Cholesterol
 Patient1,12/27/17,Low Density Lipoprotein (LDL),140,<100,,,Cholesterol
+Patient1,12/01/26,Very Low Density Lipoprotein (VLDL),34,07-32,,,Cholesterol
 Patient1,9/15/25,Very Low Density Lipoprotein (VLDL),21,07-32,,,Cholesterol
 Patient1,5/30/25,Very Low Density Lipoprotein (VLDL),60,07-32,,,Cholesterol
 Patient1,12/31/24,Very Low Density Lipoprotein (VLDL),44,07-32,,,Cholesterol
@@ -693,6 +735,7 @@ Patient1,11/2/20,Trig/HDL Ratio,-,<2.76,,,Cholesterol
 Patient1,10/5/19,Trig/HDL Ratio,-,<2.76,,,Cholesterol
 Patient1,11/3/18,Trig/HDL Ratio,-,<2.76,,,Cholesterol
 Patient1,12/27/17,Trig/HDL Ratio,-,<2.76,,,Cholesterol
+Patient1,12/01/26,TSH,1.26,0.450-4.500,,,thyroid
 Patient1,5/30/25,TSH,-,,,,thyroid
 Patient1,12/31/24,TSH,-,,,,thyroid
 Patient1,9/5/24,TSH,-,,,,thyroid
@@ -704,6 +747,7 @@ Patient1,11/2/20,TSH,1.51,,,,thyroid
 Patient1,10/5/19,TSH,1.66,,,,thyroid
 Patient1,11/3/18,TSH,1.67,,,,thyroid
 Patient1,12/27/17,TSH,2.01,,,,thyroid
+Patient1,12/01/26,Vitamin B12,418,232-1245,,,vitamins
 Patient1,5/30/25,Vitamin B12,-,232-1245,,,vitamins
 Patient1,12/31/24,Vitamin B12,829,232-1245,,,vitamins
 Patient1,9/5/24,Vitamin B12,,232-1245,,,vitamins
@@ -715,6 +759,7 @@ Patient1,11/2/20,Vitamin B12,719,232-1245,,,vitamins
 Patient1,10/5/19,Vitamin B12,-,232-1245,,,vitamins
 Patient1,11/3/18,Vitamin B12,-,232-1245,,,vitamins
 Patient1,12/27/17,Vitamin B12,-,232-1245,,,vitamins
+Patient1,12/01/26,Vitamin D 25-Hydroxy,-,22.0-100.0,,,vitamins
 Patient1,5/30/25,Vitamin D 25-Hydroxy,-,32.0-100.0,,,vitamins
 Patient1,12/31/24,Vitamin D 25-Hydroxy,25.1,32.0-100.0,,,vitamins
 Patient1,9/5/24,Vitamin D 25-Hydroxy,-,32.0-100.0,,,vitamins
@@ -836,6 +881,7 @@ Patient1,11/2/20,COVID-19 (Coronavirus),-,,,,corona
 Patient1,10/5/19,COVID-19 (Coronavirus),-,,,,corona
 Patient1,11/3/18,COVID-19 (Coronavirus),-,,,,corona
 Patient1,12/27/17,COVID-19 (Coronavirus),-,,,,corona
+Patient1,12/01/26,Specific Gravity,1.020,1.003-1.030,,,others
 Patient1,5/30/25,Specific Gravity,-,1.003-1.030,,,others
 Patient1,12/31/24,Specific Gravity,-,1.003-1.030,,,others
 Patient1,9/5/24,Specific Gravity,-,1.003-1.030,,,others
@@ -847,6 +893,7 @@ Patient1,11/2/20,Specific Gravity,-,1.003-1.030,,,others
 Patient1,10/5/19,Specific Gravity,-,1.003-1.030,,,others
 Patient1,11/3/18,Specific Gravity,-,1.003-1.030,,,others
 Patient1,12/27/17,Specific Gravity,-,1.003-1.030,,,others
+Patient1,12/01/26,pH (Urine),5.0,5.0-8.0,,,urine
 Patient1,5/30/25,pH (Urine),-,5.0-8.0,,,urine
 Patient1,12/31/24,pH (Urine),-,5.0-8.0,,,urine
 Patient1,9/5/24,pH (Urine),-,5.0-8.0,,,urine
@@ -1045,6 +1092,7 @@ Patient1,11/2/20,Leukocyte Esterase,Negative,Negative,,,urine
 Patient1,10/5/19,Leukocyte Esterase,Negative,Negative,,,urine
 Patient1,11/3/18,Leukocyte Esterase,Negative,Negative,,,urine
 Patient1,12/27/17,Leukocyte Esterase,Negative,Negative,,,urine
+Patient1,12/01/26,Color,Yellow,"Yellow",,,urine
 Patient1,5/30/25,Color,Yellow,"Yellow",,,urine
 Patient1,12/31/24,Color,Yellow,"Yellow",,,urine
 Patient1,9/5/24,Color,Yellow,"Yellow",,,urine
@@ -1067,20 +1115,28 @@ Patient1,11/2/20,CHARACTER, URINE,Clear,Clear,,urine
 Patient1,10/5/19,CHARACTER, URINE,Clear,Clear,,urine
 Patient1,11/3/18,CHARACTER, URINE,Clear,Clear,,urine
 Patient1,12/27/17,CHARACTER, URINE,Clear,Clear,,urine
+Patient1,12/01/26,Creatinine,0.72,0.76-1.27,,,kidney
 Patient1,9/15/25,Creatinine,1.04,0.76-1.27,,,kidney
 Patient1,11/21/25,Total Protein (Blood),7.6,5.9-8.4,,,cbc
 Patient1,11/21/25,Albumin,4.9,3.5-5.2,,,lipoproteins
 Patient1,11/21/25,Globulin,2.7,1.7-3.7,,,lipoproteins
 Patient1,11/21/25,Albumin/Globulin Ratio,2.7,1.1-2.9,,,lipoproteins
 Patient1,11/21/25,Glucose (Blood),83,70-99,,,sugar
+Patient1,12/01/26,Sodium,139,135-147,,,vitamins
 Patient1,11/21/25,Sodium,142,135-147,,,vitamins
-Patient1, 11/21/25,Potassium,4.1,3.5-5.5,,,vitamins
+Patient1,12/01/26,Potassium,4.0,3.5-5.5,,,vitamins
+Patient1,11/21/25,Potassium,4.1,3.5-5.5,,,vitamins
+Patient1,12/01/26,Chloride,101,96-108,,,vitamins
 Patient1,11/21/25,Chloride,101,96-108,,,vitamins
+Patient1,12/01/26,Carbon Dioxide,22,19-29,,,vitamins
 Patient1,11/21/25,Carbon Dioxide,23,19-29,,,vitamins
 Patient1,11/21/25,Blood Urea Nitrogen (BUN),16,6-20,,,urine
 Patient1,11/21/25,Creatinine,0.84,0.67-1.31,,,kidney
+Patient1,12/01/26,eGFR,116,>60,,,kidney
 Patient1,11/21/25,eGFR,111,>60,,,kidney
+Patient1,12/01/26,BUN/Creatinine Ratio,19,10.0-28.0,,,kidney
 Patient1,11/21/25,BUN/Creatinine Ratio,19,10.0-28.0,,,kidney
+Patient1,12/01/26,Calcium,9.5,8.6-10.4,,,vitamins
 Patient1,11/21/25,Calcium,9.2,8.6-10.4,,,vitamins
 Patient1,11/21/25,Bilirubin,0.4,<1,2,,kidney
 Patient1,11/21/25,Bilirubin Direct (Bilirubin Conjugated),0.4,<0.4,,,kidney
@@ -1127,6 +1183,7 @@ Patient1,11/21/25,pH (Urine),5.5,5.0-8.0,,,urine
 Patient1,11/21/25,Protein (Urine),Trace,Negative,,,urine
 Patient1,11/21/25,Glucose (Urine),Negative,Negative,,,urine
 Patient1,11/21/25,Ketone,Negative,Negative,,,urine
+Patient1,12/01/26,Urobilinogen,0.2,0.2-1.0,,,urine
 Patient1,11/21/25,Urobilinogen,0.2,0.2-1.0,,,urine
 Patient1,11/21/25,Blood (Urine),Negative,Negative,,,urine
 Patient1,11/21/25,Bilirubin Indirect (Urine),Negative,Negative,,,urine
