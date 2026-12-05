@@ -32,3 +32,9 @@ global (global variable
 - `[...]` → list comprehension → eager
 - `(...)` → generator expression → lazy
 - `tuple(...)` → materializes tuple → eager
+- NumPy is a library for fast math on large lists of numbers.
+- A normal Python list stores each number as a separate object scattered in memory.
+- Pandas is a library for working with tables, like an Excel sheet or a database table, inside Python. It is built on top of NumPy
+- so i assume numpy is wrapper on the top of array (contigious) with extra function and feature and pandas is another library on the top of numpy and pandas deal with 2d arrays and provide even more flexility like a columnar table
+- Numpy defines its own array type, ndarray, implemented in C. An ndarray is a small header describing the data, plus a raw memory buffer
+- Corrected version of your sentence: NumPy is a C-based library with its own contiguous N-dimensional array type plus fast math. Pandas builds on NumPy arrays, stores same-dtype columns as 2D blocks, and adds labels and table operations like a columnar table.
