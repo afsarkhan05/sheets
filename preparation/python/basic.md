@@ -39,3 +39,15 @@ global (global variable
 - Numpy defines its own array type, ndarray, implemented in C. An ndarray is a small header describing the data, plus a raw memory buffer
 - Corrected version of your sentence: NumPy is a C-based library with its own contiguous N-dimensional array type plus fast math. Pandas builds on NumPy arrays, stores same-dtype columns as 2D blocks, and adds labels and table operations like a columnar table.
 - Java splits memory into stack, heap (young/old), metaspace, and off-heap, with tracing GC that compacts. CPython has a single private heap built on pymalloc, stores everything (including ints) as heap objects, uses reference counting plus a cyclic GC, and never moves objects. For numeric workloads, escape that overhead with NumPy or Arrow buffers, which behave like Java primitives and off-heap memory.
+
+```python
+positions.merge(
+    prices,
+    on="instrument_id",
+    how="left",
+    validate="many_to_one"
+)
+Multiple positions may reference an instrument, but prices must contain at most one row per instrument.
+
+If the data violates that assumption, Pandas raises an error instead of silently producing an unexpected Cartesian multiplication.
+```
