@@ -53,3 +53,18 @@ If the data violates that assumption, Pandas raises an error instead of silently
 df["price"].isna()
 this gives series(series mean 1 label df in simple term)
 ```
+
+```python
+class Position:
+    def __init__(self, instrument_id, quantity, price):
+        self.instrument_id = instrument_id
+        self.quantity = quantity
+        self.price = price
+
+    def market_value(self):
+        return self.quantity * self.price
+position = Position("AAPL", 100, 250)
+
+print(position.market_value())
+# 25000
+```
