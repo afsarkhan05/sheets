@@ -95,3 +95,21 @@ class VaREngine(RiskEngine):
         super().__init__(engine_name)
         self.confidence_level = confidence_level
 ```
+```python
+class MarketDataService:
+    def get_price(self, instrument_id):
+        return 250
+
+
+class VaREngine:
+    def __init__(self, market_data_service):
+        self.market_data_service = market_data_service
+
+    def calculate(self, instrument_id, quantity):
+        price = self.market_data_service.get_price(instrument_id)
+        return price * quantity
+
+market_data = MarketDataService()
+var_engine = VaREngine(market_data)
+print(var_engine.calculate("AAPL", 100))
+```
