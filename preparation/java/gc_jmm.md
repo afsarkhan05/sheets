@@ -135,7 +135,8 @@ When you create a corporate account with Datadog or New Relic, you are generated
 
 in k8s deployment.xml we pass api (data dog or new relic) using k8s secret which will be used by agent attached to container to send telemetry data on their cloud which can be viewed from browser with account attached to that api key.
 
-- class Order {
+```java
+ class Order {
     static int count = 0;          // Heap: inside the Order.class object
     static final List<Order> ALL = new ArrayList<>();  // reference in Class object, list on heap
     int qty;                       // Heap: inside each Order object
@@ -147,3 +148,4 @@ in k8s deployment.xml we pass api (data dog or new relic) using k8s secret which
         // when process() returns: stack frame is popped, 'o' and 'a' become garbage if unreferenced
     }
 }   // Order's bytecode and method table: Metaspace
+```
