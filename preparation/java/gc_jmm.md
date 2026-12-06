@@ -153,3 +153,11 @@ Thread object (heap)
   └─ threadLocals : ThreadLocalMap (heap)
         └─ entry: key = weak ref to the ThreadLocal, value = strong ref to your object
 ```
+
+Error |	Area that's full
+OutOfMemoryError: |	Java heap space	Heap (-Xmx)
+OutOfMemoryError: |	Metaspace	Metaspace (-XX:MaxMetaspaceSize)
+StackOverflowError	|	A thread's stack (deep recursion, -Xss)
+OutOfMemoryError: |	unable to create native thread	OS or native memory for new thread stacks
+OutOfMemoryError: |	Direct buffer memory	Off-heap (-XX:MaxDirectMemorySize)
+OutOfMemoryError: |	GC overhead limit exceeded	Heap nearly full, GC thrashing
