@@ -134,3 +134,31 @@ Datadog's Continuous Profiler continuously takes tiny, 1% overhead thread snapsh
 When you create a corporate account with Datadog or New Relic, you are generated a unique, high-security cryptographic string called an API Key or License Key
 
 in k8s deployment.xml we pass api (data dog or new relic) using k8s secret which will be used by agent attached to container to send telemetry data on their cloud which can be viewed from browser with account attached to that api key.
+
+```java
+ class Order {
+    static int count = 0;          // Heap: inside the Order.class object
+    static final List<Order> ALL = new ArrayList<>();  // reference in Class object, list on heap
+    int qty;                       // Heap: inside each Order object
+    String name;                   // Heap: reference inside the Order, String object on heap
+
+    void process(int times) {      // 'times' (primitive): stack frame
+        Order o = new Order();     // 'o' (reference): stack. new Order(): heap
+        int[] a = new int[3];      // 'a': stack. the array itself: heap
+        // when process() returns: stack frame is popped, 'o' and 'a' become garbage if unreferenced
+    }
+}   // Order's bytecode and method table: Metaspace
+
+Thread object (heap)
+  └─ threadLocals : ThreadLocalMap (heap)
+        └─ entry: key = weak ref to the ThreadLocal, value = strong ref to your object
+```
+
+| Error |	Area that's full |	
+| --- | --- | 
+| OutOfMemoryError: |	Java heap space	Heap (-Xmx) |
+| OutOfMemoryError: |	Metaspace	Metaspace (-XX:MaxMetaspaceSize) |
+| StackOverflowError	|	A thread's stack (deep recursion, -Xss) |
+| OutOfMemoryError: |	unable to create native thread	OS or native memory for new thread stacks |
+| OutOfMemoryError: |	Direct buffer memory	Off-heap (-XX:MaxDirectMemorySize) |
+| OutOfMemoryError: |	GC overhead limit exceeded	Heap nearly full, GC thrashing |

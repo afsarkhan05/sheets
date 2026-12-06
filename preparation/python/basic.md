@@ -32,3 +32,66 @@ global (global variable
 - `[...]` → list comprehension → eager
 - `(...)` → generator expression → lazy
 - `tuple(...)` → materializes tuple → eager
+- NumPy is a library for fast math on large lists of numbers.
+- A normal Python list stores each number as a separate object scattered in memory.
+- Pandas is a library for working with tables, like an Excel sheet or a database table, inside Python. It is built on top of NumPy
+- so i assume numpy is wrapper on the top of array (contigious) with extra function and feature and pandas is another library on the top of numpy and pandas deal with 2d arrays and provide even more flexility like a columnar table
+- Numpy defines its own array type, ndarray, implemented in C. An ndarray is a small header describing the data, plus a raw memory buffer
+- Corrected version of your sentence: NumPy is a C-based library with its own contiguous N-dimensional array type plus fast math. Pandas builds on NumPy arrays, stores same-dtype columns as 2D blocks, and adds labels and table operations like a columnar table.
+- Java splits memory into stack, heap (young/old), metaspace, and off-heap, with tracing GC that compacts. CPython has a single private heap built on pymalloc, stores everything (including ints) as heap objects, uses reference counting plus a cyclic GC, and never moves objects. For numeric workloads, escape that overhead with NumPy or Arrow buffers, which behave like Java primitives and off-heap memory.
+
+```python
+positions.merge(
+    prices,
+    on="instrument_id",
+    how="left",
+    validate="many_to_one"
+)
+Multiple positions may reference an instrument, but prices must contain at most one row per instrument.
+If the data violates that assumption, Pandas raises an error instead of silently producing an unexpected Cartesian multiplication.
+
+df["price"].isna()
+this gives series(series mean 1 label df in simple term)
+```
+
+```python
+class Position:
+    def __init__(self, instrument_id, quantity, price):
+        self.instrument_id = instrument_id
+        self.quantity = quantity
+        self.price = price
+
+    def market_value(self):
+        return self.quantity * self.price
+position = Position("AAPL", 100, 250)
+
+print(position.market_value())
+# 25000
+```
+
+```python
+class RiskEngine:
+    def calculate(self):
+        raise NotImplementedError
+
+
+class VaREngine(RiskEngine):
+    def calculate(self):
+        return "Calculating VaR"
+
+
+class StressEngine(RiskEngine):
+    def calculate(self):
+        return "Calculating Stress"
+# overriding - here Risk Engine class is parent class
+
+class RiskEngine:
+    def __init__(self, engine_name):
+        self.engine_name = engine_name
+
+
+class VaREngine(RiskEngine):
+    def __init__(self, engine_name, confidence_level):
+        super().__init__(engine_name)
+        self.confidence_level = confidence_level
+```
