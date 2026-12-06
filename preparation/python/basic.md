@@ -48,6 +48,8 @@ positions.merge(
     validate="many_to_one"
 )
 Multiple positions may reference an instrument, but prices must contain at most one row per instrument.
-
 If the data violates that assumption, Pandas raises an error instead of silently producing an unexpected Cartesian multiplication.
+
+df["price"].isna()
+this gives series(series mean 1 label df in simple term)
 ```
