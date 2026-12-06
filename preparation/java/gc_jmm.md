@@ -148,4 +148,8 @@ in k8s deployment.xml we pass api (data dog or new relic) using k8s secret which
         // when process() returns: stack frame is popped, 'o' and 'a' become garbage if unreferenced
     }
 }   // Order's bytecode and method table: Metaspace
+
+Thread object (heap)
+  └─ threadLocals : ThreadLocalMap (heap)
+        └─ entry: key = weak ref to the ThreadLocal, value = strong ref to your object
 ```
