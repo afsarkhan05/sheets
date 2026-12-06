@@ -68,3 +68,30 @@ position = Position("AAPL", 100, 250)
 print(position.market_value())
 # 25000
 ```
+
+```python
+class RiskEngine:
+    def calculate(self):
+        raise NotImplementedError
+
+
+class VaREngine(RiskEngine):
+    def calculate(self):
+        return "Calculating VaR"
+
+
+class StressEngine(RiskEngine):
+    def calculate(self):
+        return "Calculating Stress"
+# overriding - here Risk Engine class is parent class
+
+class RiskEngine:
+    def __init__(self, engine_name):
+        self.engine_name = engine_name
+
+
+class VaREngine(RiskEngine):
+    def __init__(self, engine_name, confidence_level):
+        super().__init__(engine_name)
+        self.confidence_level = confidence_level
+```
