@@ -27,18 +27,22 @@ Table version of `common_terms/alternative_tech.md`, with corrections and extra 
 
 These are different kinds of tools, not alternatives to each other.
 
-| Tool | Role | Notes |
-|---|---|---|
-| JUnit 5 | Test framework | Default in Spring Boot |
-| TestNG | Test framework | Alternative to JUnit, strong parameterization and grouping |
-| Mockito | Mocking library | Works with both JUnit and TestNG |
-| AssertJ, Hamcrest | Assertion libraries | Readable assertions |
-| Cucumber | BDD framework | Tests written in Gherkin (Given, When, Then) |
-| Selenium | Browser UI automation | Not a unit test tool, used for end-to-end tests |
-| Playwright | Browser UI automation | Modern alternative to Selenium |
-| Testcontainers | Real dependencies in Docker for tests | PostgreSQL, Kafka, Redis in integration tests |
-| WireMock | Mock HTTP services | Stub external APIs |
-| REST Assured | API testing DSL | Fluent HTTP assertions |
+| Tool                | Role                                  | Notes                                                      |
+|---------------------|---------------------------------------|------------------------------------------------------------|
+| JUnit 5             | Test framework                        | Default in Spring Boot                                     |
+| TestNG              | Test framework                        | Alternative to JUnit, strong parameterization and grouping |
+| Mockito             | Mocking library                       | Works with both JUnit and TestNG                           |
+| AssertJ, Hamcrest   | Assertion libraries                   | Readable assertions                                        |
+| Cucumber            | BDD framework                         | Tests written in Gherkin (Given, When, Then)               |
+| Selenium            | Browser UI automation                 | Not a unit test tool, used for end-to-end tests            |
+| Playwright          | Browser UI automation                 | Modern alternative to Selenium                             |
+| Testcontainers      | Real dependencies in Docker for tests | PostgreSQL, Kafka, Redis in integration tests              |
+| WireMock            | Mock HTTP services                    | Stub external APIs                                         |
+| REST Assured        | API testing DSL                       | Fluent HTTP assertions                                     |
+ | Python Decorator    | Spring AOP                            | both hides other feature around original function          |
+ | *args in python     | Object... args in java                | any number of arguments like tuple                         |
+| **kwargs in python  | Map<String, Object> in java           | any number of dictionary argumane like name=ak             |
+ | with open("data.txt", "r") as file: | try-with-resources     | Python with is like java try with resource which closes them |
 
 | Python equivalent | Role |
 |---|---|

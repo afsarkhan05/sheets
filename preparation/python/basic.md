@@ -135,3 +135,38 @@ Calculating risk
 After function execution
 ```
 - Understand decorators as function wrapping and higher-order functions, not merely as Python's equivalent of Spring AOP.
+
+```python
+with open("positions.csv", "r") as file:
+    data = file.read()
+
+# Python automatically closes the file when execution leaves the with block, including when an exception occurs.
+```
+
+```python
+
+def calculate_market_value(price, quantity):
+    return price * quantity
+
+OR with lambda (A lambda is a small anonymous function.)
+
+calculate_market_value = lambda price, quantity: price * quantity
+```
+
+```python
+high_prices = []
+for price in prices:
+    if price > 100:
+        high_prices.append(price)
+
+OR equivalent is
+
+high_prices = [price for price in prices if price > 100]
+
+# [ <1. what to keep/transform>  <2. the loop>  <3. optional filter> ]
+
+# java equivalent
+List<Double> highPrices = prices.stream()
+.filter(price -> price > 100)
+.toList();
+```
