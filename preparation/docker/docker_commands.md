@@ -136,3 +136,11 @@ systemctl --user stop docker-desktop (stop service)
 
 kubectl create secret docker-registry my_secret --docker-server='https://index.docker.io/v1/' --docker-username=my_username --docker-password='my_pas' --namespace=my_ns
 ```
+
+
+- Docker Compose vs K8s
+Scheduling scope: Compose only orchestrates containers on a single host. Kubernetes schedules pods across a multi-node cluster, deciding which node has capacity/resources for each pod.
+Self-healing: Compose has no automatic restart-on-failure-across-nodes logic (just basic restart: always policy per container, same host). K8s continuously reconciles actual state vs desired state via its control loop — if a node dies entirely, K8s reschedules its pods onto healthy nodes automatically.
+Scaling: Compose scaling (docker-compose up --scale) is manual and host-bound. K8s has the Horizontal Pod Autoscaler, scaling pod replicas automatically based on CPU/memory/custom metrics, across the whole cluster.
+Rolling updates/rollbacks: K8s Deployments manage zero-downtime rolling updates and automatic rollback on failed health checks natively; Compose has no concept of this at all.
+So the precise answer is: Compose = single-host container lifecycle tool; K8s = distributed-systems control plane that continuously reconciles desired vs actual cluster state. "Easier to manage at scale" is the symptom; the cause is that K8s is a full orchestrator with a reconciliation loop, not just a multi-container launcher.
