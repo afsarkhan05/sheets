@@ -5,7 +5,7 @@
 module vs package (module just one python class where as package is `__init__` with multi py files)  
 PIP --> Python Installer Package - Way to install py package  
 Interpreter, Compiler language, easy to learn, community support, 3rd party lib support, AI support, lightweight  
-List[] & Set -> utable  
+List[] & Set -> Mutable  
 Tuple() (Immutable object)  
 global (global variable  
 `_var` (protected)  
@@ -113,3 +113,25 @@ market_data = MarketDataService()
 var_engine = VaREngine(market_data)
 print(var_engine.calculate("AAPL", 100))
 ```
+```python
+def my_decorator(func):
+    def wrapper():
+        print("Before function execution")
+        func()
+        print("After function execution")
+    return wrapper
+
+
+@my_decorator
+def calculate_risk():
+    print("Calculating risk")
+
+
+calculate_risk()
+
+result will be:
+Before function execution
+Calculating risk
+After function execution
+```
+- Understand decorators as function wrapping and higher-order functions, not merely as Python's equivalent of Spring AOP.

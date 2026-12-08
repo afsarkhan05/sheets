@@ -138,7 +138,7 @@ kubectl create secret docker-registry my_secret --docker-server='https://index.d
 ```
 
 
-- Docker Compose vs K8s
+### Docker Compose vs K8s?
 Scheduling scope: Compose only orchestrates containers on a single host. Kubernetes schedules pods across a multi-node cluster, deciding which node has capacity/resources for each pod.
 Self-healing: Compose has no automatic restart-on-failure-across-nodes logic (just basic restart: always policy per container, same host). K8s continuously reconciles actual state vs desired state via its control loop — if a node dies entirely, K8s reschedules its pods onto healthy nodes automatically.
 Scaling: Compose scaling (docker-compose up --scale) is manual and host-bound. K8s has the Horizontal Pod Autoscaler, scaling pod replicas automatically based on CPU/memory/custom metrics, across the whole cluster.
@@ -146,7 +146,7 @@ Rolling updates/rollbacks: K8s Deployments manage zero-downtime rolling updates 
 So the precise answer is: Compose = single-host container lifecycle tool; K8s = distributed-systems control plane that continuously reconciles desired vs actual cluster state. "Easier to manage at scale" is the symptom; the cause is that K8s is a full orchestrator with a reconciliation loop, not just a multi-container launcher.
 
 
-- Docker:
+### How Docker containers run in isolation and securely on host?
 Namespaces = isolate visibility (what the process can see): its own PID tree, network interfaces, mounts, hostname. This is why a container can't see other containers' processes or the host's full filesystem.
 cgroups = isolate/limit consumption (what the process can use): CPU shares/quota, memory ceiling, I/O bandwidth, max PIDs. This is what actually enforces --memory=2g and triggers the OOM-killer.
 So: namespaces = "what you can see," cgroups = "what you can take." Your answer had the right idea but swapped which one does what — good to be crisp on this distinction since it's a common one-liner interview question.

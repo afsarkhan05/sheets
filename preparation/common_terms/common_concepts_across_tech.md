@@ -49,15 +49,15 @@ Each layer wraps the one below it. Spring Data JPA wraps JPA, not Hibernate dire
 
 **Idea:** the framework wraps your bean in a proxy that adds behavior before and after your method.
 
-| Feature | What the proxy adds |
-|---|---|
-| `@Transactional` | Begin, commit or roll back |
-| `@Cacheable` | Check cache before calling |
-| `@Async` | Run on another thread |
-| `@Retryable` / Resilience4j | Retry, circuit breaker |
-| `@PreAuthorize` | Security check |
-| `@Timed` | Metrics |
-| Python decorators | Same idea, implemented by wrapping a function |
+| Feature | What the proxy adds                                                   |
+|---|-----------------------------------------------------------------------|
+| `@Transactional` | Begin, commit or roll back                                            |
+| `@Cacheable` | Check cache before calling                                            |
+| `@Async` | Run on another thread                                                 |
+| `@Retryable` / Resilience4j | Retry, circuit breaker                                                |
+| `@PreAuthorize` | Security check                                                        |
+| `@Timed` | Metrics                                                               |
+| Python decorators | Same idea, implemented by wrapping a function decorators are like aop |
 
 `@Transactional` is an aspect, implemented with Spring AOP.
 

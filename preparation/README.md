@@ -26,6 +26,7 @@ Study and interview-prep notes, grouped by topic.
 - [OSI Layers](design/osi_layers.md)
 - [Software Security](design/software_security.md)
 - [SSL Nginx](design/ssl_nginx.md)
+- [Sort Algorithm](design/sort_algorithm.md)
 
 ## Docker
 
@@ -68,7 +69,7 @@ Study and interview-prep notes, grouped by topic.
 
 ## Spring
 
-- [Alternative Tech](spring/alternative_tech.md)
+- [Alternative Tech](common_terms/alternative_tech_tables.md)
 - [Basic Spring](spring/basic_spring.md)
 - [Generic HTTP Token](spring/generic_http_token.md)
 - [Microservice Best Practices](spring/microservice_best_practices.md)
