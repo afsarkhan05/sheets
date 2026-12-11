@@ -2,7 +2,8 @@
 
 ## Section A — Java Coding and Language Fundamentals
 
-### Q1. Calculate factorial of N and print the first 10 digits. How would you verify the result?
+<details>
+<summary><strong>Q1. Calculate factorial of N and print the first 10 digits. How would you verify the result?</strong></summary>
 
 **Naive explanation**
 
@@ -73,9 +74,10 @@ Verification strategies:
 2. What is the result of `0!`? It is 1 by mathematical definition.
 3. Can recursion be used? Yes, but iterative code avoids stack growth for large N.
 
----
+</details>
 
-### Q2. Find the middle element of a linked list in one traversal.
+<details>
+<summary><strong>Q2. Find the middle element of a linked list in one traversal.</strong></summary>
 
 **Naive explanation**
 
@@ -140,9 +142,10 @@ Result: 4
 2. How do you detect a cycle? Use Floyd's slow/fast pointer algorithm.
 3. Why not use an ArrayList? A linked list may not support constant-time indexed access.
 
----
+</details>
 
-### Q3. Parse "$123,840/y" into an integer.
+<details>
+<summary><strong>Q3. Parse "$123,840/y" into an integer.</strong></summary>
 
 **Naive explanation**
 
@@ -213,9 +216,10 @@ This is appropriate only when the input follows the expected US number format an
 2. What if the input is negative? Define and validate the expected format.
 3. Why not use `double` for money? Binary floating-point cannot exactly represent many decimal fractions.
 
----
+</details>
 
-### Q4. Check whether brackets are balanced.
+<details>
+<summary><strong>Q4. Check whether brackets are balanced.</strong></summary>
 
 **Naive explanation**
 
@@ -279,9 +283,10 @@ The stack is appropriate because the most recently opened bracket must be closed
 2. How do you handle brackets inside quoted strings? Add a state machine that tracks string and escape states.
 3. What happens if a closing bracket appears first? Return false because the stack is empty.
 
----
+</details>
 
-### Q5. Convert a number to binary and find the longest consecutive run of zeros.
+<details>
+<summary><strong>Q5. Convert a number to binary and find the longest consecutive run of zeros.</strong></summary>
 
 **Naive explanation**
 
@@ -339,9 +344,10 @@ A bitwise solution can avoid constructing the string, but the string-based imple
 2. Can you solve it without a string? Yes, scan bits using shifts and masks.
 3. What is the complexity? Linear in the number of bits inspected.
 
----
+</details>
 
-### Q6. Find the nearest common parent class for a list of classes.
+<details>
+<summary><strong>Q6. Find the nearest common parent class for a list of classes.</strong></summary>
 
 **Naive explanation**
 
@@ -410,9 +416,10 @@ Java supports multiple interface inheritance, so finding a nearest common interf
 2. What about interfaces? `getSuperclass()` does not enumerate implemented interfaces.
 3. What if the list contains null? Validate and reject null entries.
 
----
+</details>
 
-### Q7. How do you choose the right Java collection for a scenario?
+<details>
+<summary><strong>Q7. How do you choose the right Java collection for a scenario?</strong></summary>
 
 | Requirement | Collection |
 |---|---|
@@ -449,9 +456,10 @@ Consider:
 2. Is HashMap thread-safe? No.
 3. Is ConcurrentHashMap always faster? No. It is designed for concurrent access, but workload and contention matter.
 
----
+</details>
 
-### Q8. Implement a region-specific scheduler without if/else.
+<details>
+<summary><strong>Q8. Implement a region-specific scheduler without if/else.</strong></summary>
 
 **Naive explanation**
 
@@ -544,11 +552,12 @@ For production, validate region identifiers and consider an enum or typed key ra
 2. How does Spring populate the map? It injects matching beans keyed by bean name.
 3. What if two strategies use the same bean name? Spring bean registration will fail or conflict depending on configuration.
 
----
+</details>
 
 ## Section B — Java Concurrency and JVM
 
-### Q9. Diagnose deadlock in a money-transfer application.
+<details>
+<summary><strong>Q9. Diagnose deadlock in a money-transfer application.</strong></summary>
 
 **Scenario**
 
@@ -611,9 +620,10 @@ For multi-instance applications, Java `synchronized` is insufficient because it 
 2. Can `ReentrantLock.tryLock()` help? Yes, it can avoid indefinite waiting if timeout and recovery behavior are designed correctly.
 3. Does a database transaction automatically prevent deadlock? No. Databases can detect deadlocks and abort one transaction.
 
----
+</details>
 
-### Q10. Print a sequence in strict order using exactly four threads.
+<details>
+<summary><strong>Q10. Print a sequence in strict order using exactly four threads.</strong></summary>
 
 **Problem**
 
@@ -712,9 +722,10 @@ Alternative approaches include:
 2. Why not `sleep()`? Sleep does not coordinate or establish ordering.
 3. Can virtual threads solve this automatically? No. They make threads cheaper but do not establish synchronization order.
 
----
+</details>
 
-### Q11. Explain multithreading in Spring Boot microservices.
+<details>
+<summary><strong>Q11. Explain multithreading in Spring Boot microservices.</strong></summary>
 
 **Naive explanation**
 
@@ -788,9 +799,10 @@ Important production considerations:
 2. What happens when the pool is exhausted? Requests may queue, be rejected, or experience increased latency depending on configuration.
 3. Are virtual threads a replacement for all thread pools? No. Resource limits and downstream concurrency still need control.
 
----
+</details>
 
-### Q12. Explain JVM architecture, class loaders, runtime memory areas, and garbage collection.
+<details>
+<summary><strong>Q12. Explain JVM architecture, class loaders, runtime memory areas, and garbage collection.</strong></summary>
 
 **Naive explanation**
 
@@ -857,11 +869,12 @@ Common production tools:
 2. What causes OutOfMemoryError? Heap exhaustion, Metaspace exhaustion, native memory exhaustion, or other resource limits.
 3. What is the difference between heap and stack? Heap stores objects; each thread has its own stack for execution frames.
 
----
+</details>
 
 ## Section C — Spring Boot and Transaction Management
 
-### Q13. A Spring `@Transactional` method catches an exception. Why might partial data still commit?
+<details>
+<summary><strong>Q13. A Spring <code>@Transactional</code> method catches an exception. Why might partial data still commit?</strong></summary>
 
 **Scenario**
 
@@ -924,9 +937,10 @@ In a real application, prefer a suitable unchecked domain exception or explicitl
 2. How do you configure rollback for checked exceptions? `@Transactional(rollbackFor = Exception.class)`.
 3. Does catching an exception always commit? Not necessarily; the transaction may already be marked rollback-only.
 
----
+</details>
 
-### Q14. Does `@Transactional` roll back on checked exceptions?
+<details>
+<summary><strong>Q14. Does <code>@Transactional</code> roll back on checked exceptions?</strong></summary>
 
 By default, Spring's traditional declarative transaction rules roll back for unchecked exceptions and errors, not checked exceptions.
 
@@ -950,9 +964,10 @@ This configuration requests rollback for the checked exception.
 2. What happens if the exception is caught? It may not trigger rollback unless rollback-only is set.
 3. Does `@Transactional` work on private methods by default? Standard proxy-based Spring transaction management does not intercept private methods.
 
----
+</details>
 
-### Q15. Why is an `@Value` field null inside a constructor?
+<details>
+<summary><strong>Q15. Why is an <code>@Value</code> field null inside a constructor?</strong></summary>
 
 Example:
 
@@ -998,9 +1013,10 @@ For multiple related configuration values, use `@ConfigurationProperties`.
 2. What happens if a required property is missing? Application startup generally fails when a required placeholder cannot be resolved.
 3. Can `@Value` be used on constructors? Yes, as shown.
 
----
+</details>
 
-### Q16. A Spring Boot upgrade causes a circular dependency startup failure. How do you fix it?
+<details>
+<summary><strong>Q16. A Spring Boot upgrade causes a circular dependency startup failure. How do you fix it?</strong></summary>
 
 **Naive explanation**
 
@@ -1053,11 +1069,12 @@ Circular dependencies often reveal:
 2. Is `@Lazy` always wrong? No, but it can conceal an undesirable dependency.
 3. What is dependency inversion? High-level modules depend on abstractions rather than concrete low-level implementations.
 
----
+</details>
 
 ## Section D — PostgreSQL and Hibernate
 
-### Q17. Kubernetes pods increase from 5 to 20, and PostgreSQL connections become exhausted.
+<details>
+<summary><strong>Q17. Kubernetes pods increase from 5 to 20, and PostgreSQL connections become exhausted.</strong></summary>
 
 **Naive explanation**
 
@@ -1093,9 +1110,10 @@ If PostgreSQL only has capacity for 250 application connections, the new configu
 2. What is PgBouncer? A PostgreSQL connection-pooling proxy.
 3. Why can more pods make latency worse? They can overload shared database resources.
 
----
+</details>
 
-### Q18. Hibernate `saveAll()` processes 10,000 entities but still performs 10,000 inserts. Why?
+<details>
+<summary><strong>Q18. Hibernate <code>saveAll()</code> processes 10,000 entities but still performs 10,000 inserts. Why?</strong></summary>
 
 **Naive explanation**
 
@@ -1145,9 +1163,10 @@ Important considerations:
 2. Why call `clear()`? To prevent persistence-context growth.
 3. Does batching mean one SQL insert statement? Usually it means grouped JDBC execution, not necessarily one multi-row SQL statement.
 
----
+</details>
 
-### Q19. Disabling Open Session in View causes `LazyInitializationException`. What is the correct fix?
+<details>
+<summary><strong>Q19. Disabling Open Session in View causes <code>LazyInitializationException</code>. What is the correct fix?</strong></summary>
 
 **Naive explanation**
 
@@ -1186,11 +1205,12 @@ Then map to a response DTO while the transaction is active.
 2. Why disable it? It makes database access boundaries more explicit and avoids unexpected lazy loading during response rendering.
 3. Is `FetchType.EAGER` the solution? Not generally. It can cause excessive loading and performance problems.
 
----
+</details>
 
 ## Section E — Kafka and Distributed Systems
 
-### Q20. Increasing Kafka partition count breaks per-customer ordering. Why?
+<details>
+<summary><strong>Q20. Increasing Kafka partition count breaks per-customer ordering. Why?</strong></summary>
 
 **Naive explanation**
 
@@ -1231,9 +1251,10 @@ If strict per-customer ordering must survive partition expansion:
 2. What does a partition key do? Determines which partition receives a record under the partitioner.
 3. Can multiple consumers process the same partition concurrently in one group? A partition is assigned to one consumer in a group at a time, though application-level asynchronous processing can still reorder completion.
 
----
+</details>
 
-### Q21. Explain Kafka delivery semantics.
+<details>
+<summary><strong>Q21. Explain Kafka delivery semantics.</strong></summary>
 
 **At-most-once**
 - Message may be lost.
@@ -1253,11 +1274,12 @@ If strict per-customer ordering must survive partition expansion:
 2. What is a DLQ? A dead-letter queue or topic for messages that cannot be processed successfully.
 3. Should every failed event go immediately to a DLQ? No. Transient failures may need bounded retries first.
 
----
+</details>
 
 ## Section F — Redis
 
-### Q22. Redis reaches `maxmemory`, and writes start failing. What do you do?
+<details>
+<summary><strong>Q22. Redis reaches <code>maxmemory</code>, and writes start failing. What do you do?</strong></summary>
 
 **Naive explanation**
 
@@ -1293,9 +1315,10 @@ With `noeviction`, writes that need additional memory can fail.
 2. What is LFU? Least Frequently Used.
 3. Should every Redis key have a TTL? Not necessarily. It depends on whether the data is cache state or durable application state.
 
----
+</details>
 
-### Q23. Redis Cluster has one node at 100% CPU while others are idle.
+<details>
+<summary><strong>Q23. Redis Cluster has one node at 100% CPU while others are idle.</strong></summary>
 
 **Naive explanation**
 
@@ -1328,11 +1351,12 @@ Potential mitigations:
 2. Can one hot key be distributed across multiple slots automatically? No. A single key maps to one slot.
 3. Why can hash tags cause hotspots? Multiple keys sharing a hash tag are deliberately mapped to the same slot.
 
----
+</details>
 
 ## Section G — Security
 
-### Q24. A JWT remains valid for 30 minutes after logout. How do you fix it?
+<details>
+<summary><strong>Q24. A JWT remains valid for 30 minutes after logout. How do you fix it?</strong></summary>
 
 **Naive explanation**
 
@@ -1369,11 +1393,12 @@ Trade-off: a denylist introduces state and an additional lookup.
 2. Is JWT encryption required? Not necessarily. Signing provides integrity; encryption is needed only if token contents must be confidential.
 3. What is the difference between authentication and authorization? Authentication establishes identity; authorization determines permitted actions.
 
----
+</details>
 
 ## Section H — Java Modernization and Language Traps
 
-### Q25. Why does `Stream.toList()` throw `UnsupportedOperationException` when adding an element?
+<details>
+<summary><strong>Q25. Why does <code>Stream.toList()</code> throw <code>UnsupportedOperationException</code> when adding an element?</strong></summary>
 
 **Naive explanation**
 
@@ -1411,9 +1436,10 @@ values.add("C");
 2. What is the difference between `List.of()` and `new ArrayList<>()`? The former is unmodifiable; the latter is mutable.
 3. Which should you use when mutation is required? Explicitly request a mutable collection.
 
----
+</details>
 
-### Q26. Why does comparing two `Long` values with `==` work in tests but fail in production?
+<details>
+<summary><strong>Q26. Why does comparing two <code>Long</code> values with <code>==</code> work in tests but fail in production?</strong></summary>
 
 **Naive explanation**
 
@@ -1459,9 +1485,10 @@ Therefore, tests using small values may accidentally pass.
 2. What is autoboxing? Automatic conversion between primitive values and wrapper objects.
 3. Can `==` compare two primitive longs safely? Yes, because primitive values are compared.
 
----
+</details>
 
-### Q27. Why does removing an item from a list inside a for-each loop cause ConcurrentModificationException?
+<details>
+<summary><strong>Q27. Why does removing an item from a list inside a for-each loop cause ConcurrentModificationException?</strong></summary>
 
 **Naive explanation**
 
@@ -1514,9 +1541,10 @@ This behavior is best-effort detection, not a concurrency-safety guarantee.
 2. Is ArrayList thread-safe? No.
 3. What is CopyOnWriteArrayList? A collection that creates a new backing array for structural modifications, useful for read-heavy workloads with relatively few writes.
 
----
+</details>
 
-### Q28. What happens when both the try block and `close()` throw exceptions in try-with-resources?
+<details>
+<summary><strong>Q28. What happens when both the try block and <code>close()</code> throw exceptions in try-with-resources?</strong></summary>
 
 **Naive explanation**
 
@@ -1561,11 +1589,12 @@ Suppressed exceptions preserve secondary failures without hiding the primary fai
 2. What happens if the try block succeeds but close fails? The close exception is propagated.
 3. Why is this better than manual finally blocks? It handles resource cleanup and suppressed exceptions consistently.
 
----
+</details>
 
 ## Section I — Additional Concurrency and Production Scenarios
 
-### Q29. ThreadPoolExecutor has core size 10, maximum size 50, and an unbounded queue. Traffic increases 10x. What happens?
+<details>
+<summary><strong>Q29. ThreadPoolExecutor has core size 10, maximum size 50, and an unbounded queue. Traffic increases 10x. What happens?</strong></summary>
 
 **Naive explanation**
 
@@ -1610,9 +1639,10 @@ An unbounded queue can effectively prevent growth beyond core size.
 2. What is queue capacity? The maximum number of waiting tasks.
 3. How do you size the pool? Based on workload type, downstream limits, CPU capacity, and load testing.
 
----
+</details>
 
-### Q30. Why can `CompletableFuture.supplyAsync()` cause production problems without an explicit executor?
+<details>
+<summary><strong>Q30. Why can <code>CompletableFuture.supplyAsync()</code> cause production problems without an explicit executor?</strong></summary>
 
 **Naive explanation**
 
@@ -1652,9 +1682,10 @@ Consider:
 2. What is the difference between `thenApply()` and `thenApplyAsync()`? The latter schedules execution asynchronously using a default or supplied executor.
 3. Does CompletableFuture guarantee a new thread? No.
 
----
+</details>
 
-### Q31. Why does `SimpleDateFormat` produce incorrect dates under concurrent load?
+<details>
+<summary><strong>Q31. Why does <code>SimpleDateFormat</code> produce incorrect dates under concurrent load?</strong></summary>
 
 **Naive explanation**
 
@@ -1696,9 +1727,10 @@ For timestamps, be explicit about:
 2. What should represent a point in time? Usually `Instant`.
 3. What should represent a date without a time zone? `LocalDate`.
 
----
+</details>
 
-### Q32. Spring Boot takes 90 seconds to start, and Kubernetes repeatedly restarts it. How do you diagnose it?
+<details>
+<summary><strong>Q32. Spring Boot takes 90 seconds to start, and Kubernetes repeatedly restarts it. How do you diagnose it?</strong></summary>
 
 **Naive explanation**
 
@@ -1765,7 +1797,7 @@ Do not make liveness depend on every downstream service. A temporary database ou
 2. What is the difference between a startup and liveness probe? Startup handles initialization; liveness handles ongoing process health.
 3. How do you optimize Spring Boot startup? Profile startup, remove unnecessary work, optimize bean initialization, and defer nonessential initialization where appropriate.
 
----
+</details>
 
 # Final Review — 32 Additional Interview Prompts
 

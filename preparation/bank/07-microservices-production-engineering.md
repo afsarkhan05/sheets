@@ -5,7 +5,8 @@
 
 ---
 
-## 1. What are microservices, and when should you use them?
+<details>
+<summary><strong>1. What are microservices, and when should you use them?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -92,9 +93,10 @@ A service boundary is not necessarily one entity or one database table. It shoul
 3. When would you choose a monolith?
     - When the domain and team are small, deployment independence is not needed, or operational maturity is insufficient.
 
----
+</details>
 
-## 2. How do you decide microservice boundaries?
+<details>
+<summary><strong>2. How do you decide microservice boundaries?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -166,9 +168,10 @@ Own data    Own data Own data
 3. What is a distributed monolith?
     - An architecture with separate services that remain tightly coupled through deployment, runtime dependencies, or shared data.
 
----
+</details>
 
-## 3. What is an API Gateway, and why do we need it?
+<details>
+<summary><strong>3. What is an API Gateway, and why do we need it?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -238,9 +241,10 @@ An API Gateway becomes useful when centralized routing, security, API governance
 3. Can it become a bottleneck?
     - Yes. It must be horizontally scalable, highly available, and monitored.
 
----
+</details>
 
-## 4. What is service discovery?
+<details>
+<summary><strong>4. What is service discovery?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -304,9 +308,10 @@ Healthy Inventory instances
 3. Does DNS always provide immediate updates?
     - No. Caching and TTLs can delay visibility of changes.
 
----
+</details>
 
-## 5. How do microservices communicate: synchronous vs asynchronous?
+<details>
+<summary><strong>5. How do microservices communicate: synchronous vs asynchronous?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -361,9 +366,10 @@ Order -> Kafka -> Payment
 3. What if a user needs an immediate result from an asynchronous workflow?
     - Return an accepted response with an operation ID and provide status polling, WebSocket, or callback notification.
 
----
+</details>
 
-## 6. What is a Circuit Breaker pattern?
+<details>
+<summary><strong>6. What is a Circuit Breaker pattern?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -448,9 +454,10 @@ Half-open
 3. Can a fallback be dangerous?
     - Yes. A fallback must preserve business correctness and must not invent success.
 
----
+</details>
 
-## 7. What is the difference between timeout, retry, circuit breaker, and bulkhead?
+<details>
+<summary><strong>7. What is the difference between timeout, retry, circuit breaker, and bulkhead?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -522,9 +529,10 @@ Other services remain healthy
 3. What is a retry storm?
     - Many clients retry simultaneously and overload an already unhealthy service.
 
----
+</details>
 
-## 8. What is the difference between rate limiting and throttling?
+<details>
+<summary><strong>8. What is the difference between rate limiting and throttling?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -588,9 +596,10 @@ Process   HTTP 429
 3. What is the difference between 429 and 503?
     - 429 indicates the client exceeded a rate limit; 503 indicates the service is temporarily unavailable or unable to handle the request.
 
----
+</details>
 
-## 9. How do you handle service-to-service authentication?
+<details>
+<summary><strong>9. How do you handle service-to-service authentication?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -668,9 +677,10 @@ Execute
 3. Should internal APIs be unauthenticated?
     - No. Internal network location is not sufficient authorization.
 
----
+</details>
 
-## 10. What is distributed tracing, and how does it work?
+<details>
+<summary><strong>10. What is distributed tracing, and how does it work?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -746,9 +756,10 @@ Slow         Fast
 3. What is sampling?
     - Recording only a selected portion of traces to control storage and processing costs.
 
----
+</details>
 
-## 11. What is the difference between logs, metrics, and traces?
+<details>
+<summary><strong>11. What is the difference between logs, metrics, and traces?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -811,9 +822,10 @@ What? How? Where?
 3. Should every request be traced?
     - Not necessarily. Sampling is commonly used.
 
----
+</details>
 
-## 12. What is graceful degradation?
+<details>
+<summary><strong>12. What is graceful degradation?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -873,9 +885,10 @@ Checkout remains available
 3. How do you identify critical dependencies?
     - Map business workflows and their invariants.
 
----
+</details>
 
-## 13. What is the difference between horizontal and vertical scaling?
+<details>
+<summary><strong>13. What is the difference between horizontal and vertical scaling?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -937,9 +950,10 @@ Horizontal scaling is not unlimited. Database capacity, connection pools, networ
 3. What is stateless architecture?
     - Instances do not rely on local state being preserved between requests.
 
----
+</details>
 
-## 14. How do you handle a downstream service becoming slow?
+<details>
+<summary><strong>14. How do you handle a downstream service becoming slow?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1011,9 +1025,10 @@ Payment Service
 3. Do virtual threads eliminate bulkheads?
     - No. They reduce thread-management cost but do not create unlimited downstream capacity.
 
----
+</details>
 
-## 15. How do you deploy microservices safely?
+<details>
+<summary><strong>15. How do you deploy microservices safely?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1087,9 +1102,10 @@ New: 100%
 3. When should a canary be rolled back?
     - When error rate, latency, resource usage, or business metrics exceed defined thresholds.
 
----
+</details>
 
-## 16. What is the difference between liveness and readiness probes?
+<details>
+<summary><strong>16. What is the difference between liveness and readiness probes?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1142,9 +1158,10 @@ Liveness checks continue
 3. What does a startup probe solve?
     - It allows slow initialization without premature liveness failure.
 
----
+</details>
 
-## 17. How do you handle a critical production incident?
+<details>
+<summary><strong>17. How do you handle a critical production incident?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1216,9 +1233,10 @@ Prevent recurrence
 3. What is a blameless postmortem?
     - An investigation focused on system conditions and process improvements rather than assigning personal blame.
 
----
+</details>
 
-## 18. How do you design a service to handle 10x traffic?
+<details>
+<summary><strong>18. How do you design a service to handle 10x traffic?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1304,9 +1322,10 @@ Controlled rollout
 3. What is load shedding?
     - Rejecting nonessential or excess work to protect critical operations.
 
----
+</details>
 
-## 19. How do you prevent cascading failures?
+<details>
+<summary><strong>19. How do you prevent cascading failures?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1377,9 +1396,10 @@ Other business functions continue
 3. Why are pending business states important?
     - They represent uncertainty without incorrectly reporting success or failure.
 
----
+</details>
 
-## 20. How do you handle distributed configuration and secrets?
+<details>
+<summary><strong>20. How do you handle distributed configuration and secrets?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1448,9 +1468,10 @@ Connect to dependency
 3. Why prefer short-lived credentials?
     - They reduce the impact window if credentials are compromised.
 
----
+</details>
 
-# 21. Production Scenario: Payment Service is slow
+<details>
+<summary><strong>21. Production Scenario: Payment Service is slow</strong></summary>
 
 ### Scenario
 
@@ -1473,9 +1494,10 @@ If the payment result is uncertain, I would persist a pending state and reconcil
 3. Should Order Service wait indefinitely?
     - No. Use deadlines and an explicit pending workflow.
 
----
+</details>
 
-# 22. Production Scenario: Kubernetes scales pods from 5 to 20 and PostgreSQL connections are exhausted
+<details>
+<summary><strong>22. Production Scenario: Kubernetes scales pods from 5 to 20 and PostgreSQL connections are exhausted</strong></summary>
 
 ### Scenario
 
@@ -1513,9 +1535,10 @@ I would also review autoscaling thresholds so pod scaling does not exceed downst
 3. What is connection pooling?
     - Reusing a bounded set of database connections instead of opening one for every request.
 
----
+</details>
 
-# 23. Production Scenario: Spring Boot startup takes 90 seconds and Kubernetes keeps restarting pods
+<details>
+<summary><strong>23. Production Scenario: Spring Boot startup takes 90 seconds and Kubernetes keeps restarting pods</strong></summary>
 
 ### Scenario
 
@@ -1540,9 +1563,10 @@ Readiness should remain false until the service can safely handle traffic.
 3. Should a pod receive traffic before readiness succeeds?
     - No, not through normal readiness-aware service routing.
 
----
+</details>
 
-# 24. Production Scenario: A critical downstream service becomes unavailable
+<details>
+<summary><strong>24. Production Scenario: A critical downstream service becomes unavailable</strong></summary>
 
 ### Scenario
 
@@ -1567,9 +1591,10 @@ I would monitor pending events, retry counts, DLQ growth, and oldest message age
 3. What if the notification provider remains down for hours?
     - Retain work durably, apply retry policies, and provide operational recovery or replay.
 
----
+</details>
 
-# 25. Production Scenario: A deployment introduces high error rates
+<details>
+<summary><strong>25. Production Scenario: A deployment introduces high error rates</strong></summary>
 
 ### Scenario
 
@@ -1594,9 +1619,10 @@ I would ensure the rollback does not conflict with irreversible database migrati
 3. What metrics determine canary success?
     - Error rate, latency, saturation, and business-specific metrics.
 
----
+</details>
 
-# 26. Production Scenario: High CPU, latency, and Kafka consumer lag
+<details>
+<summary><strong>26. Production Scenario: High CPU, latency, and Kafka consumer lag</strong></summary>
 
 ### Scenario
 
@@ -1627,7 +1653,7 @@ I would first mitigate customer impact, then isolate the bottleneck using JFR, t
 3. Why not immediately increase consumer count?
     - It can overload downstream systems without increasing useful throughput.
 
----
+</details>
 
 # 27. Senior-Level Microservices Design Checklist
 

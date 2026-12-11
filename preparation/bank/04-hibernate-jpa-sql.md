@@ -5,7 +5,8 @@
 
 ---
 
-## 1. What is Apache Kafka, and why do we use it?
+<details>
+<summary><strong>1. What is Apache Kafka, and why do we use it?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -88,9 +89,10 @@ Each partition is an ordered log. Kafka guarantees ordering within a partition, 
 3. Can Kafka retain messages after consumption?
     - Yes. Retention is controlled by time, size, or compaction policies, not simply by whether a consumer has read the message.
 
----
+</details>
 
-## 2. What are Kafka topics, partitions, offsets, and consumer groups?
+<details>
+<summary><strong>2. What are Kafka topics, partitions, offsets, and consumer groups?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -168,9 +170,10 @@ Remaining 12 consumers: idle for this topic
 3. How do you increase parallelism?
     - Increase partition count when appropriate and scale consumers, considering ordering and key distribution.
 
----
+</details>
 
-## 3. How does Kafka guarantee message ordering?
+<details>
+<summary><strong>3. How does Kafka guarantee message ordering?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -240,9 +243,10 @@ Partition 1:
 3. How do you preserve ordering in the application?
     - Use stable keys, sequential processing per key or partition, and avoid uncontrolled asynchronous completion.
 
----
+</details>
 
-## 4. What is the difference between at-most-once, at-least-once, and exactly-once delivery?
+<details>
+<summary><strong>4. What is the difference between at-most-once, at-least-once, and exactly-once delivery?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -311,9 +315,10 @@ A unique business event ID or idempotency key can prevent the second update from
 3. Which guarantee is most common in business systems?
     - At-least-once delivery with idempotent consumers.
 
----
+</details>
 
-## 5. How do you ensure zero message loss in Kafka?
+<details>
+<summary><strong>5. How do you ensure zero message loss in Kafka?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -407,9 +412,10 @@ Commit offset
 3. Does Kafka replication prevent all data loss?
     - No. Incorrect configuration, correlated failures, operational mistakes, and external-system failures still matter.
 
----
+</details>
 
-## 6. What is an idempotent producer?
+<details>
+<summary><strong>6. What is an idempotent producer?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -468,9 +474,10 @@ No duplicate append
 3. What if the application restarts and sends the same business event again?
     - Use a stable event ID and consumer-side deduplication.
 
----
+</details>
 
-## 7. What happens if a Kafka consumer crashes after processing a message but before committing the offset?
+<details>
+<summary><strong>7. What happens if a Kafka consumer crashes after processing a message but before committing the offset?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -550,9 +557,10 @@ If the consumer crashes before the offset commit, redelivery happens. The databa
 3. Is checking a Boolean flag enough?
     - Not necessarily. Use a durable unique constraint and atomic transaction.
 
----
+</details>
 
-## 8. What is a Kafka rebalance?
+<details>
+<summary><strong>8. What is a Kafka rebalance?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -614,9 +622,10 @@ Consumer 3 -> P3, P4, P5
 3. What is static membership?
     - It allows a consumer to retain a stable identity across restarts, reducing unnecessary group churn.
 
----
+</details>
 
-## 9. How do you handle retries and exponential backoff?
+<details>
+<summary><strong>9. How do you handle retries and exponential backoff?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -702,9 +711,10 @@ Dead Letter Topic
 3. What is a DLQ?
     - A dead-letter queue or topic stores messages that cannot be processed through the normal retry policy.
 
----
+</details>
 
-## 10. What is a Dead Letter Queue (DLQ)?
+<details>
+<summary><strong>10. What is a Dead Letter Queue (DLQ)?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -771,9 +781,10 @@ Correct and replay
 3. What is a poison message?
     - A message that repeatedly fails processing, often because of malformed or unsupported data.
 
----
+</details>
 
-## 11. How do you handle a database transaction successfully committing while Kafka publishing fails?
+<details>
+<summary><strong>11. How do you handle a database transaction successfully committing while Kafka publishing fails?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -877,9 +888,10 @@ CDC tools such as Debezium can publish outbox changes from the database transact
 3. What is CDC?
     - Change Data Capture reads database changes, often from the transaction log, and publishes them downstream.
 
----
+</details>
 
-## 12. What is the difference between the Outbox pattern and Saga pattern?
+<details>
+<summary><strong>12. What is the difference between the Outbox pattern and Saga pattern?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -961,9 +973,10 @@ Order Failed
 3. Can Saga guarantee immediate consistency?
     - No. Saga generally provides eventual consistency.
 
----
+</details>
 
-## 13. What is the difference between Kafka and RabbitMQ?
+<details>
+<summary><strong>13. What is the difference between Kafka and RabbitMQ?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1013,9 +1026,10 @@ Producer -> Exchange -> Queue A -> Consumer
 3. Can both support reliable messaging?
     - Yes, with appropriate durability, acknowledgment, replication, and recovery configuration.
 
----
+</details>
 
-## 14. How do you handle a Kafka consumer processing 10,000 records?
+<details>
+<summary><strong>14. How do you handle a Kafka consumer processing 10,000 records?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1089,9 +1103,10 @@ Commit successful offsets
 3. How do you prevent unbounded work?
     - Use bounded queues, backpressure, controlled concurrency, and admission limits.
 
----
+</details>
 
-## 15. How do you handle Kafka consumer lag?
+<details>
+<summary><strong>15. How do you handle Kafka consumer lag?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1156,9 +1171,10 @@ Consumer:   500 records/sec
 3. What if the database is the bottleneck?
     - Improve queries, batching, indexes, connection pool sizing, or downstream capacity before simply increasing consumers.
 
----
+</details>
 
-## 16. How do you handle schema evolution in Kafka?
+<details>
+<summary><strong>16. How do you handle schema evolution in Kafka?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1217,9 +1233,10 @@ A new optional field is generally safer than changing the meaning or type of an 
 3. Is adding a field always backward compatible?
     - Not necessarily. Defaults, serialization format, compatibility mode, and consumer behavior matter.
 
----
+</details>
 
-## 17. How do you prevent duplicate business processing?
+<details>
+<summary><strong>17. How do you prevent duplicate business processing?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1286,9 +1303,10 @@ Return existing result
 3. What if the external payment gateway times out?
     - Query or retry using the same stable provider idempotency reference rather than creating a new payment blindly.
 
----
+</details>
 
-## 18. How do you handle Kafka consumer failures and poison messages?
+<details>
+<summary><strong>18. How do you handle Kafka consumer failures and poison messages?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1351,9 +1369,10 @@ Commit offset      Classify error
 3. What should an alert monitor?
     - Retry volume, DLQ growth, processing failures, consumer lag, and age of the oldest unprocessed record.
 
----
+</details>
 
-# 19. Production Scenario: Kafka partition count increases and customer ordering breaks
+<details>
+<summary><strong>19. Production Scenario: Kafka partition count increases and customer ordering breaks</strong></summary>
 
 ### Scenario
 
@@ -1382,9 +1401,10 @@ That means new events for a customer may be written to a different partition fro
 3. What is a better business-level protection?
     - Use entity versions or sequence numbers and enforce valid state transitions.
 
----
+</details>
 
-# 20. Production Scenario: Database commits but Kafka publication fails
+<details>
+<summary><strong>20. Production Scenario: Database commits but Kafka publication fails</strong></summary>
 
 ### Scenario
 
@@ -1405,9 +1425,10 @@ Persist the order and its corresponding event in the same database transaction. 
 3. How do you monitor the outbox?
     - Track pending count, oldest unpublished event age, publish failures, and throughput.
 
----
+</details>
 
-# 21. Production Scenario: 20 consumers but only 8 partitions
+<details>
+<summary><strong>21. Production Scenario: 20 consumers but only 8 partitions</strong></summary>
 
 ### Senior-level answer
 
@@ -1424,9 +1445,10 @@ I would verify whether more parallelism is needed and whether the downstream dat
 3. Is partition count the only limit?
     - No. CPU, network, database capacity, processing latency, and hot keys also matter.
 
----
+</details>
 
-# 22. Production Scenario: Consumer crashes after a database update
+<details>
+<summary><strong>22. Production Scenario: Consumer crashes after a database update</strong></summary>
 
 ### Senior-level answer
 
@@ -1443,9 +1465,10 @@ Use an inbox or processed-event table with a unique event ID. Update the busines
 3. What if the business action calls an external API?
     - Use the external provider's idempotency support, durable workflow state, and reconciliation.
 
----
+</details>
 
-# 23. Production Scenario: Kafka lag increases rapidly
+<details>
+<summary><strong>23. Production Scenario: Kafka lag increases rapidly</strong></summary>
 
 ### Senior-level answer
 
@@ -1464,9 +1487,10 @@ I would scale only after confirming there is available partition parallelism and
 3. What is backpressure?
     - A mechanism that slows upstream work when downstream capacity is insufficient.
 
----
+</details>
 
-# 24. Production Scenario: A payment event is processed twice
+<details>
+<summary><strong>24. Production Scenario: A payment event is processed twice</strong></summary>
 
 ### Senior-level answer
 
@@ -1483,7 +1507,7 @@ For external payment gateways, use the same provider idempotency reference acros
 3. How do you handle a timeout from the payment gateway?
     - Treat the result as unknown until checked. Do not assume failure and create another charge.
 
----
+</details>
 
 # 25. Senior-Level Kafka Design Checklist
 

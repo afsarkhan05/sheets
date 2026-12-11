@@ -1,6 +1,7 @@
 # 12. Architecture Leadership & Behavioral Interview Questions
 
-## Q205. How do you approach designing a new application or system?
+<details>
+<summary><strong>Q205. How do you approach designing a new application or system?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -146,9 +147,10 @@ I start with the simplest architecture that satisfies the requirements. A modula
 
 There is no universal answer. It depends on the system. For a payment platform, correctness, security, durability, and auditability may be more important than minimizing average latency.
 
----
+</details>
 
-## Q206. How do you make technical decisions and evaluate trade-offs?
+<details>
+<summary><strong>Q206. How do you make technical decisions and evaluate trade-offs?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -251,9 +253,10 @@ No. I choose technology that satisfies current and reasonably expected requireme
 
 I revisit the assumptions, quantify the impact, document what changed, and make a controlled migration plan.
 
----
+</details>
 
-## Q207. How do you handle technical disagreements within a team?
+<details>
+<summary><strong>Q207. How do you handle technical disagreements within a team?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -331,9 +334,10 @@ I support the final organizational decision while documenting technical risks an
 
 Define decision owners, time-box investigations, and agree on measurable acceptance criteria.
 
----
+</details>
 
-## Q208. How do you mentor junior and mid-level engineers?
+<details>
+<summary><strong>Q208. How do you mentor junior and mid-level engineers?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -405,9 +409,10 @@ Privately, specifically, and constructively. Focus on observable behavior and it
 
 Look for increased independence, improved code quality, stronger design decisions, and the engineer's ability to explain and own their work.
 
----
+</details>
 
-## Q209. How do you handle a critical production incident?
+<details>
+<summary><strong>Q209. How do you handle a critical production incident?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -514,9 +519,10 @@ Provide concise updates covering impact, known facts, mitigation, and next updat
 
 It focuses on system conditions, contributing factors, and preventive improvements rather than assigning personal blame.
 
----
+</details>
 
-## Q210. How do you prioritize technical debt against new business features?
+<details>
+<summary><strong>Q210. How do you prioritize technical debt against new business features?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -582,9 +588,10 @@ Not by default. Consider incremental modernization, the strangler pattern, and m
 
 Use code reviews, architecture reviews, testing, observability, and explicit ownership of engineering quality.
 
----
+</details>
 
-## Q211. How do you ensure code quality and engineering standards across teams?
+<details>
+<summary><strong>Q211. How do you ensure code quality and engineering standards across teams?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -672,9 +679,10 @@ No. Establish standards and delegate ownership. Architecture reviews should focu
 
 Use unit tests for isolated logic, integration tests for component interactions, contract tests for service boundaries, and end-to-end tests for critical workflows.
 
----
+</details>
 
-## Q212. How do you communicate technical architecture to non-technical stakeholders?
+<details>
+<summary><strong>Q212. How do you communicate technical architecture to non-technical stakeholders?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -732,9 +740,10 @@ Describe the likelihood, business impact, mitigation, and residual risk in plain
 
 Assess the impact on architecture, delivery, testing, and cost, then agree on revised priorities.
 
----
+</details>
 
-## Q213. How do you lead a technical project from design to production?
+<details>
+<summary><strong>Q213. How do you lead a technical project from design to production?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -807,9 +816,10 @@ Agree on contracts, owners, delivery expectations, and escalation paths early.
 
 The system is tested, observable, secure, capacity-planned, recoverable, documented, and supported by an accountable team.
 
----
+</details>
 
-## Q214. Tell me about yourself and why should we hire you for a senior backend / architect role?
+<details>
+<summary><strong>Q214. Tell me about yourself and why should we hire you for a senior backend / architect role?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -904,7 +914,7 @@ Keep the answer positive. Focus on growth, technical challenges, ownership, and 
 
 Explain the combination of hands-on backend experience, distributed-system knowledge, cloud architecture, and the ability to work across implementation and design.
 
----
+</details>
 
 # Additional Behavioral Questions to Prepare
 

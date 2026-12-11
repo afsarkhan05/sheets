@@ -2,7 +2,8 @@
 
 ## 1. Spring Framework Fundamentals
 
-## Q1. What is the difference between Spring Framework and Spring Boot?
+<details>
+<summary><strong>Q1. What is the difference between Spring Framework and Spring Boot?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -85,9 +86,10 @@ Yes. It can run as a non-web application or be packaged for deployment into an e
 
 No. Auto-configuration is conditional and can be overridden by application-defined beans and properties.
 
----
+</details>
 
-## Q2. Explain IoC and Dependency Injection.
+<details>
+<summary><strong>Q2. Explain IoC and Dependency Injection.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -159,9 +161,10 @@ Constructor injection for required dependencies.
 
 The container manages bean creation, dependency resolution, lifecycle and application context configuration.
 
----
+</details>
 
-## Q3. Explain Spring Bean lifecycle.
+<details>
+<summary><strong>Q3. Explain Spring Bean lifecycle.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -235,9 +238,10 @@ An extension point that allows beans to be processed before and after initializa
 
 Both provide initialization callbacks. `@PostConstruct` is annotation-based, while InitializingBean requires implementing an interface.
 
----
+</details>
 
-## Q4. What are Spring bean scopes?
+<details>
+<summary><strong>Q4. What are Spring bean scopes?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -310,9 +314,10 @@ The prototype is normally resolved once when the singleton is constructed unless
 
 No. Concurrent requests can overwrite each other's data. Use method-local variables or suitable request-scoped context.
 
----
+</details>
 
-## Q5. Explain Spring Boot auto-configuration.
+<details>
+<summary><strong>Q5. Explain Spring Boot auto-configuration.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -383,11 +388,12 @@ The relevant default DataSource auto-configuration may back off due to condition
 
 No. It uses registered configuration classes and conditions rather than blindly scanning every library class.
 
----
+</details>
 
 ## 2. Spring Boot Web and REST APIs
 
-## Q6. Explain the Spring MVC request lifecycle.
+<details>
+<summary><strong>Q6. Explain the Spring MVC request lifecycle.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -500,9 +506,10 @@ It generally integrates through Servlet filters using the Spring Security filter
 
 Spring MVC uses an HttpMessageConverter, commonly Jackson-based, to deserialize request bodies.
 
----
+</details>
 
-## Q7. Difference between @Controller and @RestController.
+<details>
+<summary><strong>Q7. Difference between @Controller and @RestController.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -554,9 +561,10 @@ Yes, using @ResponseBody on the method or controller.
 
 Not necessarily. The response media type depends on the return value, message converters and content negotiation.
 
----
+</details>
 
-## Q8. Difference between PUT and PATCH.
+<details>
+<summary><strong>Q8. Difference between PUT and PATCH.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -617,9 +625,10 @@ Not inherently. Application-level idempotency keys can provide safe retry behavi
 
 Yes, depending on the API contract and resource semantics.
 
----
+</details>
 
-## Q9. How do you design a good REST API?
+<details>
+<summary><strong>Q9. How do you design a good REST API?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -703,9 +712,10 @@ Use page/size or cursor-based pagination. Cursor pagination is often preferable 
 
 Use an idempotency key, persist the request outcome and enforce uniqueness at the database level.
 
----
+</details>
 
-## Q10. How do you handle exceptions globally in Spring Boot?
+<details>
+<summary><strong>Q10. How do you handle exceptions globally in Spring Boot?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -769,9 +779,10 @@ No. Map expected business and client errors to appropriate status codes.
 
 Only if it is safe and meaningful for clients. Internal details should remain in logs.
 
----
+</details>
 
-## Q11. What is Spring AOP? How does Spring implement it?
+<details>
+<summary><strong>Q11. What is Spring AOP? How does Spring implement it?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -842,11 +853,12 @@ Because the transaction advice is applied through the proxy and the internal cal
 
 No. Spring AOP is primarily proxy-based. AspectJ supports more extensive weaving capabilities, including compile-time and load-time weaving.
 
----
+</details>
 
 ## 3. Spring Transactions and Configuration
 
-## Q12. Explain @Transactional and how it works internally.
+<details>
+<summary><strong>Q12. Explain @Transactional and how it works internally.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -926,9 +938,10 @@ Not through the standard proxy-based approach.
 
 Technically possible, but transaction boundaries are generally better placed in the service layer.
 
----
+</details>
 
-## Q13. Explain Spring transaction propagation.
+<details>
+<summary><strong>Q13. Explain Spring transaction propagation.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -982,9 +995,10 @@ No. It depends on the transaction manager and underlying savepoint support.
 
 Yes, especially with many concurrent outer transactions each requesting another connection.
 
----
+</details>
 
-## Q14. Explain transaction isolation levels.
+<details>
+<summary><strong>Q14. Explain transaction isolation levels.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1042,9 +1056,10 @@ Not automatically. It can introduce more contention, serialization failures or r
 
 A mechanism that detects conflicting updates, often using a version column.
 
----
+</details>
 
-## Q15. How do you externalize configuration in Spring Boot?
+<details>
+<summary><strong>Q15. How do you externalize configuration in Spring Boot?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1112,11 +1127,12 @@ Profiles activate environment-specific configuration and bean definitions, such 
 
 Use a secrets manager or secure platform integration, with least-privilege access and rotation.
 
----
+</details>
 
 ## 4. Spring Security
 
-## Q16. Explain Spring Security authentication and authorization.
+<details>
+<summary><strong>Q16. Explain Spring Security authentication and authorization.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1215,9 +1231,10 @@ Authorities represent granted permissions. Role-based checks conventionally use 
 
 No. Authorization, input validation, secure session/token handling and appropriate security controls are also required.
 
----
+</details>
 
-## Q17. Explain JWT authentication in Spring Boot.
+<details>
+<summary><strong>Q17. Explain JWT authentication in Spring Boot.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1294,9 +1311,10 @@ Tokens signed with that key may become untrustworthy. Rotate keys, reject compro
 
 A resource server can validate tokens independently using trusted signing keys and issuer metadata. Centralized gateways can add protection but should not replace necessary service-level authorization.
 
----
+</details>
 
-## Q18. Explain OAuth 2.0 and OpenID Connect.
+<details>
+<summary><strong>Q18. Explain OAuth 2.0 and OpenID Connect.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1354,11 +1372,12 @@ Proof Key for Code Exchange. It protects authorization-code flows against code i
 
 No. An ID token is intended for the client to establish authentication information. APIs should validate and accept access tokens according to their authorization contract.
 
----
+</details>
 
 # 5. Integrated Spring Boot Production Scenarios
 
-## Scenario 1. @Transactional catches an exception and partially commits data.
+<details>
+<summary><strong>Scenario 1. @Transactional catches an exception and partially commits data.</strong></summary>
 
 ### Problem
 
@@ -1374,9 +1393,10 @@ Fix by propagating the failure or explicitly marking rollback-only when appropri
 
 Also inspect checked-exception rollback rules.
 
----
+</details>
 
-## Scenario 2. @Transactional does not work when one method calls another method in the same class.
+<details>
+<summary><strong>Scenario 2. @Transactional does not work when one method calls another method in the same class.</strong></summary>
 
 ### Problem
 
@@ -1396,9 +1416,10 @@ Possible solutions:
 
 Avoid treating self-injection as the default design solution.
 
----
+</details>
 
-## Scenario 3. A singleton Spring bean stores the current user's information in an instance variable.
+<details>
+<summary><strong>Scenario 3. A singleton Spring bean stores the current user's information in an instance variable.</strong></summary>
 
 ### Problem
 
@@ -1414,9 +1435,10 @@ Avoid storing request-specific mutable data in singleton instance fields.
 
 Use method parameters, local variables and appropriate request context.
 
----
+</details>
 
-## Scenario 4. An API accepts duplicate payment requests.
+<details>
+<summary><strong>Scenario 4. An API accepts duplicate payment requests.</strong></summary>
 
 ### Problem
 
@@ -1432,9 +1454,10 @@ Repeated requests using the same key should return the previously recorded resul
 
 Do not rely only on an in-memory cache for financial idempotency.
 
----
+</details>
 
-## Scenario 5. An API becomes slow after adding a new external service call.
+<details>
+<summary><strong>Scenario 5. An API becomes slow after adding a new external service call.</strong></summary>
 
 ### Problem
 
@@ -1457,9 +1480,10 @@ Consider bounded concurrency for independent calls, sensible timeouts and resili
 
 Avoid unlimited retries or unbounded asynchronous task creation.
 
----
+</details>
 
-## Scenario 6. How would you secure a Spring Boot microservice?
+<details>
+<summary><strong>Scenario 6. How would you secure a Spring Boot microservice?</strong></summary>
 
 ### Answer
 
@@ -1478,7 +1502,7 @@ Use layered security:
 
 For machine-to-machine communication, use an appropriate OAuth 2.0 client-credentials flow or workload identity mechanism.
 
----
+</details>
 
 # 6. Additional Follow-up Topics to Master
 

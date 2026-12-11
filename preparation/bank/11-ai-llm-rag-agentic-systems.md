@@ -1,6 +1,7 @@
 # 11. AI, LLM, RAG & Agentic Systems
 
-## Q191. Explain LLM fundamentals: tokens, context window, temperature, and hallucinations.
+<details>
+<summary><strong>Q191. Explain LLM fundamentals: tokens, context window, temperature, and hallucinations.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -116,9 +117,10 @@ The application must truncate, summarize, retrieve relevant context, or split th
 
 No. An LLM generates responses from learned model parameters and current context. It is not a reliable transactional or authoritative source of business records.
 
----
+</details>
 
-## Q192. What are embeddings, and how does semantic similarity work?
+<details>
+<summary><strong>Q192. What are embeddings, and how does semantic similarity work?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -241,9 +243,10 @@ The number of numerical values in each vector. It affects storage, indexing, and
 
 No. The choice depends on model training, normalization, and retrieval requirements.
 
----
+</details>
 
-## Q193. Explain RAG architecture and the complete end-to-end pipeline.
+<details>
+<summary><strong>Q193. Explain RAG architecture and the complete end-to-end pipeline.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -310,7 +313,6 @@ PDF / DOCX / HTML / Database
               v
          Vector DB
            Qdrant
-
 
                   QUERY PIPELINE
                   ==============
@@ -422,9 +424,10 @@ Python has a mature ecosystem for document parsing, ML models, OCR, and embeddin
 
 They solve different problems. RAG supplies external information at query time. Fine-tuning adjusts model behavior or learned task patterns. RAG is usually more suitable for frequently changing private knowledge.
 
----
+</details>
 
-## Q194. What is a vector database? Explain Qdrant indexing and search.
+<details>
+<summary><strong>Q194. What is a vector database? Explain Qdrant indexing and search.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -554,9 +557,10 @@ The database or client rejects the operation, or the query cannot be executed co
 
 Exact search evaluates all eligible vectors and can be expensive at scale. Approximate search trades some recall for faster retrieval.
 
----
+</details>
 
-## Q195. Explain chunking strategies and metadata in RAG.
+<details>
+<summary><strong>Q195. Explain chunking strategies and metadata in RAG.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -657,9 +661,10 @@ To reduce the risk that important context is split across chunk boundaries.
 
 Yes. It can contain multiple topics, reduce retrieval precision, and consume too much LLM context.
 
----
+</details>
 
-## Q196. How do you evaluate retrieval quality? Explain Recall@K, Precision@K, MRR, nDCG, and reranking.
+<details>
+<summary><strong>Q196. How do you evaluate retrieval quality? Explain Recall@K, Precision@K, MRR, nDCG, and reranking.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -767,9 +772,10 @@ More context increases latency, cost, and noise. The objective is to provide suf
 
 It combines lexical retrieval, such as BM25, with semantic vector retrieval. It can help with exact terms, product codes, names, and semantically expressed questions.
 
----
+</details>
 
-## Q197. How do you prevent hallucinations in a RAG application?
+<details>
+<summary><strong>Q197. How do you prevent hallucinations in a RAG application?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -894,9 +900,10 @@ They improve traceability and allow users to verify the answer against original 
 
 Use document versioning, effective dates, source authority, and explicit conflict handling. If the conflict cannot be resolved, report it rather than silently choosing one.
 
----
+</details>
 
-## Q198. How would you evaluate an end-to-end RAG system?
+<details>
+<summary><strong>Q198. How would you evaluate an end-to-end RAG system?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -984,9 +991,10 @@ Occasionally, because the model may already know the answer. But that does not d
 
 Run a fixed evaluation dataset whenever you change chunking, embedding models, prompts, retrieval settings, or LLM versions.
 
----
+</details>
 
-## Q199. Design a multimodal RAG pipeline for 10,000 documents.
+<details>
+<summary><strong>Q199. Design a multimodal RAG pipeline for 10,000 documents.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1118,9 +1126,10 @@ Validate file types, isolate failures, record diagnostic information, retry only
 
 Use document versions and content hashes. Reprocess changed content and ensure old chunks are no longer returned as current evidence.
 
----
+</details>
 
-## Q200. Explain data ingestion, OCR, deduplication, incremental updates, and data drift.
+<details>
+<summary><strong>Q200. Explain data ingestion, OCR, deduplication, incremental updates, and data drift.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1218,9 +1227,10 @@ Use document versions, effective dates, status filters, and an explicit process 
 
 Measure extraction quality, retain source-page references, apply validation, and route low-quality documents for manual review.
 
----
+</details>
 
-## Q201. How do you implement memory in a conversational RAG application?
+<details>
+<summary><strong>Q201. How do you implement memory in a conversational RAG application?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1309,9 +1319,10 @@ Use a bounded recent-message window plus a maintained summary and selectively re
 
 Enforce user and tenant identity at the storage and retrieval layers, not only through prompt instructions.
 
----
+</details>
 
-## Q202. How would you optimize a RAG system with high P95 latency?
+<details>
+<summary><strong>Q202. How would you optimize a RAG system with high P95 latency?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1432,9 +1443,10 @@ No. It may improve speed but reduce recall. Evaluate the quality-latency trade-o
 
 Profile the pipeline. Optimize the dominant latency component rather than guessing.
 
----
+</details>
 
-## Q203. How do you secure an enterprise RAG application?
+<details>
+<summary><strong>Q203. How do you secure an enterprise RAG application?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1554,9 +1566,10 @@ Use authenticated tenant identity, server-side filters, isolation testing, acces
 
 No. They may contain malicious, outdated, or incorrect content. Treat them as untrusted evidence.
 
----
+</details>
 
-## Q204. Design an Agentic AI system. How is it different from a normal RAG application?
+<details>
+<summary><strong>Q204. Design an Agentic AI system. How is it different from a normal RAG application?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1699,7 +1712,7 @@ Use timeouts, bounded retries, idempotency, error classification, and a clear re
 
 Evaluate task completion, tool-selection accuracy, argument correctness, policy compliance, execution success, cost, latency, and recovery from failures.
 
----
+</details>
 
 # Senior Backend / AI Architect Interview Checklist
 

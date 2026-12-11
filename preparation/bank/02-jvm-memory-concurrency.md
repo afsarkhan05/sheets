@@ -2,7 +2,8 @@
 
 ## 1. JVM Architecture and Runtime
 
-## Q1. Explain JVM architecture and its major components.
+<details>
+<summary><strong>Q1. Explain JVM architecture and its major components.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -11,7 +12,7 @@ Java source code is compiled into bytecode. The JVM executes that bytecode.
 The JVM provides an execution environment that allows Java applications to run on different operating systems without recompiling the application for each platform.
 
 Think of the JVM as a runtime engine that loads classes, manages memory and executes instructions.
-
+l
 ### 2. Interview-ready answer
 
 The JVM consists of several major components:
@@ -109,9 +110,10 @@ Modern JDK distributions package these components differently, and a separate JR
 
 No. It can interpret bytecode and compile frequently executed code into native machine code using JIT compilation.
 
----
+</details>
 
-## Q2. Explain the Java class loading process.
+<details>
+<summary><strong>Q2. Explain the Java class loading process.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -199,9 +201,10 @@ Typically on the first active use of the class, subject to JVM initialization ru
 
 Yes. An exception during initialization can cause ExceptionInInitializerError. Later attempts to use a class that failed initialization can result in NoClassDefFoundError.
 
----
+</details>
 
-## Q3. Explain Java class loaders and parent delegation.
+<details>
+<summary><strong>Q3. Explain Java class loaders and parent delegation.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -278,9 +281,10 @@ Yes. A custom class loader can implement a different delegation strategy, but do
 
 Yes. Class identity depends on both the binary class name and the defining class loader.
 
----
+</details>
 
-## Q4. Explain JVM runtime memory areas.
+<details>
+<summary><strong>Q4. Explain JVM runtime memory areas.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -352,9 +356,10 @@ The Java memory model describes objects in terms of their behavior, not a mandat
 
 No. HotSpot Metaspace uses native memory.
 
----
+</details>
 
-## Q5. What is the difference between Stack and Heap memory?
+<details>
+<summary><strong>Q5. What is the difference between Stack and Heap memory?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -424,9 +429,10 @@ Yes. A thread may be unable to create or expand its stack.
 
 Stack frames are removed as methods return. Garbage collection primarily manages heap objects and associated references.
 
----
+</details>
 
-## Q6. What is the difference between StackOverflowError and OutOfMemoryError?
+<details>
+<summary><strong>Q6. What is the difference between StackOverflowError and OutOfMemoryError?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -484,11 +490,12 @@ Inspect heap usage, GC logs, heap dumps and retained object graphs.
 
 Yes. Native memory and operating-system thread limits can be exhausted.
 
----
+</details>
 
 ## 2. Garbage Collection
 
-## Q7. Explain Java Garbage Collection.
+<details>
+<summary><strong>Q7. Explain Java Garbage Collection.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -544,9 +551,10 @@ System.gc() requests garbage collection but does not guarantee that collection w
 
 No. Unnecessary references can keep objects reachable indefinitely.
 
----
+</details>
 
-## Q8. Explain Young Generation and Old Generation.
+<details>
+<summary><strong>Q8. Explain Young Generation and Old Generation.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -605,9 +613,10 @@ They often process a smaller region containing many short-lived objects.
 
 No. The Java specification does not mandate a particular heap layout.
 
----
+</details>
 
-## Q9. Explain Minor GC, Major GC and Full GC.
+<details>
+<summary><strong>Q9. Explain Minor GC, Major GC and Full GC.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -651,9 +660,10 @@ Common HotSpot collectors may perform stop-the-world young collection phases, bu
 
 It collects young regions and selected old regions during the mixed collection phase.
 
----
+</details>
 
-## Q10. Explain G1 Garbage Collector.
+<details>
+<summary><strong>Q10. Explain G1 Garbage Collector.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -709,9 +719,10 @@ An object larger than half a G1 region, which receives special allocation treatm
 
 When low-latency requirements and large heaps justify evaluating a low-pause collector, while considering throughput, CPU and operational trade-offs.
 
----
+</details>
 
-## Q11. What is a memory leak in Java?
+<details>
+<summary><strong>Q11. What is a memory leak in Java?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -782,9 +793,10 @@ The amount of memory that would become reclaimable if a particular object or obj
 
 Introduce appropriate lifecycle management, eviction, bounded capacity or explicit removal.
 
----
+</details>
 
-## Q12. How do you troubleshoot high memory usage in a Java production application?
+<details>
+<summary><strong>Q12. How do you troubleshoot high memory usage in a Java production application?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -858,11 +870,12 @@ Metaspace, thread stacks, code cache, direct buffers, native libraries and other
 
 A heap-analysis structure that helps identify objects retaining large amounts of memory.
 
----
+</details>
 
 ## 3. Threads and Concurrency
 
-## Q13. Explain the difference between process and thread.
+<details>
+<summary><strong>Q13. Explain the difference between process and thread.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -897,9 +910,10 @@ Yes, through shared memory and synchronization mechanisms.
 
 To coordinate access to shared mutable state and establish visibility and ordering.
 
----
+</details>
 
-## Q14. Explain the Java thread lifecycle.
+<details>
+<summary><strong>Q14. Explain the Java thread lifecycle.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -955,9 +969,10 @@ No. Calling start() requests a new thread of execution. Calling run() directly e
 
 No. A Thread instance can be started only once.
 
----
+</details>
 
-## Q15. What is the difference between wait(), notify() and sleep()?
+<details>
+<summary><strong>Q15. What is the difference between wait(), notify() and sleep()?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1003,9 +1018,10 @@ To re-check the condition after waking.
 
 notify() wakes one waiting thread; notifyAll() wakes all threads waiting on that monitor.
 
----
+</details>
 
-## Q16. What is deadlock? How do you prevent and diagnose it?
+<details>
+<summary><strong>Q16. What is deadlock? How do you prevent and diagnose it?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1080,9 +1096,10 @@ Yes. Transactions can acquire row or table locks in conflicting orders.
 
 Acquire account locks in a consistent order, such as ascending account ID, and keep transactions short.
 
----
+</details>
 
-## Q17. What is race condition? How do you prevent it?
+<details>
+<summary><strong>Q17. What is race condition? How do you prevent it?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1124,9 +1141,10 @@ No. volatile does not make the increment atomic.
 
 No. Choose the simplest correct mechanism for the required consistency and workload.
 
----
+</details>
 
-## Q18. Explain ThreadLocal and its production risks.
+<details>
+<summary><strong>Q18. Explain ThreadLocal and its production risks.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1176,9 +1194,10 @@ No. Context propagation must be designed explicitly or provided by suitable fram
 
 It can work, but creating very large numbers of virtual threads with large ThreadLocal values can increase memory usage. Scoped values are a useful alternative for suitable immutable context propagation patterns in newer Java versions.
 
----
+</details>
 
-## Q19. Explain synchronized collections versus concurrent collections.
+<details>
+<summary><strong>Q19. Explain synchronized collections versus concurrent collections.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1228,9 +1247,10 @@ Individual wrapper operations are synchronized, but compound operations and iter
 
 No. If multiple keys must change atomically as one transaction, additional synchronization or a different data model is required.
 
----
+</details>
 
-## Q20. Explain platform threads versus virtual threads.
+<details>
+<summary><strong>Q20. Explain platform threads versus virtual threads.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1288,11 +1308,12 @@ No. Database connections remain limited resources and must still be managed.
 
 Generally, virtual threads are cheap enough to create per task. Pooling them is not normally recommended.
 
----
+</details>
 
 # 4. Production Troubleshooting Scenarios
 
-## Scenario 1. ThreadPoolExecutor has corePoolSize = 10, maximumPoolSize = 50 and an unbounded queue. Traffic increases 10 times. What happens?
+<details>
+<summary><strong>Scenario 1. ThreadPoolExecutor has corePoolSize = 10, maximumPoolSize = 50 and an unbounded queue. Traffic increases 10 times. What happens?</strong></summary>
 
 ### Answer
 
@@ -1316,9 +1337,10 @@ Follow-up: Why can CallerRunsPolicy provide backpressure?
 
 Because the submitting thread executes the rejected task, slowing further task submission. This must be evaluated carefully because it can block request-processing threads.
 
----
+</details>
 
-## Scenario 2. Two account-transfer threads cause a deadlock. How do you diagnose and fix it?
+<details>
+<summary><strong>Scenario 2. Two account-transfer threads cause a deadlock. How do you diagnose and fix it?</strong></summary>
 
 ### Answer
 
@@ -1343,9 +1365,10 @@ synchronized (first) {
 
 For a database transfer, use transactional row locking with consistent ordering and proper transaction boundaries.
 
----
+</details>
 
-## Scenario 3. CompletableFuture.supplyAsync() is used without an explicit executor. What are the risks?
+<details>
+<summary><strong>Scenario 3. CompletableFuture.supplyAsync() is used without an explicit executor. What are the risks?</strong></summary>
 
 ### Answer
 
@@ -1360,9 +1383,10 @@ Risks include:
 
 For blocking calls, consider a dedicated bounded executor or virtual threads, with limits around downstream resources.
 
----
+</details>
 
-## Scenario 4. A shared static SimpleDateFormat produces incorrect dates under load. Why?
+<details>
+<summary><strong>Scenario 4. A shared static SimpleDateFormat produces incorrect dates under load. Why?</strong></summary>
 
 ### Answer
 
@@ -1379,9 +1403,10 @@ private static final DateTimeFormatter FORMATTER =
 
 DateTimeFormatter is immutable and thread-safe.
 
----
+</details>
 
-## Scenario 5. Spring @Transactional catches and logs an exception, but partial writes are committed. Why?
+<details>
+<summary><strong>Scenario 5. Spring @Transactional catches and logs an exception, but partial writes are committed. Why?</strong></summary>
 
 ### Answer
 
@@ -1414,9 +1439,10 @@ Possible fixes:
 
 Also understand proxy boundaries and transaction propagation.
 
----
+</details>
 
-## Scenario 6. A checked exception occurs inside @Transactional. Will Spring roll back?
+<details>
+<summary><strong>Scenario 6. A checked exception occurs inside @Transactional. Will Spring roll back?</strong></summary>
 
 ### Answer
 
@@ -1432,9 +1458,10 @@ when checked exceptions should trigger rollback.
 
 Recent Spring versions also offer global rollback configuration options. Verify the behavior against the application's actual Spring version and transaction configuration.
 
----
+</details>
 
-## Scenario 7. Why is an @Value field null inside a constructor?
+<details>
+<summary><strong>Scenario 7. Why is an @Value field null inside a constructor?</strong></summary>
 
 ### Answer
 
@@ -1459,9 +1486,10 @@ public class PaymentService {
 
 For multiple configuration values, use `@ConfigurationProperties`.
 
----
+</details>
 
-## Scenario 8. A Spring Boot upgrade causes a circular dependency that previously worked. How do you address it?
+<details>
+<summary><strong>Scenario 8. A Spring Boot upgrade causes a circular dependency that previously worked. How do you address it?</strong></summary>
 
 ### Answer
 
@@ -1486,9 +1514,10 @@ Redesign responsibilities:
 
 The goal is a clearer dependency graph.
 
----
+</details>
 
-## Scenario 9. Kubernetes pods increase from 5 to 20 and PostgreSQL connections become exhausted.
+<details>
+<summary><strong>Scenario 9. Kubernetes pods increase from 5 to 20 and PostgreSQL connections become exhausted.</strong></summary>
 
 ### Answer
 
@@ -1515,9 +1544,10 @@ Solution:
 
 Remember that autoscaling application pods without database capacity planning can make the incident worse.
 
----
+</details>
 
-## Scenario 10. Spring Boot startup takes 90 seconds and Kubernetes repeatedly restarts the application.
+<details>
+<summary><strong>Scenario 10. Spring Boot startup takes 90 seconds and Kubernetes repeatedly restarts the application.</strong></summary>
 
 ### Answer
 
@@ -1541,7 +1571,7 @@ Configure Kubernetes probes appropriately:
 
 Do not use liveness probes to repeatedly kill a healthy application merely because startup is slow.
 
----
+</details>
 
 # 5. Additional Follow-up Topics to Master
 

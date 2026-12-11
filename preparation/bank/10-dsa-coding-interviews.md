@@ -2,7 +2,8 @@
 
 ## Part I — DSA Fundamentals
 
-## 1. What are Data Structures and Algorithms?
+<details>
+<summary><strong>1. What are Data Structures and Algorithms?</strong></summary>
 
 ### Interview-ready answer
 
@@ -58,15 +59,16 @@ This is O(1) average-case lookup.
 ### Follow-up questions
 
 1. Is a HashMap always faster than a List?
-    - No. For small collections or sequential access, a list may be simpler and more efficient.
+   - No. For small collections or sequential access, a list may be simpler and more efficient.
 2. What determines data structure selection?
-    - Access patterns, operation frequency, memory, ordering, and concurrency requirements.
+   - Access patterns, operation frequency, memory, ordering, and concurrency requirements.
 3. Can one problem have multiple optimal solutions?
-    - Yes. The best solution depends on constraints and trade-offs.
+   - Yes. The best solution depends on constraints and trade-offs.
 
----
+</details>
 
-## 2. Time and space complexity — Big O
+<details>
+<summary><strong>2. Time and space complexity — Big O</strong></summary>
 
 ### Interview-ready answer
 
@@ -153,15 +155,16 @@ Additional space: O(1).
 ### Follow-up questions
 
 1. Is O(n) always better than O(n²)?
-    - For sufficiently large inputs, generally yes, but constants and actual constraints matter.
+   - For sufficiently large inputs, generally yes, but constants and actual constraints matter.
 2. What is auxiliary space?
-    - Extra memory used by an algorithm, excluding the input storage depending on the stated convention.
+   - Extra memory used by an algorithm, excluding the input storage depending on the stated convention.
 3. What is amortized complexity?
-    - Average cost per operation across a sequence of operations, even when individual operations occasionally cost more.
+   - Average cost per operation across a sequence of operations, even when individual operations occasionally cost more.
 
----
+</details>
 
-## 3. Array
+<details>
+<summary><strong>3. Array</strong></summary>
 
 ### Interview-ready answer
 
@@ -219,15 +222,16 @@ Space: O(1).
 ### Follow-up questions
 
 1. Array vs ArrayList?
-    - Array has fixed size; ArrayList dynamically resizes.
+   - Array has fixed size; ArrayList dynamically resizes.
 2. Why is array access O(1)?
-    - The index determines the memory location directly.
+   - The index determines the memory location directly.
 3. Why is insertion expensive?
-    - Existing elements may need to shift.
+   - Existing elements may need to shift.
 
----
+</details>
 
-## 4. ArrayList vs LinkedList
+<details>
+<summary><strong>4. ArrayList vs LinkedList</strong></summary>
 
 ### Interview-ready answer
 
@@ -276,15 +280,16 @@ Important nuance: LinkedList insertion is O(1) when the insertion position/node 
 ### Follow-up questions
 
 1. Why is ArrayList often faster in practice?
-    - Contiguous storage improves cache locality and reduces object overhead.
+   - Contiguous storage improves cache locality and reduces object overhead.
 2. When would you use LinkedList?
-    - When operations at known ends or nodes fit the access pattern; even then, ArrayDeque is often a better queue/deque choice.
+   - When operations at known ends or nodes fit the access pattern; even then, ArrayDeque is often a better queue/deque choice.
 3. Is adding to ArrayList always O(1)?
-    - No. Individual resizing operations can take O(n); append is amortized O(1).
+   - No. Individual resizing operations can take O(n); append is amortized O(1).
 
----
+</details>
 
-## 5. String and StringBuilder
+<details>
+<summary><strong>5. String and StringBuilder</strong></summary>
 
 ### Interview-ready answer
 
@@ -327,15 +332,16 @@ StringBuilder is not synchronized. StringBuffer provides synchronized operations
 ### Follow-up questions
 
 1. Why is String immutable?
-    - Security, thread safety, string pooling, and predictable hash behavior are important reasons.
+   - Security, thread safety, string pooling, and predictable hash behavior are important reasons.
 2. StringBuilder vs StringBuffer?
-    - StringBuilder is generally faster without synchronization; StringBuffer synchronizes its methods.
+   - StringBuilder is generally faster without synchronization; StringBuffer synchronizes its methods.
 3. Is `==` appropriate for comparing strings?
-    - No, use `equals()` for content comparison.
+   - No, use `equals()` for content comparison.
 
----
+</details>
 
-## 6. HashMap
+<details>
+<summary><strong>6. HashMap</strong></summary>
 
 ### Interview-ready answer
 
@@ -400,15 +406,16 @@ Changing a key's hash after insertion can make its entry difficult to locate.
 ### Follow-up questions
 
 1. Why override both equals and hashCode?
-    - Equal objects must have equal hash codes.
+   - Equal objects must have equal hash codes.
 2. What happens during a collision?
-    - Entries share a bucket and are distinguished using equality checks.
+   - Entries share a bucket and are distinguished using equality checks.
 3. Is HashMap thread-safe?
-    - No. Use ConcurrentHashMap or another appropriate synchronization strategy for concurrent access.
+   - No. Use ConcurrentHashMap or another appropriate synchronization strategy for concurrent access.
 
----
+</details>
 
-## 7. HashSet
+<details>
+<summary><strong>7. HashSet</strong></summary>
 
 ### Interview-ready answer
 
@@ -445,15 +452,16 @@ The set stores elements as map keys and uses a shared placeholder value.
 ### Follow-up questions
 
 1. HashSet vs TreeSet?
-    - HashSet is hash-based; TreeSet maintains sorted order.
+   - HashSet is hash-based; TreeSet maintains sorted order.
 2. How does HashSet identify duplicates?
-    - Hashing and equality checks.
+   - Hashing and equality checks.
 3. Is HashSet ordered?
-    - No guaranteed iteration order.
+   - No guaranteed iteration order.
 
----
+</details>
 
-## 8. Two Sum
+<details>
+<summary><strong>8. Two Sum</strong></summary>
 
 ### Problem
 
@@ -542,15 +550,16 @@ Notice that the current number is checked before being inserted. This prevents a
 ### Follow-up questions
 
 1. What if duplicates exist?
-    - The map retains an earlier index, allowing two different positions to match.
+   - The map retains an earlier index, allowing two different positions to match.
 2. What if the array is sorted?
-    - A two-pointer solution is possible in O(n) time and O(1) extra space.
+   - A two-pointer solution is possible in O(n) time and O(1) extra space.
 3. What if all pairs must be returned?
-    - Modify the algorithm to collect every valid pair and handle duplicate-value semantics explicitly.
+   - Modify the algorithm to collect every valid pair and handle duplicate-value semantics explicitly.
 
----
+</details>
 
-## 9. First non-repeating character
+<details>
+<summary><strong>9. First non-repeating character</strong></summary>
 
 ### Problem
 
@@ -633,15 +642,16 @@ A HashMap alone does not guarantee insertion order. The second pass through the 
 ### Follow-up questions
 
 1. Can this be solved with an array?
-    - Yes, for a known bounded character set, such as ASCII.
+   - Yes, for a known bounded character set, such as ASCII.
 2. Why is a HashSet alone insufficient?
-    - It tells us membership, not the complete frequency required for the first unique character.
+   - It tells us membership, not the complete frequency required for the first unique character.
 3. What about Unicode?
-    - Java `char` represents a UTF-16 code unit. For full Unicode code-point handling, use `codePoints()` and integer keys.
+   - Java `char` represents a UTF-16 code unit. For full Unicode code-point handling, use `codePoints()` and integer keys.
 
----
+</details>
 
-## 10. Sliding window
+<details>
+<summary><strong>10. Sliding window</strong></summary>
 
 ### Interview-ready answer
 
@@ -703,15 +713,16 @@ Space: O(1).
 ### Follow-up questions
 
 1. Fixed vs variable sliding window?
-    - Fixed window maintains a constant size; variable window expands and contracts based on a condition.
+   - Fixed window maintains a constant size; variable window expands and contracts based on a condition.
 2. Is sliding window useful for arbitrary subarrays?
-    - It is especially useful for contiguous ranges, but the validity of a particular optimization depends on the problem's constraints.
+   - It is especially useful for contiguous ranges, but the validity of a particular optimization depends on the problem's constraints.
 3. Can it solve longest substring without repeating characters?
-    - Yes, with a variable window and a set or last-seen index map.
+   - Yes, with a variable window and a set or last-seen index map.
 
----
+</details>
 
-## 11. Two pointers
+<details>
+<summary><strong>11. Two pointers</strong></summary>
 
 ### Interview-ready answer
 
@@ -755,15 +766,16 @@ Common uses:
 ### Follow-up questions
 
 1. Why does two-pointer work well on sorted arrays?
-    - Ordering lets us decide which pointer to move.
+   - Ordering lets us decide which pointer to move.
 2. Is it always O(n)?
-    - Many common implementations are O(n), but complexity depends on the pointer movement and nested processing.
+   - Many common implementations are O(n), but complexity depends on the pointer movement and nested processing.
 3. Two pointers vs sliding window?
-    - Sliding window is a specialized approach for maintaining a contiguous range.
+   - Sliding window is a specialized approach for maintaining a contiguous range.
 
----
+</details>
 
-## 12. Longest substring without repeating characters
+<details>
+<summary><strong>12. Longest substring without repeating characters</strong></summary>
 
 ### Problem
 
@@ -839,17 +851,18 @@ The condition `previous >= left` is important. An old occurrence outside the cur
 ### Follow-up questions
 
 1. Why use a HashMap instead of a HashSet?
-    - The map lets us jump directly past the previous duplicate.
+   - The map lets us jump directly past the previous duplicate.
 2. Why use `previous >= left`?
-    - It ensures the previous occurrence belongs to the current window.
+   - It ensures the previous occurrence belongs to the current window.
 3. How would you handle all Unicode code points?
-    - Iterate using code points and use integer keys or a suitable indexed representation.
+   - Iterate using code points and use integer keys or a suitable indexed representation.
 
----
+</details>
 
 # Part II — Stack, Queue and Linked List
 
-## 13. Stack
+<details>
+<summary><strong>13. Stack</strong></summary>
 
 ### Interview-ready answer
 
@@ -886,15 +899,16 @@ Prefer ArrayDeque for typical stack use rather than the legacy Stack class.
 ### Follow-up questions
 
 1. Stack vs Queue?
-    - Stack is LIFO; queue is FIFO.
+   - Stack is LIFO; queue is FIFO.
 2. Why use ArrayDeque?
-    - Efficient operations without legacy Stack synchronization overhead.
+   - Efficient operations without legacy Stack synchronization overhead.
 3. What is stack overflow?
-    - Excessive call-stack usage, often caused by deep or infinite recursion.
+   - Excessive call-stack usage, often caused by deep or infinite recursion.
 
----
+</details>
 
-## 14. Balanced brackets
+<details>
+<summary><strong>14. Balanced brackets</strong></summary>
 
 ### Problem
 
@@ -952,15 +966,16 @@ Space: O(n).
 ### Follow-up questions
 
 1. Why use a stack?
-    - The most recently opened bracket must be closed first.
+   - The most recently opened bracket must be closed first.
 2. What if the string contains letters?
-    - Ignore non-bracket characters if that is the problem definition.
+   - Ignore non-bracket characters if that is the problem definition.
 3. What if brackets must be validated across multiple input chunks?
-    - Preserve stack state between chunks.
+   - Preserve stack state between chunks.
 
----
+</details>
 
-## 15. Queue
+<details>
+<summary><strong>15. Queue</strong></summary>
 
 ### Interview-ready answer
 
@@ -989,15 +1004,16 @@ System.out.println(queue.peek()); // B
 ### Follow-up questions
 
 1. Queue vs PriorityQueue?
-    - Queue usually follows insertion order; PriorityQueue retrieves based on priority ordering.
+   - Queue usually follows insertion order; PriorityQueue retrieves based on priority ordering.
 2. What is a bounded queue?
-    - A queue with a fixed capacity, useful for controlling memory and backpressure.
+   - A queue with a fixed capacity, useful for controlling memory and backpressure.
 3. Why use offer instead of add?
-    - `offer` reports failure when capacity is unavailable in bounded queue implementations; `add` may throw.
+   - `offer` reports failure when capacity is unavailable in bounded queue implementations; `add` may throw.
 
----
+</details>
 
-## 16. Linked list
+<details>
+<summary><strong>16. Linked list</strong></summary>
 
 ### Interview-ready answer
 
@@ -1039,15 +1055,16 @@ Important operations:
 ### Follow-up questions
 
 1. Why is linked-list index access O(n)?
-    - It requires traversing nodes from an endpoint.
+   - It requires traversing nodes from an endpoint.
 2. Singly vs doubly linked?
-    - Singly has a next reference; doubly also has a previous reference.
+   - Singly has a next reference; doubly also has a previous reference.
 3. What is a sentinel node?
-    - A dummy node that simplifies edge-case handling.
+   - A dummy node that simplifies edge-case handling.
 
----
+</details>
 
-## 17. Reverse a linked list
+<details>
+<summary><strong>17. Reverse a linked list</strong></summary>
 
 ### Problem
 
@@ -1098,15 +1115,16 @@ Do not overwrite `current.next` before saving the original next node.
 ### Follow-up questions
 
 1. Can it be recursive?
-    - Yes, but recursive reversal uses O(n) call-stack space.
+   - Yes, but recursive reversal uses O(n) call-stack space.
 2. What if the list is empty?
-    - Return null.
+   - Return null.
 3. What if there is only one node?
-    - The same algorithm returns that node.
+   - The same algorithm returns that node.
 
----
+</details>
 
-## 18. Find middle of linked list in one traversal
+<details>
+<summary><strong>18. Find middle of linked list in one traversal</strong></summary>
 
 ### Problem
 
@@ -1150,15 +1168,16 @@ For an even-sized list, this implementation returns the second middle node.
 ### Follow-up questions
 
 1. Why does it work?
-    - Fast travels twice as quickly as slow.
+   - Fast travels twice as quickly as slow.
 2. What if the list has an even number of nodes?
-    - This implementation returns the second middle.
+   - This implementation returns the second middle.
 3. Can the first middle be returned?
-    - Adjust the loop condition and pointer initialization appropriately.
+   - Adjust the loop condition and pointer initialization appropriately.
 
----
+</details>
 
-## 19. Detect cycle in a linked list
+<details>
+<summary><strong>19. Detect cycle in a linked list</strong></summary>
 
 ### Problem
 
@@ -1199,17 +1218,18 @@ The algorithm uses constant extra space instead of storing visited nodes in a Ha
 ### Follow-up questions
 
 1. Can you find where the cycle starts?
-    - After detecting the cycle, reset one pointer to the head and move both one step at a time.
+   - After detecting the cycle, reset one pointer to the head and move both one step at a time.
 2. Can you calculate cycle length?
-    - After the pointers meet, traverse the cycle until returning to the same node.
+   - After the pointers meet, traverse the cycle until returning to the same node.
 3. Why not use HashSet?
-    - HashSet works but uses O(n) additional memory.
+   - HashSet works but uses O(n) additional memory.
 
----
+</details>
 
 # Part III — Searching and Sorting
 
-## 20. Linear search
+<details>
+<summary><strong>20. Linear search</strong></summary>
 
 ### Interview-ready answer
 
@@ -1235,15 +1255,16 @@ Space: O(1).
 ### Follow-up questions
 
 1. When is linear search appropriate?
-    - Small or unsorted collections.
+   - Small or unsorted collections.
 2. Can linear search be used on linked lists?
-    - Yes.
+   - Yes.
 3. What is its worst case?
-    - The target is absent or at the last position.
+   - The target is absent or at the last position.
 
----
+</details>
 
-## 21. Binary search
+<details>
+<summary><strong>21. Binary search</strong></summary>
 
 ### Interview-ready answer
 
@@ -1295,15 +1316,16 @@ avoids the potential integer overflow of `(left + right) / 2`.
 ### Follow-up questions
 
 1. Why O(log n)?
-    - The remaining search space is halved each iteration.
+   - The remaining search space is halved each iteration.
 2. Can binary search work on a linked list efficiently?
-    - Not generally, because accessing the middle is not O(1).
+   - Not generally, because accessing the middle is not O(1).
 3. What if duplicates exist?
-    - Standard binary search may return any matching index; use boundary-search variants for first or last occurrence.
+   - Standard binary search may return any matching index; use boundary-search variants for first or last occurrence.
 
----
+</details>
 
-## 22. Sorting algorithms
+<details>
+<summary><strong>22. Sorting algorithms</strong></summary>
 
 ### Interview-ready comparison
 
@@ -1333,17 +1355,18 @@ Quick Sort partitions around a pivot and recursively sorts the partitions.
 ### Follow-up questions
 
 1. What is stable sorting?
-    - Equal elements preserve their relative order.
+   - Equal elements preserve their relative order.
 2. Why is merge sort useful?
-    - Predictable O(n log n) time and stability.
+   - Predictable O(n log n) time and stability.
 3. What does Java use for sorting?
-    - Java's object-array sorting uses TimSort; primitive array sorting uses implementation-specific optimized algorithms. Details vary by JDK version.
+   - Java's object-array sorting uses TimSort; primitive array sorting uses implementation-specific optimized algorithms. Details vary by JDK version.
 
----
+</details>
 
 # Part IV — Trees and Graphs
 
-## 23. Binary tree
+<details>
+<summary><strong>23. Binary tree</strong></summary>
 
 ### Interview-ready answer
 
@@ -1374,15 +1397,16 @@ class TreeNode {
 ### Follow-up questions
 
 1. Binary tree vs binary search tree?
-    - A BST maintains ordering constraints between left and right subtrees.
+   - A BST maintains ordering constraints between left and right subtrees.
 2. What is a balanced tree?
-    - A tree whose height remains controlled relative to the number of nodes.
+   - A tree whose height remains controlled relative to the number of nodes.
 3. What is tree height?
-    - The number of edges or nodes on the longest root-to-leaf path, depending on convention.
+   - The number of edges or nodes on the longest root-to-leaf path, depending on convention.
 
----
+</details>
 
-## 24. Tree traversal
+<details>
+<summary><strong>24. Tree traversal</strong></summary>
 
 ### Traversal types
 
@@ -1425,15 +1449,16 @@ Space: O(h) call stack, where h is tree height.
 ### Follow-up questions
 
 1. Which traversal returns sorted values for a BST?
-    - Inorder.
+   - Inorder.
 2. Which traversal is useful for copying a tree?
-    - Preorder can be useful because the root is processed before its children.
+   - Preorder can be useful because the root is processed before its children.
 3. Which traversal is useful for deleting a tree?
-    - Postorder, because children can be processed before their parent.
+   - Postorder, because children can be processed before their parent.
 
----
+</details>
 
-## 25. Binary Search Tree
+<details>
+<summary><strong>25. Binary Search Tree</strong></summary>
 
 ### Interview-ready answer
 
@@ -1455,15 +1480,16 @@ Duplicate handling depends on the implementation.
 ### Follow-up questions
 
 1. Why can a BST become O(n)?
-    - Insertion order can produce a skewed tree.
+   - Insertion order can produce a skewed tree.
 2. How can we maintain balance?
-    - Use self-balancing structures such as AVL or Red-Black trees.
+   - Use self-balancing structures such as AVL or Red-Black trees.
 3. Is HashMap a BST?
-    - No. It is hash-based, although Java HashMap can use tree bins in heavily collided buckets.
+   - No. It is hash-based, although Java HashMap can use tree bins in heavily collided buckets.
 
----
+</details>
 
-## 26. Heap and PriorityQueue
+<details>
+<summary><strong>26. Heap and PriorityQueue</strong></summary>
 
 ### Interview-ready answer
 
@@ -1509,15 +1535,16 @@ PriorityQueue<Integer> maxHeap =
 ### Follow-up questions
 
 1. Heap vs BST?
-    - Heap efficiently exposes an extreme value; BST supports ordered search.
+   - Heap efficiently exposes an extreme value; BST supports ordered search.
 2. How do you find the largest K elements?
-    - Maintain a min heap of size K.
+   - Maintain a min heap of size K.
 3. Is PriorityQueue thread-safe?
-    - No. Use an appropriate concurrent priority queue when required.
+   - No. Use an appropriate concurrent priority queue when required.
 
----
+</details>
 
-## 27. Graph
+<details>
+<summary><strong>27. Graph</strong></summary>
 
 ### Interview-ready answer
 
@@ -1563,15 +1590,16 @@ D   0 1 1 0
 ### Follow-up questions
 
 1. Adjacency list vs matrix?
-    - List is generally more space-efficient for sparse graphs; matrix supports fast edge lookup.
+   - List is generally more space-efficient for sparse graphs; matrix supports fast edge lookup.
 2. What is a directed graph?
-    - Edges have direction.
+   - Edges have direction.
 3. Where are graphs used?
-    - Network routing, dependencies, social networks, and service relationships.
+   - Network routing, dependencies, social networks, and service relationships.
 
----
+</details>
 
-## 28. BFS and DFS
+<details>
+<summary><strong>28. BFS and DFS</strong></summary>
 
 ### Breadth-First Search
 
@@ -1642,17 +1670,18 @@ Space: O(V), including recursion stack and visited state.
 ### Follow-up questions
 
 1. Which finds shortest paths in an unweighted graph?
-    - BFS.
+   - BFS.
 2. Which is useful for dependency traversal?
-    - DFS is useful, especially with cycle detection and topological sorting.
+   - DFS is useful, especially with cycle detection and topological sorting.
 3. What happens if you omit visited tracking?
-    - Cycles can cause infinite traversal.
+   - Cycles can cause infinite traversal.
 
----
+</details>
 
 # Part V — Recursion and Dynamic Programming
 
-## 29. Recursion
+<details>
+<summary><strong>29. Recursion</strong></summary>
 
 ### Interview-ready answer
 
@@ -1687,15 +1716,16 @@ Space: O(n) due to recursive calls.
 ### Follow-up questions
 
 1. What is a base case?
-    - The condition that terminates recursion.
+   - The condition that terminates recursion.
 2. What is stack overflow?
-    - Excessive recursive or method-call depth exhausts the call stack.
+   - Excessive recursive or method-call depth exhausts the call stack.
 3. Can recursion be converted to iteration?
-    - Often yes, using loops or an explicit stack.
+   - Often yes, using loops or an explicit stack.
 
----
+</details>
 
-## 30. Dynamic Programming
+<details>
+<summary><strong>30. Dynamic Programming</strong></summary>
 
 ### Interview-ready answer
 
@@ -1754,17 +1784,18 @@ Space: O(n).
 ### Follow-up questions
 
 1. What makes a problem suitable for DP?
-    - Overlapping subproblems and optimal substructure.
+   - Overlapping subproblems and optimal substructure.
 2. Memoization vs tabulation?
-    - Memoization is top-down; tabulation is bottom-up.
+   - Memoization is top-down; tabulation is bottom-up.
 3. Is DP always faster?
-    - It can improve exponential repeated computation, but requires memory and careful state design.
+   - It can improve exponential repeated computation, but requires memory and careful state design.
 
----
+</details>
 
 # Part VI — Additional Interview Coding Questions
 
-## 31. Parse "$123,840/y" into an integer
+<details>
+<summary><strong>31. Parse "$123,840/y" into an integer</strong></summary>
 
 ### Problem
 
@@ -1804,15 +1835,16 @@ For larger monetary values, use `long` or `BigDecimal`, depending on the busines
 ### Follow-up questions
 
 1. How do you handle negative values?
-    - Preserve and validate the sign instead of removing every non-digit.
+   - Preserve and validate the sign instead of removing every non-digit.
 2. What if the value exceeds Integer.MAX_VALUE?
-    - Use `Long.parseLong` or a decimal representation.
+   - Use `Long.parseLong` or a decimal representation.
 3. How do you validate the format?
-    - Use an explicit grammar or regular expression rather than blindly stripping characters.
+   - Use an explicit grammar or regular expression rather than blindly stripping characters.
 
----
+</details>
 
-## 32. Factorial and first 10 digits
+<details>
+<summary><strong>32. Factorial and first 10 digits</strong></summary>
 
 ### Problem
 
@@ -1862,15 +1894,16 @@ The simple loop performs O(n) multiplications, but the actual cost depends on th
 ### Follow-up questions
 
 1. Why BigInteger?
-    - It supports arbitrary-precision integers.
+   - It supports arbitrary-precision integers.
 2. Can we calculate factorial using recursion?
-    - Yes, but iterative calculation avoids deep call-stack usage.
+   - Yes, but iterative calculation avoids deep call-stack usage.
 3. How do you verify correctness?
-    - Compare against known small factorial values and test boundary cases.
+   - Compare against known small factorial values and test boundary cases.
 
----
+</details>
 
-## 33. Convert a number to binary and find the longest consecutive zero sequence
+<details>
+<summary><strong>33. Convert a number to binary and find the longest consecutive zero sequence</strong></summary>
 
 ### Problem
 
@@ -1915,15 +1948,16 @@ Longest zero run: 4
 ### Follow-up questions
 
 1. What if the input is negative?
-    - Define whether the problem expects signed two's-complement representation or positive values only.
+   - Define whether the problem expects signed two's-complement representation or positive values only.
 2. Can it be done with bit operations?
-    - Yes, with a carefully defined bit-width and representation.
+   - Yes, with a carefully defined bit-width and representation.
 3. What if leading zeros count?
-    - Define the representation width explicitly.
+   - Define the representation width explicitly.
 
----
+</details>
 
-## 34. Compare Long objects correctly
+<details>
+<summary><strong>34. Compare Long objects correctly</strong></summary>
 
 ### Problem
 
@@ -1958,15 +1992,16 @@ Never depend on that behavior for numeric equality.
 ### Follow-up questions
 
 1. What is unboxing?
-    - Converting a wrapper object into its primitive value.
+   - Converting a wrapper object into its primitive value.
 2. Can `a == 100L` compare values?
-    - The wrapper may be unboxed for the comparison.
+   - The wrapper may be unboxed for the comparison.
 3. What if a Long is null?
-    - Unboxing it causes NullPointerException.
+   - Unboxing it causes NullPointerException.
 
----
+</details>
 
-## 35. Java Stream.toList() vs Collectors.toList()
+<details>
+<summary><strong>35. Java Stream.toList() vs Collectors.toList()</strong></summary>
 
 ### Interview-ready answer
 
@@ -1996,15 +2031,16 @@ result.add("C");
 ### Follow-up questions
 
 1. Why does `toList()` throw on add?
-    - The returned list is unmodifiable.
+   - The returned list is unmodifiable.
 2. Does `Collectors.toList()` guarantee ArrayList?
-    - No.
+   - No.
 3. How do you guarantee a mutable ArrayList?
-    - Use `Collectors.toCollection(ArrayList::new)`.
+   - Use `Collectors.toCollection(ArrayList::new)`.
 
----
+</details>
 
-## 36. Remove an element from a list safely
+<details>
+<summary><strong>36. Remove an element from a list safely</strong></summary>
 
 ### Problem
 
@@ -2044,17 +2080,18 @@ values.removeIf("A"::equals);
 ### Follow-up questions
 
 1. Does ConcurrentModificationException always mean multiple threads?
-    - No. It can occur in single-threaded code when modifying a fail-fast collection during iteration.
+   - No. It can occur in single-threaded code when modifying a fail-fast collection during iteration.
 2. Is fail-fast behavior guaranteed?
-    - No. It is best-effort bug detection, not a concurrency guarantee.
+   - No. It is best-effort bug detection, not a concurrency guarantee.
 3. How do you handle concurrent modifications?
-    - Use appropriate concurrent collections or synchronization.
+   - Use appropriate concurrent collections or synchronization.
 
----
+</details>
 
 # Part VII — Java 21 Coding Practices
 
-## 37. Use modern Java features appropriately
+<details>
+<summary><strong>37. Use modern Java features appropriately</strong></summary>
 
 ### Records
 
@@ -2117,11 +2154,12 @@ try (var executor =
 
 Virtual threads reduce the cost of managing large numbers of blocking tasks. They do not increase database capacity or remove the need for concurrency limits.
 
----
+</details>
 
 # Part VIII — Coding Interview Strategy
 
-## 38. How to solve a coding question
+<details>
+<summary><strong>38. How to solve a coding question</strong></summary>
 
 Follow this sequence:
 
@@ -2148,6 +2186,8 @@ Follow this sequence:
 - Already sorted input.
 - No valid answer.
 - Multiple valid answers.
+
+</details>
 
 ## 39. Common coding interview mistakes
 

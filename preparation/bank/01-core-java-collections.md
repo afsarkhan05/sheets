@@ -1,6 +1,7 @@
 # 01 — Core Java, Collections & Language Fundamentals
 
-## Q1. What are the main differences between ArrayList and LinkedList?
+<details>
+<summary><strong>Q1. What are the main differences between ArrayList and LinkedList?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -78,9 +79,10 @@ For workloads involving frequent operations at both ends, although ArrayDeque is
 
 It allocates a larger backing array and copies existing elements. Exact growth details are implementation-specific.
 
----
+</details>
 
-## Q2. What is the difference between HashMap and ConcurrentHashMap?
+<details>
+<summary><strong>Q2. What is the difference between HashMap and ConcurrentHashMap?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -161,9 +163,10 @@ Generally yes, especially when they map to different bins. Contention can still 
 
 It is a useful aggregate estimate, but it should not be treated as an atomic snapshot of all concurrent activity.
 
----
+</details>
 
-## Q3. Explain the internal working of HashMap in Java.
+<details>
+<summary><strong>Q3. Explain the internal working of HashMap in Java.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -264,9 +267,10 @@ Changing fields involved in hashCode or equals after insertion can make the entr
 
 Yes, but the class should correctly implement equals() and hashCode().
 
----
+</details>
 
-## Q4. What is the difference between fail-fast and fail-safe iterators?
+<details>
+<summary><strong>Q4. What is the difference between fail-fast and fail-safe iterators?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -334,9 +338,10 @@ It creates a new backing array for modifications. Existing iterators continue us
 
 Writes are expensive because they copy the array. It is suitable when reads greatly outnumber writes.
 
----
+</details>
 
-## Q5. What is the difference between HashSet and TreeSet?
+<details>
+<summary><strong>Q5. What is the difference between HashSet and TreeSet?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -392,9 +397,10 @@ With natural ordering, null is generally not permitted. A custom comparator may 
 
 When sorted iteration, range queries or navigation methods such as floor(), ceiling(), lower() and higher() are required.
 
----
+</details>
 
-## Q6. Explain equals() and hashCode(). Why must they be overridden together?
+<details>
+<summary><strong>Q6. Explain equals() and hashCode(). Why must they be overridden together?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -468,9 +474,10 @@ Equal objects may have different hash codes, violating the contract and causing 
 
 Technically yes, but mutating fields used by equals/hashCode after insertion is dangerous.
 
----
+</details>
 
-## Q7. What is the difference between Comparable and Comparator?
+<details>
+<summary><strong>Q7. What is the difference between Comparable and Comparator?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -526,9 +533,10 @@ Yes. Comparator is a functional interface.
 
 Sorting algorithms may behave unexpectedly or throw an IllegalArgumentException in some situations.
 
----
+</details>
 
-## Q8. What is the difference between String, StringBuilder and StringBuffer?
+<details>
+<summary><strong>Q8. What is the difference between String, StringBuilder and StringBuffer?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -588,9 +596,10 @@ No.
 
 No. Its individual synchronized methods do not make a sequence of operations atomic.
 
----
+</details>
 
-## Q9. What is the difference between == and equals()?
+<details>
+<summary><strong>Q9. What is the difference between == and equals()?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -637,9 +646,10 @@ The Long.valueOf() implementation caches a range of values, so some boxed values
 
 Use equals() or safely unbox them after checking for null.
 
----
+</details>
 
-## Q10. What is immutability in Java? How do you create an immutable class?
+<details>
+<summary><strong>Q10. What is immutability in Java? How do you create an immutable class?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -700,9 +710,10 @@ No. A final reference cannot be reassigned, but the referenced object may still 
 
 Copying mutable input or output values so external code cannot mutate the object's internal state.
 
----
+</details>
 
-## Q11. What is the difference between checked and unchecked exceptions?
+<details>
+<summary><strong>Q11. What is the difference between checked and unchecked exceptions?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -744,9 +755,10 @@ Not necessarily. Choose based on API design, recoverability and caller responsib
 
 Exception represents conditions applications may handle. Error generally represents serious JVM or environment problems.
 
----
+</details>
 
-## Q12. Explain Java generics and type erasure.
+<details>
+<summary><strong>Q12. Explain Java generics and type erasure.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -792,9 +804,10 @@ Example: `<T extends Number>` restricts T to Number or its subclasses.
 
 `?` represents an unknown type. It is useful for flexible APIs.
 
----
+</details>
 
-## Q13. Explain PECS in Java generics.
+<details>
+<summary><strong>Q13. Explain PECS in Java generics.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -850,9 +863,10 @@ Yes, but the safe compile-time read type is Object.
 
 No. Use wildcards when they improve API flexibility and readability.
 
----
+</details>
 
-## Q14. What is the difference between fail-fast and weakly consistent iteration in concurrent collections?
+<details>
+<summary><strong>Q14. What is the difference between fail-fast and weakly consistent iteration in concurrent collections?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -885,9 +899,10 @@ The collection supports concurrent operations safely, but iteration is not neces
 
 CopyOnWriteArrayList is a common example.
 
----
+</details>
 
-## Q15. What is Optional in Java? Why was it introduced?
+<details>
+<summary><strong>Q15. What is Optional in Java? Why was it introduced?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -939,9 +954,10 @@ map() wraps the returned value in Optional. flatMap() expects a function that al
 
 Usually not. It can complicate serialization, persistence frameworks and object modeling.
 
----
+</details>
 
-## Q16. What is the difference between Stream.toList() and Collectors.toList()?
+<details>
+<summary><strong>Q16. What is the difference between Stream.toList() and Collectors.toList()?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -988,9 +1004,10 @@ Use `Collectors.toCollection(ArrayList::new)`.
 
 Both produce unmodifiable lists, but their null-handling and implementation details differ. Do not assume they are interchangeable in every case.
 
----
+</details>
 
-## Q17. What are Java records?
+<details>
+<summary><strong>Q17. What are Java records?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1040,9 +1057,10 @@ Yes.
 
 Usually not. JPA entities typically require mutable lifecycle state, a no-argument constructor and proxy compatibility. Records are better suited to DTOs and value objects.
 
----
+</details>
 
-## Q18. What are sealed classes and interfaces?
+<details>
+<summary><strong>Q18. What are sealed classes and interfaces?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1087,9 +1105,10 @@ It allows a permitted subtype to reopen inheritance.
 
 Domain modeling, payment outcomes, command types and exhaustive pattern matching.
 
----
+</details>
 
-## Q19. Explain switch expressions and pattern matching in modern Java.
+<details>
+<summary><strong>Q19. Explain switch expressions and pattern matching in modern Java.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1144,9 +1163,10 @@ They support value-returning branches and reduce accidental fall-through.
 
 The compiler can verify that all possible cases are covered for certain closed type hierarchies, including suitable sealed hierarchies.
 
----
+</details>
 
-## Q20. What are Java virtual threads?
+<details>
+<summary><strong>Q20. What are Java virtual threads?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1197,9 +1217,10 @@ Virtual threads do not improve CPU throughput. A bounded platform-thread executo
 
 They can eliminate the need for pooling threads merely to limit thread creation, but resource-specific limits are still necessary.
 
----
+</details>
 
-## Q21. Explain the difference between synchronized and Lock.
+<details>
+<summary><strong>Q21. Explain the difference between synchronized and Lock.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1254,9 +1275,10 @@ A fair lock attempts to grant access in waiting order, with possible throughput 
 
 No.
 
----
+</details>
 
-## Q22. Explain volatile in Java.
+<details>
+<summary><strong>Q22. Explain volatile in Java.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1305,9 +1327,10 @@ No. It applies visibility and ordering guarantees to the variable, not automatic
 
 volatile provides visibility and ordering. synchronized also provides mutual exclusion.
 
----
+</details>
 
-## Q23. What is the Java Memory Model?
+<details>
+<summary><strong>Q23. What is the Java Memory Model?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1339,9 +1362,10 @@ Two threads access the same variable concurrently, at least one access is a writ
 
 A partial ordering relationship that guarantees visibility and ordering of actions.
 
----
+</details>
 
-## Q24. What are AtomicInteger and CAS?
+<details>
+<summary><strong>Q24. What are AtomicInteger and CAS?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1382,9 +1406,10 @@ No. Performance depends on contention, workload and implementation.
 
 A value appears unchanged even though it changed in between.
 
----
+</details>
 
-## Q25. Explain ExecutorService and ThreadPoolExecutor.
+<details>
+<summary><strong>Q25. Explain ExecutorService and ThreadPoolExecutor.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1437,9 +1462,10 @@ They can accumulate unlimited work, causing memory pressure and excessive latenc
 
 AbortPolicy, CallerRunsPolicy, DiscardPolicy and DiscardOldestPolicy are built-in options.
 
----
+</details>
 
-## Q26. Explain CompletableFuture.
+<details>
+<summary><strong>Q26. Explain CompletableFuture.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1489,9 +1515,10 @@ thenCombine combines independent futures. thenCompose chains a dependent asynchr
 
 Use exceptionally(), handle() or whenComplete(), depending on whether recovery or observation is needed.
 
----
+</details>
 
-## Q27. What is the difference between parallelStream() and stream()?
+<details>
+<summary><strong>Q27. What is the difference between parallelStream() and stream()?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1539,9 +1566,10 @@ No.
 
 Some operations preserve encounter order, but unordered operations and certain collectors may not.
 
----
+</details>
 
-## Q28. Explain Java annotations and reflection.
+<details>
+<summary><strong>Q28. Explain Java annotations and reflection.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1587,9 +1615,10 @@ It can reduce type safety, complicate debugging and create performance or access
 
 It inspects bean metadata, constructors, fields, methods and annotations to build and manage the application context.
 
----
+</details>
 
-## Q29. What are functional interfaces and lambda expressions?
+<details>
+<summary><strong>Q29. What are functional interfaces and lambda expressions?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1637,9 +1666,10 @@ A concise way to refer to an existing method or constructor.
 
 A local variable whose value is never changed after initialization.
 
----
+</details>
 
-## Q30. What are the important Java 21 features?
+<details>
+<summary><strong>Q30. What are the important Java 21 features?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1711,7 +1741,7 @@ Java 21 adds virtual threads, finalized pattern matching for switch, record patt
 
 Virtual threads are worth evaluating for high-concurrency I/O-bound services, provided database pools and downstream resources are appropriately limited.
 
----
+</details>
 
 # Final revision checklist
 

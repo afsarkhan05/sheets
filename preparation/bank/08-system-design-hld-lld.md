@@ -1,6 +1,7 @@
 # 08 — System Design: HLD & LLD
 
-## 1. A repeatable system design interview approach
+<details>
+<summary><strong>1. A repeatable system design interview approach</strong></summary>
 
 ### Interview-ready answer
 
@@ -63,9 +64,10 @@ Trade-offs and final design
 3. Should you always use microservices?
     - No. Start with the simplest architecture that meets the requirements.
 
----
+</details>
 
-## 2. Functional vs non-functional requirements
+<details>
+<summary><strong>2. Functional vs non-functional requirements</strong></summary>
 
 ### Interview-ready answer
 
@@ -123,9 +125,10 @@ Non-functional:
 3. How do you validate NFRs?
     - Load testing, chaos testing, monitoring, security testing, and service-level objectives.
 
----
+</details>
 
-## 3. Capacity estimation
+<details>
+<summary><strong>3. Capacity estimation</strong></summary>
 
 ### Interview-ready answer
 
@@ -190,9 +193,10 @@ Actual storage will be higher after indexes, metadata, replication, and backups.
 3. What if estimates are wrong?
     - Validate with load tests, production metrics, and incremental scaling.
 
----
+</details>
 
-## 4. Latency vs throughput
+<details>
+<summary><strong>4. Latency vs throughput</strong></summary>
 
 ### Interview-ready answer
 
@@ -246,9 +250,10 @@ P95     ≈ 900 ms
 3. How do you improve throughput?
     - Increase parallelism carefully, optimize bottlenecks, batch operations, and scale horizontally.
 
----
+</details>
 
-## 5. Availability, reliability and durability
+<details>
+<summary><strong>5. Availability, reliability and durability</strong></summary>
 
 ### Interview-ready answer
 
@@ -291,9 +296,10 @@ A replicated database does not automatically guarantee durability or zero data l
 3. Can a service be available but unreliable?
     - Yes. It may respond successfully but return incorrect results.
 
----
+</details>
 
-## 6. CAP theorem
+<details>
+<summary><strong>6. CAP theorem</strong></summary>
 
 ### Interview-ready answer
 
@@ -338,9 +344,10 @@ Real systems have nuanced designs, but this illustrates the fundamental trade-of
 3. Which model would you use for payments?
     - Strong correctness guarantees for the financial ledger, with carefully designed replication and recovery.
 
----
+</details>
 
-## 7. ACID properties
+<details>
+<summary><strong>7. ACID properties</strong></summary>
 
 ### Interview-ready answer
 
@@ -393,9 +400,10 @@ Additional protections are needed:
 3. What provides durability?
     - Database logging, persistent storage, and appropriate replication and recovery configuration.
 
----
+</details>
 
-## 8. Consistency models
+<details>
+<summary><strong>8. Consistency models</strong></summary>
 
 ### Interview-ready answer
 
@@ -433,9 +441,10 @@ Common models include:
 3. Does replication always mean eventual consistency?
     - No. Replication behavior depends on the database and configuration.
 
----
+</details>
 
-## 9. Synchronous vs asynchronous communication
+<details>
+<summary><strong>9. Synchronous vs asynchronous communication</strong></summary>
 
 ### Interview-ready answer
 
@@ -491,9 +500,10 @@ A robust asynchronous design generally needs durable messaging, retries, idempot
 3. Can a synchronous REST call be retried safely?
     - Only when the operation is idempotent or protected by an idempotency mechanism.
 
----
+</details>
 
-## 10. Batch vs stream processing
+<details>
+<summary><strong>10. Batch vs stream processing</strong></summary>
 
 ### Interview-ready answer
 
@@ -544,9 +554,10 @@ In GCP, examples include:
 3. What are late-arriving events?
     - Events that arrive after their expected processing window; watermarks and allowed lateness help manage them.
 
----
+</details>
 
-## 11. REST API design
+<details>
+<summary><strong>11. REST API design</strong></summary>
 
 ### Interview-ready answer
 
@@ -617,9 +628,10 @@ Use DTOs rather than exposing persistence entities directly.
 3. How do you handle API evolution?
     - Versioning, backward-compatible changes, deprecation policies, and contract testing.
 
----
+</details>
 
-## 12. Rate limiting
+<details>
+<summary><strong>12. Rate limiting</strong></summary>
 
 ### Interview-ready answer
 
@@ -679,9 +691,10 @@ Return HTTP 429 when the limit is exceeded.
 3. How do you avoid a Redis bottleneck?
     - Partition keys, use efficient scripts, local pre-limits, and carefully define failure behavior.
 
----
+</details>
 
-## 13. Load balancing
+<details>
+<summary><strong>13. Load balancing</strong></summary>
 
 ### Interview-ready answer
 
@@ -730,9 +743,10 @@ For stateful workloads, session affinity may be needed, but externalizing sessio
 3. Layer 4 vs Layer 7 load balancing?
     - Layer 4 routes using transport-level information; Layer 7 can route using HTTP details such as host, path, or headers.
 
----
+</details>
 
-## 14. Caching: local vs distributed
+<details>
+<summary><strong>14. Caching: local vs distributed</strong></summary>
 
 ### Interview-ready answer
 
@@ -810,9 +824,10 @@ Production considerations:
 3. How do you invalidate stale data?
     - Event-driven invalidation, versioning, TTL, or explicit eviction.
 
----
+</details>
 
-## 15. SQL vs NoSQL
+<details>
+<summary><strong>15. SQL vs NoSQL</strong></summary>
 
 ### Interview-ready answer
 
@@ -875,9 +890,10 @@ NoSQL does not automatically mean faster or more scalable. Poor partition keys o
 3. Can NoSQL support transactions?
     - Yes, depending on the database and its transaction model.
 
----
+</details>
 
-## 16. Database indexing
+<details>
+<summary><strong>16. Database indexing</strong></summary>
 
 ### Interview-ready answer
 
@@ -937,9 +953,10 @@ Use `EXPLAIN` or `EXPLAIN ANALYZE` to understand query plans.
 3. Why might a database ignore an index?
     - Low selectivity, outdated statistics, type conversion, query shape, or a cost estimate favoring a scan.
 
----
+</details>
 
-## 17. Database replication
+<details>
+<summary><strong>17. Database replication</strong></summary>
 
 ### Interview-ready answer
 
@@ -984,9 +1001,10 @@ For read-your-writes behavior, route relevant reads to the primary or use a cons
 3. Can replicas replace backups?
     - No. Accidental deletes and corruption can replicate too. Backups are still necessary.
 
----
+</details>
 
-## 18. Database sharding
+<details>
+<summary><strong>18. Database sharding</strong></summary>
 
 ### Interview-ready answer
 
@@ -1032,9 +1050,10 @@ A good shard key distributes traffic evenly and aligns with common query pattern
 3. Should you shard immediately?
     - No. First optimize queries, indexes, connection pools, caching, and vertical capacity.
 
----
+</details>
 
-## 19. Database proxy and read replicas
+<details>
+<summary><strong>19. Database proxy and read replicas</strong></summary>
 
 ### Interview-ready answer
 
@@ -1074,9 +1093,10 @@ Important caveat: a proxy cannot safely route every read to a replica. A transac
 3. What happens during primary failover?
     - The proxy or application must detect the new primary and reconnect safely.
 
----
+</details>
 
-## 20. Message queues and event-driven architecture
+<details>
+<summary><strong>20. Message queues and event-driven architecture</strong></summary>
 
 ### Interview-ready answer
 
@@ -1134,9 +1154,10 @@ Use an outbox pattern when a database commit and event publication must be coord
 3. How do you handle poison messages?
     - Bounded retries, dead-letter queues, investigation, and controlled replay.
 
----
+</details>
 
-## 21. Monolith vs microservices
+<details>
+<summary><strong>21. Monolith vs microservices</strong></summary>
 
 ### Interview-ready answer
 
@@ -1188,9 +1209,10 @@ A modular monolith can be an excellent starting point. Good module boundaries ma
 3. Should every service own a database?
     - Services should own their data boundary. They may use separate databases or logically isolated schemas, depending on requirements.
 
----
+</details>
 
-## 22. Serverless architecture
+<details>
+<summary><strong>22. Serverless architecture</strong></summary>
 
 ### Interview-ready answer
 
@@ -1229,11 +1251,12 @@ Consider:
 3. Can serverless support long-running applications?
     - Some platforms support long-running container services, but execution limits and lifecycle semantics vary.
 
----
+</details>
 
 # Part II — High-Level Design (HLD) Exercises
 
-## 23. Design a URL shortener
+<details>
+<summary><strong>23. Design a URL shortener</strong></summary>
 
 ### Requirements
 
@@ -1333,9 +1356,10 @@ Avoid exposing sequential database IDs directly if enumeration or information di
 3. What if Redis is unavailable?
     - Fall back to the database with load protection.
 
----
+</details>
 
-## 24. Design a distributed ID generator
+<details>
+<summary><strong>24. Design a distributed ID generator</strong></summary>
 
 ### Requirements
 
@@ -1403,9 +1427,10 @@ UUIDs are simpler for decentralized generation but can be larger and have differ
 3. UUID vs Snowflake?
     - UUIDs are easy to generate independently; Snowflake-style IDs are often more compact and roughly time ordered.
 
----
+</details>
 
-## 25. Design a WhatsApp-like chat system
+<details>
+<summary><strong>25. Design a WhatsApp-like chat system</strong></summary>
 
 ### Requirements
 
@@ -1497,9 +1522,10 @@ Offline users can retrieve messages after reconnecting using a cursor or sequenc
 3. How do you scale group chat?
     - Fan-out strategies, partitioned processing, and controlled delivery batching.
 
----
+</details>
 
-## 26. Design a news feed
+<details>
+<summary><strong>26. Design a news feed</strong></summary>
 
 ### Requirements
 
@@ -1574,9 +1600,10 @@ Use cursor-based pagination rather than offset pagination for large, changing fe
 3. What if a feed cache is stale?
     - Rebuild or refresh from authoritative post and relationship data.
 
----
+</details>
 
-## 27. Design autocomplete/search suggestions
+<details>
+<summary><strong>27. Design autocomplete/search suggestions</strong></summary>
 
 ### Requirements
 
@@ -1638,9 +1665,10 @@ For production:
 3. How do you handle real-time updates?
     - Incremental index updates or periodic rebuilds, depending on freshness requirements.
 
----
+</details>
 
-## 28. Design a scalable order-processing system
+<details>
+<summary><strong>28. Design a scalable order-processing system</strong></summary>
 
 ### Requirements
 
@@ -1794,11 +1822,12 @@ Order      Mark Failed
 5. How do you identify stuck orders?
     - Monitor workflow age, use reconciliation jobs, and alert on abnormal state transitions.
 
----
+</details>
 
 # Part III — Low-Level Design (LLD) Exercises
 
-## 29. Parking lot design
+<details>
+<summary><strong>29. Parking lot design</strong></summary>
 
 ### Requirements
 
@@ -1878,9 +1907,10 @@ interface ParkingStrategy {
 3. How do you calculate fees?
     - A pricing strategy based on vehicle type, duration, and business rules.
 
----
+</details>
 
-## 30. Splitwise / expense-sharing design
+<details>
+<summary><strong>30. Splitwise / expense-sharing design</strong></summary>
 
 ### Requirements
 
@@ -1964,9 +1994,10 @@ For settlement optimization, minimize the number of transfers where practical, b
 3. How do you support multiple currencies?
     - Store currency explicitly and define conversion-rate and settlement rules.
 
----
+</details>
 
-## 31. Chess move validator
+<details>
+<summary><strong>31. Chess move validator</strong></summary>
 
 ### Requirements
 
@@ -2049,9 +2080,10 @@ A move that leaves the player's king in check is illegal even if the piece's mov
 3. How do you test it?
     - Unit tests for each piece, board state, check, checkmate, and special moves.
 
----
+</details>
 
-## 32. Distributed queue design
+<details>
+<summary><strong>32. Distributed queue design</strong></summary>
 
 ### Requirements
 
@@ -2127,11 +2159,12 @@ The consumer must safely handle the duplicate.
 3. What is backpressure?
     - A mechanism to prevent producers from overwhelming consumers or downstream resources.
 
----
+</details>
 
 # Part IV — Senior-Level System Design Expectations
 
-## 33. How to explain trade-offs
+<details>
+<summary><strong>33. How to explain trade-offs</strong></summary>
 
 A senior engineer should not say:
 
@@ -2148,6 +2181,8 @@ For every major technology choice, explain:
 3. Why is it appropriate here?
 4. What new failure modes does it introduce?
 5. How will we monitor and operate it?
+
+</details>
 
 ## 34. Common system design mistakes
 

@@ -5,7 +5,8 @@
 
 ---
 
-## 1. What is Redis, and why do we use it?
+<details>
+<summary><strong>1. What is Redis, and why do we use it?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -116,9 +117,10 @@ Redis GET
 3. Does Redis guarantee data will never be lost?
     - No. Persistence, replication, failover, and recovery configuration determine durability.
 
----
+</details>
 
-## 2. How do you use Redis in a Spring Boot microservices application?
+<details>
+<summary><strong>2. How do you use Redis in a Spring Boot microservices application?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -204,9 +206,10 @@ For a real rate limiter, the increment and expiration should be coordinated atom
 3. What happens if Redis is unavailable?
     - Define a fallback strategy, such as database access with load protection or failing closed for security-sensitive operations.
 
----
+</details>
 
-## 3. Explain the Cache-Aside pattern.
+<details>
+<summary><strong>3. Explain the Cache-Aside pattern.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -282,7 +285,6 @@ Application -> Redis
                   |
               Response
 
-
 UPDATE
 
 Application -> PostgreSQL
@@ -301,9 +303,10 @@ Application -> PostgreSQL
 3. Does cache-aside guarantee strong consistency?
     - No. It commonly provides bounded or eventual consistency depending on invalidation and TTL behavior.
 
----
+</details>
 
-## 4. What are the differences between cache-aside, write-through, and write-behind?
+<details>
+<summary><strong>4. What are the differences between cache-aside, write-through, and write-behind?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -362,9 +365,10 @@ Write -> Cache -> Queue/async persistence -> DB
 3. Does write-through always mean one atomic transaction?
     - No. Atomicity depends on the actual cache/database integration and transaction design.
 
----
+</details>
 
-## 5. What is a cache stampede, and how do you prevent it?
+<details>
+<summary><strong>5. What is a cache stampede, and how do you prevent it?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -441,9 +445,10 @@ Acquire a short-lived lock for the cache key. The lock must have a lease, safe o
 3. What if the lock holder crashes?
     - Use a lease with expiration and ensure the operation is safe if another request takes over.
 
----
+</details>
 
-## 6. What is a cache penetration problem?
+<details>
+<summary><strong>6. What is a cache penetration problem?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -505,9 +510,10 @@ NOT_FOUND       |
 3. Why use a short TTL?
     - To avoid hiding newly created records for too long.
 
----
+</details>
 
-## 7. What is cache avalanche?
+<details>
+<summary><strong>7. What is cache avalanche?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -564,9 +570,10 @@ Thousands of keys expire
 3. What if Redis is completely unavailable?
     - Use bounded fallback traffic, circuit breaking, and load shedding rather than uncontrolled database bypass.
 
----
+</details>
 
-## 8. Explain Redis eviction policies.
+<details>
+<summary><strong>8. Explain Redis eviction policies.</strong></summary>
 
 ### 1. Naive explanation
 
@@ -622,9 +629,10 @@ Free memory   noeviction
 3. What happens if Redis cannot evict enough memory?
     - Writes may fail, depending on the policy and memory conditions.
 
----
+</details>
 
-## 9. What happens when Redis reaches maxmemory and writes start failing?
+<details>
+<summary><strong>9. What happens when Redis reaches maxmemory and writes start failing?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -697,9 +705,10 @@ Remove keys    Write fails
 3. Why monitor evicted keys?
     - A sudden increase may indicate memory pressure or an unsuitable cache policy.
 
----
+</details>
 
-## 10. What is a hot key in Redis?
+<details>
+<summary><strong>10. What is a hot key in Redis?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -784,9 +793,10 @@ Reduce repeated Redis access
 3. When is key sharding useful?
     - For high-volume counters and aggregatable data where splitting and combining values is safe.
 
----
+</details>
 
-## 11. How do you implement distributed locking using Redis?
+<details>
+<summary><strong>11. How do you implement distributed locking using Redis?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -864,9 +874,10 @@ Release lock
 3. Is a Redis lock sufficient for financial correctness?
     - Not by itself. Enforce business invariants at the durable data store and consider fencing or other coordination mechanisms.
 
----
+</details>
 
-## 12. What is the difference between Redis persistence and replication?
+<details>
+<summary><strong>12. What is the difference between Redis persistence and replication?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -940,9 +951,10 @@ Primary Redis -> Replica Redis
 3. What does AOF `appendfsync everysec` imply?
     - It generally limits the potential loss window to around one second under normal assumptions, not an absolute guarantee.
 
----
+</details>
 
-## 13. How do you design a distributed rate limiter using Redis?
+<details>
+<summary><strong>13. How do you design a distributed rate limiter using Redis?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1013,9 +1025,10 @@ Process   HTTP 429
 3. Which algorithm supports bursts?
     - Token bucket.
 
----
+</details>
 
-## 14. How do you prevent stale cache data after a database update?
+<details>
+<summary><strong>14. How do you prevent stale cache data after a database update?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1085,9 +1098,10 @@ Evict or refresh cache
 3. What is cache coherence?
     - Keeping cached copies sufficiently consistent with the authoritative data source.
 
----
+</details>
 
-## 15. How do you troubleshoot high Redis latency?
+<details>
+<summary><strong>15. How do you troubleshoot high Redis latency?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1162,9 +1176,10 @@ Hot keys    Big values Connections
 3. What if Redis is healthy but application latency is high?
     - Investigate client connection pools, serialization, thread pools, network calls, and application-side contention.
 
----
+</details>
 
-## 16. What is the difference between local cache and distributed cache?
+<details>
+<summary><strong>16. What is the difference between local cache and distributed cache?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1226,9 +1241,10 @@ Instance C ----+
 3. What is the main challenge of two-level caching?
     - Keeping local copies sufficiently consistent.
 
----
+</details>
 
-# 17. Production Scenario: 1,000 requests arrive after cache expiration
+<details>
+<summary><strong>17. Production Scenario: 1,000 requests arrive after cache expiration</strong></summary>
 
 ### Scenario
 
@@ -1253,9 +1269,10 @@ I would protect PostgreSQL with connection limits, rate limiting, and controlled
 3. Would you use a distributed lock for every cache miss?
     - Not necessarily. Use it for expensive or highly contended keys; simpler request coalescing may be enough within one instance.
 
----
+</details>
 
-# 18. Production Scenario: Redis maxmemory reached and writes fail
+<details>
+<summary><strong>18. Production Scenario: Redis maxmemory reached and writes fail</strong></summary>
 
 ### Scenario
 
@@ -1278,9 +1295,10 @@ Then I would correct the underlying capacity or key-management issue.
 3. How do you detect memory leaks in Redis?
     - Track memory growth, key counts, TTL distribution, key cardinality, and value sizes.
 
----
+</details>
 
-# 19. Production Scenario: One Redis Cluster node has 100% CPU while others are idle
+<details>
+<summary><strong>19. Production Scenario: One Redis Cluster node has 100% CPU while others are idle</strong></summary>
 
 ### Scenario
 
@@ -1303,9 +1321,10 @@ For suitable data, I would consider key sharding, local caching, request coalesc
 3. What is the trade-off?
     - Reads and updates may require aggregation or coordination, increasing complexity.
 
----
+</details>
 
-# 20. Production Scenario: Cache invalidation fails after a successful database update
+<details>
+<summary><strong>20. Production Scenario: Cache invalidation fails after a successful database update</strong></summary>
 
 ### Scenario
 
@@ -1334,7 +1353,7 @@ For multiple services, I prefer a durable event-based invalidation approach when
 3. What if invalidation is delayed?
     - TTL and versioning can limit stale-data exposure.
 
----
+</details>
 
 # 21. Senior-Level Redis Design Checklist
 

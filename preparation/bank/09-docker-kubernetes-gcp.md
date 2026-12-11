@@ -2,7 +2,8 @@
 
 ## Part I — Docker and Containerization
 
-## 1. What is Docker, and why do we need it?
+<details>
+<summary><strong>1. What is Docker, and why do we need it?</strong></summary>
 
 ### Interview-ready answer
 
@@ -82,9 +83,10 @@ A virtual machine typically includes its own guest operating system and kernel. 
 3. Can a container run without Docker Engine?
     - Yes. Other OCI-compatible runtimes and container platforms can run containers.
 
----
+</details>
 
-## 2. Docker image vs container
+<details>
+<summary><strong>2. Docker image vs container</strong></summary>
 
 ### Interview-ready answer
 
@@ -128,9 +130,10 @@ Persistent application data should use volumes or external storage.
 3. How do you persist database data?
     - Use persistent volumes or managed external storage, not only the container's writable layer.
 
----
+</details>
 
-## 3. Dockerfile and image creation
+<details>
+<summary><strong>3. Dockerfile and image creation</strong></summary>
 
 ### Interview-ready answer
 
@@ -216,9 +219,10 @@ For production, pin image versions or digests and regularly update base images.
 3. Why avoid running as root?
     - It reduces the impact of a compromised application.
 
----
+</details>
 
-## 4. Docker networking
+<details>
+<summary><strong>4. Docker networking</strong></summary>
 
 ### Interview-ready answer
 
@@ -275,9 +279,10 @@ This maps host port 8080 to container port 8080.
 3. How do containers discover each other?
     - User-defined Docker networks provide DNS-based service discovery.
 
----
+</details>
 
-## 5. Docker volumes and persistent storage
+<details>
+<summary><strong>5. Docker volumes and persistent storage</strong></summary>
 
 ### Interview-ready answer
 
@@ -324,9 +329,10 @@ In Kubernetes, persistent storage is typically managed using PersistentVolumes a
 3. What happens when a container restarts?
     - A mounted persistent volume remains available according to its storage lifecycle.
 
----
+</details>
 
-## 6. Docker image optimization and security
+<details>
+<summary><strong>6. Docker image optimization and security</strong></summary>
 
 ### Interview-ready answer
 
@@ -363,11 +369,12 @@ Also avoid relying on mutable tags such as `latest` for controlled production de
 3. How do you scan images?
     - Use image vulnerability scanners in CI/CD and registry workflows.
 
----
+</details>
 
 # Part II — Kubernetes
 
-## 7. What is Kubernetes?
+<details>
+<summary><strong>7. What is Kubernetes?</strong></summary>
 
 ### Interview-ready answer
 
@@ -419,9 +426,10 @@ If a Pod fails, the controller creates a replacement according to the workload c
 3. Is Kubernetes mandatory for every application?
     - No. It adds operational complexity and should be justified by workload and organizational needs.
 
----
+</details>
 
-## 8. Kubernetes control plane components
+<details>
+<summary><strong>8. Kubernetes control plane components</strong></summary>
 
 ### Interview-ready answer
 
@@ -473,9 +481,10 @@ etcd is a critical distributed key-value store for Kubernetes cluster state. It 
 3. What does the scheduler do?
     - Selects a suitable node for a Pod that has not yet been scheduled.
 
----
+</details>
 
-## 9. Pod, ReplicaSet and Deployment
+<details>
+<summary><strong>9. Pod, ReplicaSet and Deployment</strong></summary>
 
 ### Interview-ready answer
 
@@ -531,9 +540,10 @@ spec:
 3. What is a sidecar?
     - A supporting container running alongside the primary application container.
 
----
+</details>
 
-## 10. Kubernetes Service types
+<details>
+<summary><strong>10. Kubernetes Service types</strong></summary>
 
 ### Interview-ready answer
 
@@ -590,9 +600,10 @@ The Service selects Pods using labels.
 3. What is Ingress?
     - A resource describing HTTP(S) routing rules, implemented by an Ingress controller. Gateway API is another increasingly used option.
 
----
+</details>
 
-## 11. ConfigMap and Secret
+<details>
+<summary><strong>11. ConfigMap and Secret</strong></summary>
 
 ### Interview-ready answer
 
@@ -646,9 +657,10 @@ For GCP, Secret Manager is often preferable for centralized secret management.
 3. Should passwords be stored in ConfigMaps?
     - No. Use an appropriate secret-management mechanism.
 
----
+</details>
 
-## 12. Kubernetes resource requests and limits
+<details>
+<summary><strong>12. Kubernetes resource requests and limits</strong></summary>
 
 ### Interview-ready answer
 
@@ -702,9 +714,10 @@ Do not set `-Xmx` equal to the entire container memory limit.
 3. How do you tune Java memory in Kubernetes?
     - Measure actual heap and native memory, account for the container budget, and tune JVM flags using production-like tests.
 
----
+</details>
 
-## 13. Kubernetes liveness, readiness and startup probes
+<details>
+<summary><strong>13. Kubernetes liveness, readiness and startup probes</strong></summary>
 
 ### Interview-ready answer
 
@@ -758,9 +771,10 @@ Readiness can reflect whether the application can safely serve traffic. Liveness
 3. What if startup takes 90 seconds?
     - Configure a startup probe with a suitable failure threshold and period.
 
----
+</details>
 
-## 14. Horizontal Pod Autoscaler (HPA)
+<details>
+<summary><strong>14. Horizontal Pod Autoscaler (HPA)</strong></summary>
 
 ### Interview-ready answer
 
@@ -826,9 +840,10 @@ This can exhaust the database connection budget.
 3. Why might scaling fail?
     - Insufficient node capacity, missing metrics, scheduling constraints, or downstream bottlenecks.
 
----
+</details>
 
-## 15. StatefulSet vs Deployment
+<details>
+<summary><strong>15. StatefulSet vs Deployment</strong></summary>
 
 ### Interview-ready answer
 
@@ -862,9 +877,10 @@ postgres-2
 3. What is a PersistentVolumeClaim?
     - A request for storage made by a workload.
 
----
+</details>
 
-## 16. Kubernetes rolling updates and rollback
+<details>
+<summary><strong>16. Kubernetes rolling updates and rollback</strong></summary>
 
 ### Interview-ready answer
 
@@ -904,9 +920,10 @@ kubectl rollout undo deployment/task-api
 3. Does Kubernetes rollback fix database schema incompatibility?
     - No. Database migrations need backward-compatible rollout planning.
 
----
+</details>
 
-## 17. Kubernetes troubleshooting
+<details>
+<summary><strong>17. Kubernetes troubleshooting</strong></summary>
 
 ### Important commands
 
@@ -955,11 +972,12 @@ kubectl top nodes
 3. What if a Pod is Running but unavailable?
     - Check readiness, service selectors, endpoints, application health, and network policies.
 
----
+</details>
 
 # Part III — Google Cloud Platform
 
-## 18. Compute Engine vs GKE vs Cloud Run
+<details>
+<summary><strong>18. Compute Engine vs GKE vs Cloud Run</strong></summary>
 
 ### Interview-ready answer
 
@@ -1006,9 +1024,10 @@ Compute Engine:
 3. Is Cloud Run always cheaper?
     - No. Traffic shape, minimum instances, CPU allocation, concurrency, and execution duration matter.
 
----
+</details>
 
-## 19. GKE architecture
+<details>
+<summary><strong>19. GKE architecture</strong></summary>
 
 ### Interview-ready answer
 
@@ -1058,9 +1077,10 @@ Autopilot reduces node-management responsibilities. Standard provides more direc
 3. How do you expose a GKE application externally?
     - Through an appropriate LoadBalancer Service, Ingress, or Gateway API implementation.
 
----
+</details>
 
-## 20. Google Cloud Load Balancing
+<details>
+<summary><strong>20. Google Cloud Load Balancing</strong></summary>
 
 ### Interview-ready answer
 
@@ -1096,9 +1116,10 @@ Common use cases:
 3. Can one backend service use a load balancer?
     - Yes, if the routing, security, availability, or infrastructure requirements justify it.
 
----
+</details>
 
-## 21. GCP IAM and service accounts
+<details>
+<summary><strong>21. GCP IAM and service accounts</strong></summary>
 
 ### Interview-ready answer
 
@@ -1132,9 +1153,10 @@ For a GKE workload that accesses BigQuery:
 3. What is least privilege?
     - Grant only the permissions necessary for the workload.
 
----
+</details>
 
-## 22. BigQuery
+<details>
+<summary><strong>22. BigQuery</strong></summary>
 
 ### Interview-ready answer
 
@@ -1194,9 +1216,10 @@ Clustering organizes data to improve relevant filtering and query efficiency.
 3. How do you reduce BigQuery cost?
     - Filter partitions, select only required columns, avoid unnecessary scans, and use appropriate materialization.
 
----
+</details>
 
-## 23. Cloud Storage
+<details>
+<summary><strong>23. Cloud Storage</strong></summary>
 
 ### Interview-ready answer
 
@@ -1231,9 +1254,10 @@ Select a class based on access frequency, retention, retrieval cost, and operati
 3. How do you reduce storage costs?
     - Lifecycle policies and suitable storage classes.
 
----
+</details>
 
-## 24. Pub/Sub
+<details>
+<summary><strong>24. Pub/Sub</strong></summary>
 
 ### Interview-ready answer
 
@@ -1284,9 +1308,10 @@ Even with stronger delivery guarantees, application-level idempotency remains im
 3. How do you handle duplicates?
     - Use event IDs, idempotent processing, and durable deduplication.
 
----
+</details>
 
-## 25. Cloud SQL
+<details>
+<summary><strong>25. Cloud SQL</strong></summary>
 
 ### Interview-ready answer
 
@@ -1328,9 +1353,10 @@ Do not assume the database can safely support this number without checking its c
 3. How do you avoid connection exhaustion?
     - Pool tuning, workload limits, query optimization, and connection proxies where appropriate.
 
----
+</details>
 
-## 26. Cloud Composer and Airflow
+<details>
+<summary><strong>26. Cloud Composer and Airflow</strong></summary>
 
 ### Interview-ready answer
 
@@ -1384,9 +1410,10 @@ For large-scale data processing, delegate actual computation to services such as
 3. How do you make tasks reliable?
     - Idempotent task design, retries, clear dependency handling, and monitoring.
 
----
+</details>
 
-## 27. Dataproc
+<details>
+<summary><strong>27. Dataproc</strong></summary>
 
 ### Interview-ready answer
 
@@ -1430,9 +1457,10 @@ Compare it with Dataflow:
 3. How do you optimize Spark?
     - Partitioning, avoiding skew, appropriate shuffle behavior, memory tuning, and efficient file formats.
 
----
+</details>
 
-## 28. Dataflow
+<details>
+<summary><strong>28. Dataflow</strong></summary>
 
 ### Interview-ready answer
 
@@ -1478,9 +1506,10 @@ BigQuery
 3. What is windowing?
     - Grouping streaming events into time-based or other logical windows.
 
----
+</details>
 
-## 29. Memorystore
+<details>
+<summary><strong>29. Memorystore</strong></summary>
 
 ### Interview-ready answer
 
@@ -1516,9 +1545,10 @@ Do not treat a cache as the sole authoritative store for critical business data 
 3. How do you handle hot keys?
     - Replication or partitioning strategies, request coalescing, and caching at multiple levels where appropriate.
 
----
+</details>
 
-## 30. GCP networking
+<details>
+<summary><strong>30. GCP networking</strong></summary>
 
 ### Interview-ready answer
 
@@ -1560,9 +1590,10 @@ For a production architecture:
 3. Why use Private Service Connect?
     - To access supported services privately through controlled endpoints.
 
----
+</details>
 
-## 31. Cloud Logging and Monitoring
+<details>
+<summary><strong>31. Cloud Logging and Monitoring</strong></summary>
 
 ### Interview-ready answer
 
@@ -1598,11 +1629,12 @@ A useful production dashboard should connect symptoms to likely causes.
 3. How do you reduce alert fatigue?
     - Alert on user-impacting symptoms, use actionable thresholds, and group correlated alerts.
 
----
+</details>
 
 ## Part IV — Production Scenarios
 
-## 32. Application works locally but fails in Kubernetes
+<details>
+<summary><strong>32. Application works locally but fails in Kubernetes</strong></summary>
 
 ### Possible causes
 
@@ -1642,9 +1674,10 @@ Dependency Health
 
 Senior-level answer: compare the runtime environment, image, configuration, resource constraints, and network policies rather than assuming the code is defective.
 
----
+</details>
 
-## 33. Kubernetes scales from 5 Pods to 20 Pods, but PostgreSQL fails
+<details>
+<summary><strong>33. Kubernetes scales from 5 Pods to 20 Pods, but PostgreSQL fails</strong></summary>
 
 ### Problem
 
@@ -1669,9 +1702,10 @@ The database may exhaust its connection capacity.
 
 Do not blindly increase the database connection limit.
 
----
+</details>
 
-## 34. Java container repeatedly gets OOMKilled
+<details>
+<summary><strong>34. Java container repeatedly gets OOMKilled</strong></summary>
 
 ### Possible causes
 
@@ -1712,9 +1746,10 @@ JVM heap
 < Container memory budget
 ```
 
----
+</details>
 
-## 35. Deployment causes production errors
+<details>
+<summary><strong>35. Deployment causes production errors</strong></summary>
 
 ### Response
 
@@ -1729,9 +1764,10 @@ JVM heap
 
 Avoid debugging a major outage while leaving users exposed to a known bad release when rollback is safe.
 
----
+</details>
 
-## 36. Kafka consumer lag grows after a GKE deployment
+<details>
+<summary><strong>36. Kafka consumer lag grows after a GKE deployment</strong></summary>
 
 ### Possible causes
 
@@ -1754,9 +1790,10 @@ Avoid debugging a major outage while leaving users exposed to a known bad releas
 
 Scaling consumers beyond the number of partitions does not increase active consumer parallelism for that consumer group.
 
----
+</details>
 
-## 37. Spring Boot startup takes 90 seconds and Kubernetes restarts it
+<details>
+<summary><strong>37. Spring Boot startup takes 90 seconds and Kubernetes restarts it</strong></summary>
 
 ### Possible causes
 
@@ -1778,11 +1815,12 @@ Scaling consumers beyond the number of partitions does not increase active consu
 
 Do not simply increase liveness delays indefinitely; first understand why startup is slow.
 
----
+</details>
 
 # Part V — Senior-Level Interview Follow-ups
 
-## 38. How do you deploy a zero-downtime Spring Boot application?
+<details>
+<summary><strong>38. How do you deploy a zero-downtime Spring Boot application?</strong></summary>
 
 A reasonable approach:
 
@@ -1808,7 +1846,10 @@ spring:
 
 Zero downtime is an end-to-end property, not something Kubernetes guarantees by itself.
 
-## 39. How do you secure a Kubernetes workload?
+</details>
+
+<details>
+<summary><strong>39. How do you secure a Kubernetes workload?</strong></summary>
 
 - Run as non-root.
 - Apply least-privilege RBAC.
@@ -1821,7 +1862,10 @@ Zero downtime is an end-to-end property, not something Kubernetes guarantees by 
 - Avoid privileged containers.
 - Audit access and changes.
 
-## 40. How would you design a GCP architecture for a Spring Boot microservice?
+</details>
+
+<details>
+<summary><strong>40. How would you design a GCP architecture for a Spring Boot microservice?</strong></summary>
 
 Example:
 
@@ -1862,6 +1906,8 @@ Secret Manager
 ```
 
 The exact choice between GKE and Cloud Run depends on workload characteristics and operational needs. This is a reference architecture, not a mandatory technology stack.
+
+</details>
 
 ## 41. Senior-level mistakes to avoid
 

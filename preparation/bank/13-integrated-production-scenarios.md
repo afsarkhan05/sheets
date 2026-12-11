@@ -1,6 +1,7 @@
 # 13. Integrated Production Scenarios
 
-## S1. Database transaction commits successfully, but publishing the event to Kafka fails. How do you handle it?
+<details>
+<summary><strong>S1. Database transaction commits successfully, but publishing the event to Kafka fails. How do you handle it?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -156,9 +157,10 @@ Distributed transactions add complexity and operational constraints. The outbox 
 
 Archive or delete successfully published records according to retention requirements. Monitor backlog size and publication age.
 
----
+</details>
 
-## S2. Payment succeeds, but Order Service fails. How do you maintain consistency?
+<details>
+<summary><strong>S2. Payment succeeds, but Order Service fails. How do you maintain consistency?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -299,9 +301,10 @@ Use durable idempotency keys, unique constraints, and provider-supported idempot
 
 When distributed atomicity is essential, all participants support the protocol, and the operational trade-offs are acceptable. In many microservice systems, Saga is more practical.
 
----
+</details>
 
-## S3. A customer submits the same payment request 10 times. How do you prevent duplicate charges?
+<details>
+<summary><strong>S3. A customer submits the same payment request 10 times. How do you prevent duplicate charges?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -401,9 +404,10 @@ The backend sees each as a new logical request. The client must reuse the key fo
 
 It provides effectively-once business behavior within a defined scope, using durable deduplication and recovery. It does not make every network operation execute exactly once.
 
----
+</details>
 
-## S4. A Kafka consumer updates the database, then crashes before committing the offset. What happens?
+<details>
+<summary><strong>S4. A Kafka consumer updates the database, then crashes before committing the offset. What happens?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -512,9 +516,10 @@ At-least-once may produce duplicates but avoids silently losing acknowledged pro
 
 Kafka transactions can provide exactly-once processing within Kafka's transactional boundary. They do not automatically make an external database transaction atomic with Kafka.
 
----
+</details>
 
-## S5. Redis cache expires and 1,000 requests arrive simultaneously. How do you prevent a cache stampede?
+<details>
+<summary><strong>S5. Redis cache expires and 1,000 requests arrive simultaneously. How do you prevent a cache stampede?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -626,9 +631,10 @@ Repeated requests for keys that do not exist in the database. Mitigate with shor
 
 Many keys expire or become unavailable around the same time, causing a large surge of database traffic.
 
----
+</details>
 
-## S6. Application traffic suddenly increases by 10x. How do you handle it?
+<details>
+<summary><strong>S6. Application traffic suddenly increases by 10x. How do you handle it?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -728,9 +734,10 @@ Consumers in a group can process partitions in parallel. Effective parallelism i
 
 Optimize queries, reduce unnecessary database calls, cache suitable reads, queue asynchronous work, and control incoming load.
 
----
+</details>
 
-## S7. A Kubernetes node fails while processing business transactions. What happens?
+<details>
+<summary><strong>S7. A Kubernetes node fails while processing business transactions. What happens?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -817,9 +824,10 @@ Not necessarily. Placement across nodes and availability zones, dependencies, ca
 
 Readiness controls traffic eligibility. Liveness controls whether the container should be restarted.
 
----
+</details>
 
-## S8. A downstream service becomes slow. How do you prevent cascading failures?
+<details>
+<summary><strong>S8. A downstream service becomes slow. How do you prevent cascading failures?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -919,9 +927,10 @@ A timeout limits how long one operation waits. A circuit breaker prevents repeat
 
 No. It limits the impact of failures and helps preserve capacity, but it cannot make an unavailable dependency healthy.
 
----
+</details>
 
-## S9. Production reports high CPU, latency, and Kafka consumer lag. How do you troubleshoot?
+<details>
+<summary><strong>S9. Production reports high CPU, latency, and Kafka consumer lag. How do you troubleshoot?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1014,9 +1023,10 @@ Use JFR, GC logs, CPU profiles, and allocation metrics.
 
 Compare incoming and outgoing rates, inspect consumer processing latency, rebalances, partition assignment, and downstream dependencies.
 
----
+</details>
 
-## S10. A RAG application gives unsupported answers even though the correct document exists. How do you troubleshoot?
+<details>
+<summary><strong>S10. A RAG application gives unsupported answers even though the correct document exists. How do you troubleshoot?</strong></summary>
 
 ### 1. Naive explanation
 
@@ -1136,7 +1146,7 @@ Inspect retrieved evidence independently. If the correct evidence is missing, in
 
 Add the example to a golden evaluation dataset and run regression tests whenever ingestion, chunking, embeddings, prompts, or models change.
 
----
+</details>
 
 # Cross-Scenario Interview Reference
 
