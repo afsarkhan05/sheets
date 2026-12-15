@@ -2909,3 +2909,50 @@ Given the size of this requirement, I would prepare in this order:
 10. **Deployment, monitoring, cutover, and rollback**
 
 The highest-value senior-level topics are **transaction boundaries, data ownership, backward compatibility, concurrent writes, idempotency, and rollback**. Those are the areas where a migration can appear successful in development but fail in production.
+
+
+JD
+
+
+Java (Spring Boot), Java 17/21 concepts and/or Python (Flask, FastAPI, Django or similar).
+
+Spring boot areas
+Dependency injection and bean lifecycle
+Core annotations (@RestController, @Service, @Repository, @Component)
+Spring Data JPA and Hibernate (entities, repositories, queries)
+Transactions (@Transactional, propagation, rollback)
+Configuration (application.yml, profiles, externalized properties)
+Exception handling (@ControllerAdvice, @ExceptionHandler)
+Validation (Bean Validation, @Valid)
+Spring Security (authentication, authorization, JWT)
+Testing (@SpringBootTest, MockMvc, Mockito)
+Actuator and monitoring
+Build tools (Maven or Gradle)
+Python areas
+Core language (types, functions, generators, decorators, context managers)
+Frameworks (Flask, FastAPI, Django) and when to use each
+Routing, request and response handling
+ORMs and databases (example : SQLAlchemy)
+Data validation and serialization
+Async programming (asyncio, FastAPI async endpoints)
+Background jobs and task queues (Celery, RQ)
+Packaging and environments (pip, venv, Poetry)
+Testing (pytest, mocking, fixtures)
+Deployment (Docker, Gunicorn or Uvicorn)
+Logging, error handling and monitoring
+
+
+Schema design, SQL, data migration
+
+
+HTTP methods and status codes
+Resource naming and URL design
+Request and response payloads (JSON)
+Validation and error handling
+Authentication and authorization (example, OAuth)
+Versioning and backward compatibility
+Pagination, filtering and sorting
+Idempotency (PUT vs POST, retries)
+Rate limiting and caching
+Documentation (example Swagger)
+Testing (Postman, integration tests)
