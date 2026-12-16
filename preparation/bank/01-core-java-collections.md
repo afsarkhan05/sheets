@@ -1,5 +1,8 @@
 # 01 — Core Java, Collections & Language Fundamentals
 
+## Visual Graphs
+### https://designed-to-scale.vercel.app/#/vertical-horizontal/8
+
 <details>
 <summary><strong>Q1. What are the main differences between ArrayList and LinkedList?</strong></summary>
 
